@@ -1,0 +1,33 @@
+# After a check finishes: posts its summary (with the preview pictures) on the pull request, and merges it when
+# the checks passed, it only touches the contributor's own items, and the contributor already has a merged
+# contribution. A first-time contributor's pull request waits for the owner's review.
+# Runs from the default branch (trusted code) and never runs anything from the pull request.
+name: merge
+on:
+  workflow_run:
+    workflows: [check]
+    types: [completed]
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+jobs:
+  merge:
+    if: github.event.workflow_run.event == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Fetch the check result
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_ID: ${{ github.event.workflow_run.id }}
+        run: gh run download "$RUN_ID" -R "$GITHUB_REPOSITORY" -n check-result -D "$RUNNER_TEMP/result" || echo "no result"
+      - name: Comment and merge
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+          CONCLUSION: ${{ github.event.workflow_run.conclusion }}
+          OWNER: ${{ github.repository_owner }}
+        run: python3 -I tools/merge_pr.py --result "$RUNNER_TEMP/result"

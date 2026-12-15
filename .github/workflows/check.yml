@@ -1,0 +1,30 @@
+# Checks every pull request against the library rules (tools/check_pr.py). Runs with a read-only token and no
+# secrets; it reads the contribution's files as data. The merge workflow (merge.yml) posts the result on the PR.
+name: check
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Check the items
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          AUTHOR: ${{ github.event.pull_request.user.login }}
+          OWNER: ${{ github.repository_owner }}
+        run: python3 -I tools/check_pr.py --base "$BASE" --author "$AUTHOR" --owner "$OWNER" --out result
+      - name: Keep the result
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: check-result
+          path: result/
+          if-no-files-found: ignore
+          retention-days: 7

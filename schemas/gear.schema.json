@@ -1,0 +1,268 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "hazebox/gear.schema.json",
+ "title": "Hazebox gear / prop",
+ "description": "A model item: a venue prop (role 'prop': furniture, bars, decor, plants, technical gear in the room) or stage gear (role 'stage': PA, monitors, amps, cabs, pedalboards, mic stands, staging). Built-ins: static/props/hazebox.<key>/ and static/gear/hazebox.<key>/ (split 15 Dec); the user's imported props: <data>/library/props/<slug>/ (Venue tab > Import model). Give either `def` (the full catalogue entry, as the built-ins do) or the short `prop` form (imported props); Hazebox fills the rest.",
+ "allOf": [
+  {
+   "$ref": "common.schema.json"
+  },
+  {
+   "if": {
+    "properties": {
+     "role": {
+      "const": "stage"
+     }
+    },
+    "required": [
+     "role"
+    ]
+   },
+   "then": {
+    "properties": {
+     "def": {
+      "type": "object",
+      "description": "stage gear catalogue entry (gear.js GEAR). Stage gear models for Hazebox (gear.js). 'models' attaches a GLB to a built-in catalogue item (pa-top-15, pa-sub-18, wedge-12, wedge-15, riser). 'items' adds new catalogue entries: {label, cat (PA|Monitors|Guitar|Bass|Staging; old 'Backline' reads as Guitar; any other cat is skipped), size [w,h,d] m, file, speakerStand, rot}. Per model: file (in this folder), credit (author, URL, licence), rotY/rotX/rotZ degrees to make the front face +Z (the audience) and the model upright, fit 'height' (default: scaled so its height = the item's size height) | 'width' | 'depth' | 'box' (stretch to size) | scale (fixed factor). Extra texture maps (normal, roughness, AO...) are dropped at load; the colour map is kept. 'raise' (items): starting 'Raised by' height in m for flown gear. 'stand': {base, pole} (optional) = a modelled speaker stand that replaces the built-in one (gear.js speakerStand, modelled on a Soundking DB012B) - none listed. 'stackTop' (items): height in m (model size) that other gear stacks on, when a handle sticks up above the top panel - the handle then clips into what sits on it. 'standOn' (items): starts 'On a speaker stand' ticked; a speakerStand item resting on other gear (a sub) gets a sub pole (stand.pole, 0.3-1.3 m) instead of the tripod.",
+      "properties": {
+       "label": {
+        "type": "string"
+       },
+       "cat": {
+        "enum": [
+         "PA",
+         "Monitors",
+         "Guitar",
+         "Bass",
+         "Mics",
+         "Staging",
+         "Backline"
+        ]
+       },
+       "size": {
+        "type": "array",
+        "items": {
+         "type": "number"
+        },
+        "minItems": 3,
+        "maxItems": 3
+       },
+       "shape": {
+        "type": "string"
+       },
+       "file": {
+        "type": "string"
+       },
+       "scale": {
+        "type": "number"
+       },
+       "fit": {
+        "enum": [
+         "height",
+         "width",
+         "depth",
+         "box"
+        ]
+       },
+       "credit": {
+        "type": "string"
+       },
+       "rot": {
+        "type": "number"
+       },
+       "rotX": {
+        "type": "number"
+       },
+       "rotY": {
+        "type": "number"
+       },
+       "rotZ": {
+        "type": "number"
+       },
+       "speakerStand": {
+        "type": "boolean"
+       },
+       "raise": {
+        "type": "number"
+       },
+       "fly": {
+        "type": "array"
+       },
+       "hang": {
+        "type": "boolean"
+       },
+       "nozzle": {
+        "type": "array"
+       },
+       "standOn": {
+        "type": "boolean"
+       },
+       "stackTop": {
+        "type": "number"
+       },
+       "resize": {
+        "type": "boolean"
+       },
+       "standable": {
+        "type": "boolean"
+       },
+       "color": {}
+      }
+     }
+    }
+   },
+   "else": {
+    "properties": {
+     "def": {
+      "type": "object",
+      "description": "venue prop catalogue entry (venue.js V.cat). Hazebox venue props (wired 10 Dec 2026 from incoming/scene-props, approved items only). size [w,h,d] m measured from the model (after scale); front +Z, base y 0, centred. mount floor/wall/ceiling/table-top. slots: audience spots in the prop frame (x,z = pelvis / feet, rotY = facing, kind seat/perch/stand, h = seat top, sink = cushion give, lean = {d: distance ahead to the counter / table edge, h: its height}). scale: correction applied to the model. light: {kind house (house-light slider) | lamp (always on, venue Lamps slider) | glow (self-lit only), mats (materials that glow; none = a glow sprite at each bulb), mapGlow (texture lights itself), k (colour temperature), glow (emissive), cd (candela of the real light, a few per venue), bulbs [[x,y,z] local], sprite (glow size m), pri (lamp order)}.",
+      "required": [
+       "label",
+       "sets",
+       "type",
+       "mount",
+       "size"
+      ],
+      "properties": {
+       "label": {
+        "type": "string"
+       },
+       "file": {
+        "type": "string",
+        "description": "the GLB beside item.json (no file: built in code via rc / box / barrier)"
+       },
+       "sets": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       },
+       "type": {
+        "type": "string"
+       },
+       "style": {
+        "type": "string"
+       },
+       "mount": {
+        "enum": [
+         "floor",
+         "wall",
+         "ceiling",
+         "table-top"
+        ]
+       },
+       "size": {
+        "type": "array",
+        "items": {
+         "type": "number"
+        },
+        "minItems": 3,
+        "maxItems": 3
+       },
+       "credit": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "licence": {
+        "type": "string"
+       },
+       "slots": {
+        "type": "array"
+       },
+       "light": {
+        "type": "object"
+       },
+       "crew": {},
+       "scale": {
+        "type": "array",
+        "items": {
+         "type": "number"
+        }
+       },
+       "partScale": {
+        "type": "object"
+       },
+       "rc": {},
+       "box": {},
+       "barrier": {},
+       "canopy": {}
+      }
+     }
+    }
+   }
+  }
+ ],
+ "type": "object",
+ "required": [],
+ "properties": {
+  "type": {
+   "const": "gear"
+  },
+  "role": {
+   "enum": [
+    "prop",
+    "stage"
+   ]
+  },
+  "table": {
+   "enum": [
+    "models",
+    "items"
+   ],
+   "description": "stage gear only: 'models' attaches a GLB to a stage gear item drawn in code (pa-top-15, pa-sub-18, wedge-12, wedge-15); 'items' is a new catalogue entry"
+  },
+  "def": {
+   "type": "object",
+   "description": "the full catalogue entry: venue prop (role prop) or stage gear (role stage), see below"
+  },
+  "prop": {
+   "type": "object",
+   "description": "short form (imported props)",
+   "properties": {
+    "type": {
+     "type": "string"
+    },
+    "mount": {
+     "enum": [
+      "floor",
+      "wall",
+      "ceiling",
+      "table-top"
+     ]
+    },
+    "sets": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "style": {
+     "type": "string"
+    }
+   }
+  },
+  "front": {
+   "const": "+Z"
+  },
+  "base": {
+   "const": "y0"
+  },
+  "import": {
+   "type": "object",
+   "description": "what Import model did (triangles / bytes / texture px before and after, detail lost)"
+  }
+ },
+ "anyOf": [
+  {
+   "required": [
+    "def"
+   ]
+  },
+  {
+   "required": [
+    "prop"
+   ]
+  }
+ ]
+}

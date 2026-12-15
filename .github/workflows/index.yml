@@ -1,0 +1,30 @@
+# Rebuilds index.json (the catalogue Hazebox reads) after every change on main, and publishes it on the
+# `index` branch: https://raw.githubusercontent.com/<repo>/index/index.json
+name: index
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: index
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Build index.json
+        run: python3 -I tools/build_index.py --commit "$GITHUB_SHA" --repo "$GITHUB_REPOSITORY" --out "$RUNNER_TEMP/index/index.json"
+      - name: Publish it on the index branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd "$RUNNER_TEMP/index"
+          git init -q -b index
+          git add index.json
+          git -c user.name="hazebox-library" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "index for $GITHUB_SHA"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" index

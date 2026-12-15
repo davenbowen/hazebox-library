@@ -1,0 +1,117 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "hazebox/common.schema.json",
+ "title": "Hazebox plug-in item: fields every type shares",
+ "description": "One folder per item: item.json + its files (model GLB, images, thumb.jpg). Data only: no scripts or shaders; unknown keys are kept and ignored. Built-in items live in the app (static/fixtures, static/props, static/gear, static/venues, static/rooms); the user's and installed items in <data folder>/library/<same folder name>/. Placements, layouts and rig.json refer to an item by its key (built-ins: the bare key, e.g. 'pub-dartboard'; library items: their id). Limits: GLB <= 3 MB, <= 30,000 triangles, textures <= 1024 px. Sizes in metres; front faces +Z; base on y 0, centred. Library (15 Dec): the public library is github.com/davenbowen/hazebox-library; items there are published under the sharer's GitHub login (login.slug), item.json is CC0 and every asset keeps its own licence.",
+ "type": "object",
+ "required": [
+  "schema",
+  "type",
+  "id"
+ ],
+ "properties": {
+  "schema": {
+   "const": 1
+  },
+  "type": {
+   "enum": [
+    "fixture",
+    "rigging",
+    "gear",
+    "venue"
+   ]
+  },
+  "id": {
+   "type": "string",
+   "pattern": "^[a-z0-9][a-z0-9-]*\\.[a-z0-9][a-z0-9-]*$",
+   "description": "author.slug, lower case. Built-in items are 'hazebox.<key>'; the user's own items 'my.<slug>'."
+  },
+  "key": {
+   "type": "string",
+   "description": "built-in items: the id other data uses (rig.types key, props / gear catalogue id, layout or room preset key)"
+  },
+  "role": {
+   "type": "string"
+  },
+  "order": {
+   "type": "number",
+   "description": "sort order within its folder (built-ins keep their old table order)"
+  },
+  "name": {
+   "type": "string"
+  },
+  "version": {
+   "type": "integer",
+   "minimum": 1
+  },
+  "author": {
+   "type": "string"
+  },
+  "tags": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "size": {
+   "type": "array",
+   "items": {
+    "type": "number",
+    "minimum": 0
+   },
+   "minItems": 3,
+   "maxItems": 3,
+   "description": "[w, h, d] m"
+  },
+  "assets": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "file"
+    ],
+    "properties": {
+     "file": {
+      "type": "string",
+      "description": "file in the item's folder (model or image)"
+     },
+     "creator": {
+      "type": "string"
+     },
+     "sourceUrl": {
+      "type": "string"
+     },
+     "licence": {
+      "type": "string",
+      "description": "CC0, CC BY 4.0, CC BY-NC 4.0 (set nonCommercial), MIT, own, unknown. No ND, no NoAI-tagged sources."
+     },
+     "credit": {
+      "type": "string",
+      "description": "free-text credit line (built-in items)"
+     }
+    }
+   }
+  },
+  "nonCommercial": {
+   "type": "boolean"
+  },
+  "_dev": {
+   "description": "developer notes; never read by the app, dropped from release builds"
+  },
+  "description": {
+   "type": "string",
+   "description": "one or two lines for the Library tab"
+  },
+  "requires": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "description": "ids of other library items this one needs (a venue's props); installing it installs them too"
+  },
+  "shared": {
+   "type": "object",
+   "description": "Hazebox's own note on the user's copy of an item they shared: {id, version, pr}. Not published."
+  }
+ }
+}

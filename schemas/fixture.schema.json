@@ -1,0 +1,80 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "hazebox/fixture.schema.json",
+ "title": "Hazebox fixture type",
+ "description": "A fixture type: picks one of the built-in renderer kinds (par, cob, bar / pixelbar, blinder, tube, mover (spot / beam / wash / hybrid), wash, matrix, strobe, derby, multitilt, laser, gigbar, scanner, sfx (hazer, sparks, bubbles), uv, water, mirror ball, pinspot, device) and gives its optics, body and colour system. Built-ins: static/fixtures/hazebox.<key>/item.json (split 15 Dec, Hazebox_Fixture_Split.md). Loaded by GET /api/fixture-types; family picks how the type merges into rig.types (fixtures.js buildRig).",
+ "allOf": [
+  {
+   "$ref": "common.schema.json"
+  }
+ ],
+ "type": "object",
+ "required": [
+  "key",
+  "family",
+  "def"
+ ],
+ "properties": {
+  "type": {
+   "const": "fixture"
+  },
+  "family": {
+   "enum": [
+    "cob",
+    "bar",
+    "blinder",
+    "tube",
+    "spot",
+    "beam",
+    "wash",
+    "matrix",
+    "strobe",
+    "derby",
+    "multitilt",
+    "laser",
+    "gigbar-head",
+    "gigbar",
+    "scanner",
+    "par",
+    "sfx",
+    "uv",
+    "water",
+    "ball",
+    "pinspot",
+    "importer"
+   ]
+  },
+  "importDefault": {
+   "type": "integer",
+   "description": "stage_import.py seeds this type into a new rig (in this order) and fills it into rig.types on every Maestro stage import"
+  },
+  "importerOnly": {
+   "type": "boolean",
+   "description": "only stage_import.py reads it (types the page has no built-in table for); the page skips it"
+  },
+  "def": {
+   "type": "object",
+   "required": [
+    "label",
+    "kind"
+   ],
+   "description": "the rig.types entry exactly as the page uses it: label, kind, beam / field angles, pan / tilt range, body sizes, colour wheel, gobos, cells ...",
+   "properties": {
+    "label": {
+     "type": "string"
+    },
+    "kind": {
+     "type": "string"
+    },
+    "assumed": {
+     "type": "boolean"
+    },
+    "note": {}
+   }
+  },
+  "match": {
+   "type": "object",
+   "description": "(planned) Maestro profile match for the fixture wizard: manufacturer / model names, attribute signature"
+  }
+ }
+}

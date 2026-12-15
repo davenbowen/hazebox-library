@@ -1,0 +1,96 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "hazebox/rigging.schema.json",
+ "title": "Hazebox rigging piece",
+ "description": "A stand / truss preset. The pieces themselves are drawn in code (rigging.js STAND_TYPES: tbar, tripod, totem, goalpost, truss, box, djbeam, lift), so an item picks one and sets its adjustable parameters; an optional GLB may replace the drawn look later. No built-in rigging items yet (15 Dec): the stands are core code.",
+ "allOf": [
+  {
+   "$ref": "common.schema.json"
+  }
+ ],
+ "type": "object",
+ "required": [
+  "kind"
+ ],
+ "properties": {
+  "type": {
+   "const": "rigging"
+  },
+  "kind": {
+   "enum": [
+    "tbar",
+    "tripod",
+    "totem",
+    "goalpost",
+    "truss",
+    "box",
+    "djbeam",
+    "lift"
+   ]
+  },
+  "params": {
+   "type": "object",
+   "description": "rigging.js STAND_DEFAULTS fields: height, barWidth, base, truss (0.29 / 0.22 / 0.15 m), section (square / triangle), finish (silver / black), support (flown / floor), poleX ...",
+   "properties": {
+    "height": {
+     "type": "number"
+    },
+    "barWidth": {
+     "type": "number"
+    },
+    "base": {
+     "type": "number"
+    },
+    "truss": {
+     "enum": [
+      0.29,
+      0.22,
+      0.15
+     ]
+    },
+    "section": {
+     "enum": [
+      "square",
+      "triangle"
+     ]
+    },
+    "finish": {
+     "enum": [
+      "silver",
+      "black"
+     ]
+    },
+    "support": {
+     "enum": [
+      "flown",
+      "floor"
+     ]
+    }
+   }
+  },
+  "ranges": {
+   "type": "object",
+   "description": "per parameter [min, max] the editor allows",
+   "additionalProperties": {
+    "type": "array",
+    "items": {
+     "type": "number"
+    },
+    "minItems": 2,
+    "maxItems": 2
+   }
+  },
+  "mounts": {
+   "type": "array",
+   "description": "fixture mount points [x, y, z] m in the piece's frame",
+   "items": {
+    "type": "array",
+    "items": {
+     "type": "number"
+    },
+    "minItems": 3,
+    "maxItems": 3
+   }
+  }
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "hazebox/venue.schema.json",
+ "title": "Hazebox venue: starter layout or room preset",
+ "description": "role 'layout': a starter venue layout TEMPLATE (Hazebox starter venue layout TEMPLATES (Claude, 10 Dec 2026). Expand with venue_layouts.js expandLayout(layout, catalogue, room) for any room size; see that file for the format. room = default size; min_room = smallest sensible room. 10 Dec (Venue tab): wall sconces moved off the wall by their measured depth (0.33 m).) role 'room': a room preset (Hazebox room presets (Claude, 10 Dec 2026). walls/ceiling keys reuse Hazebox options (roomdecor.js WALL_FINISHES, ceiling.js CEILING_PRESETS/DETAILS/HOUSE_FITTINGS); items marked NEW need engine work (roadmap: shaped stage + room). floor = room floor (Hazebox floor is a flat colour today). structure = models/ placed by pattern. props = suggested scene_props ids. Front of stage is +Z in Hazebox terms.) Layouts name their room preset in room_preset and props by catalogue key (built-in or library id); installing a layout pulls in the props it needs. Venue items carry no models of their own. Built-ins: static/venues/hazebox.<key>/ and static/rooms/hazebox.<key>/ (split 15 Dec; layout and room keys may repeat, e.g. festival-shed).",
+ "allOf": [
+  {
+   "$ref": "common.schema.json"
+  }
+ ],
+ "type": "object",
+ "required": [
+  "role",
+  "def"
+ ],
+ "properties": {
+  "type": {
+   "const": "venue"
+  },
+  "role": {
+   "enum": [
+    "layout",
+    "room"
+   ]
+  },
+  "def": {
+   "type": "object",
+   "description": "layout: key, label, room_preset, room {w,d,h}, min_room, stage, notes, sets, items [{id, x, z, rotY, ax, az, y, group}], fills, standing, structure, curtain, sky, uplights, mix_k. room: label, size_m, floor, walls, ceiling, structure, props, sky, ground, horizon ...",
+   "properties": {
+    "label": {
+     "type": "string"
+    },
+    "items": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "anyOf": [
+       {
+        "required": [
+         "id"
+        ]
+       },
+       {
+        "required": [
+         "retired"
+        ]
+       }
+      ],
+      "description": "a placed prop {id, x, z, rotY, ax, az, y, group}, or a {retired: note} placeholder kept so later entries keep their index"
+     }
+    },
+    "room_preset": {
+     "type": "string"
+    },
+    "base": {
+     "type": "string",
+     "description": "saved venues (Save to library, 15 Dec): the starter layout key the venue was built from ('blank' for a blank room); the venue loads as that layout + edits, with room / stage / venue as saved"
+    },
+    "snapshot": {
+     "type": "object",
+     "description": "saved venues: {room, stage, venue} as Hazebox had them when saved (room without its lighting zones)"
+    }
+   }
+  }
+ }
+}
