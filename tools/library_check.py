@@ -29,7 +29,7 @@ LIMIT_JSON = 512 * 1024
 ALLOWED_EXT = {".json", ".glb", ".jpg", ".jpeg", ".png"}
 ID_RE = re.compile(r"^[a-z0-9][a-z0-9-]*\.[a-z0-9][a-z0-9-]*$")
 
-# R8: CC0, CC BY, MIT, own work; NC only with the nonCommercial flag; never ND or NoAI.
+# Packaging plan R8 / R10: CC0, CC BY, MIT, own work; NC only with the nonCommercial flag; never ND or NoAI.
 LICENCES = {
     "cc0": "CC0", "cc0 1.0": "CC0", "public domain": "CC0",
     "cc by": "CC BY", "cc by 3.0": "CC BY", "cc by 4.0": "CC BY", "cc-by": "CC BY", "cc-by-4.0": "CC BY",
