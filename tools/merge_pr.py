@@ -76,7 +76,8 @@ def main():
     folders = sorted({"/".join(x.split("/")[:3]) for x in names if x.startswith("items/") and x.count("/") >= 3})
     hr = pr["head"]["repo"]["full_name"] if pr["head"].get("repo") else REPO
     for fo in folders[:10]:
-        if any(f["filename"].startswith(fo + "/") and f["status"] != "removed" for f in files):
+        # passing items always have preview.jpg; otherwise only show it if this PR adds or changes it
+        if passed or any(f["filename"] == fo + "/preview.jpg" and f["status"] != "removed" for f in files):
             pics.append("**%s**<br><img src=\"https://raw.githubusercontent.com/%s/%s/%s/preview.jpg\" width=\"480\">"
                         % (fo[len("items/"):], hr, head, fo))
     if passed and items_only and returning:
