@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.planter-box-timber-1m2",
+ "key": "hazebox-library.planter-box-timber-1m2",
+ "order": 40,
+ "name": "Planter box, timber, 1.25 m",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "planter"
+ ],
+ "size": [
+  1.252,
+  0.453,
+  0.467
+ ],
+ "assets": [
+  {
+   "file": "planter-box-timber-1m2.glb",
+   "creator": "James Ray Cock",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/planter_box_02"
+  }
+ ],
+ "def": {
+  "label": "Planter box, timber, 1.25 m",
+  "file": "planter-box-timber-1m2.glb",
+  "sets": [
+   "rooftop",
+   "backyard",
+   "barn"
+  ],
+  "type": "outdoor",
+  "style": "rustic",
+  "mount": "floor",
+  "size": [
+   1.252,
+   0.453,
+   0.467
+  ],
+  "credit": "James Ray Cock - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

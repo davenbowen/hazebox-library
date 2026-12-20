@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.christmas-wreath",
+ "key": "hazebox-library.christmas-wreath",
+ "order": 4,
+ "name": "Christmas wreath with bow (wall)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "christmas",
+  "wreath"
+ ],
+ "size": [
+  0.739,
+  0.742,
+  0.162
+ ],
+ "assets": [
+  {
+   "file": "christmas-wreath.glb",
+   "creator": "Jerovdl",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/models/b4f80bd5266342ea8588557b0ca79dc0",
+   "title": "Christmas Wreath"
+  }
+ ],
+ "def": {
+  "label": "Christmas wreath with bow (wall)",
+  "file": "christmas-wreath.glb",
+  "sets": [
+   "christmas"
+  ],
+  "type": "decor",
+  "style": "seasonal",
+  "mount": "wall",
+  "size": [
+   0.739,
+   0.742,
+   0.162
+  ],
+  "credit": "Jerovdl - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

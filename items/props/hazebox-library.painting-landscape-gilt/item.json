@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.painting-landscape-gilt",
+ "key": "hazebox-library.painting-landscape-gilt",
+ "order": 58,
+ "name": "Painting, landscape in gilt frame (wall)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "painting",
+  "art"
+ ],
+ "size": [
+  0.603,
+  0.464,
+  0.02
+ ],
+ "assets": [
+  {
+   "file": "painting-landscape-gilt.glb",
+   "creator": "Rob Tuytel, Rico Cilliers",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/fancy_picture_frame_01"
+  }
+ ],
+ "def": {
+  "label": "Painting, landscape in gilt frame (wall)",
+  "file": "painting-landscape-gilt.glb",
+  "sets": [
+   "cabaret",
+   "pub",
+   "theatre"
+  ],
+  "type": "decor",
+  "style": "classic",
+  "mount": "wall",
+  "size": [
+   0.603,
+   0.464,
+   0.02
+  ],
+  "credit": "Rob Tuytel, Rico Cilliers - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

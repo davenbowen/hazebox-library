@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.bistro-set-folding",
+ "key": "hazebox-library.bistro-set-folding",
+ "order": 41,
+ "name": "Bistro table and 2 folding chairs",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "table",
+  "chairs",
+  "outdoor"
+ ],
+ "size": [
+  0.742,
+  0.859,
+  1.717
+ ],
+ "assets": [
+  {
+   "file": "bistro-set-folding.glb",
+   "creator": "James Ray Cock",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/outdoor_table_chair_set_01"
+  }
+ ],
+ "def": {
+  "label": "Bistro table and 2 folding chairs",
+  "file": "bistro-set-folding.glb",
+  "sets": [
+   "rooftop",
+   "cafe",
+   "backyard"
+  ],
+  "type": "furniture",
+  "style": "outdoor",
+  "mount": "floor",
+  "size": [
+   0.742,
+   0.859,
+   1.717
+  ],
+  "credit": "James Ray Cock - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.rocking-chair-timber",
+ "key": "hazebox-library.rocking-chair-timber",
+ "order": 49,
+ "name": "Rocking chair, timber",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "chair"
+ ],
+ "size": [
+  0.708,
+  0.995,
+  0.833
+ ],
+ "assets": [
+  {
+   "file": "rocking-chair-timber.glb",
+   "creator": "Jorge Camacho",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/Rockingchair_01"
+  }
+ ],
+ "def": {
+  "label": "Rocking chair, timber",
+  "file": "rocking-chair-timber.glb",
+  "sets": [
+   "barn",
+   "backyard"
+  ],
+  "type": "seating",
+  "style": "rustic",
+  "mount": "floor",
+  "size": [
+   0.708,
+   0.995,
+   0.833
+  ],
+  "credit": "Jorge Camacho - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.marquee-letters-love",
+ "key": "hazebox-library.marquee-letters-love",
+ "order": 10,
+ "name": "Light-up marquee letters LOVE, 1.2 m",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "marquee",
+  "letters",
+  "wedding",
+  "light-up"
+ ],
+ "size": [
+  3.56,
+  1.264,
+  0.189
+ ],
+ "assets": [
+  {
+   "file": "marquee-letters-love.glb",
+   "creator": "Hazebox Library",
+   "licence": "own"
+  }
+ ],
+ "def": {
+  "label": "Light-up marquee letters LOVE, 1.2 m",
+  "file": "marquee-letters-love.glb",
+  "sets": [
+   "wedding",
+   "event"
+  ],
+  "type": "decor",
+  "style": "party",
+  "mount": "floor",
+  "size": [
+   3.56,
+   1.264,
+   0.189
+  ],
+  "credit": "Hazebox Library (built in code)",
+  "licence": "own",
+  "light": {
+   "kind": "glow",
+   "mapGlow": 1.6
+  }
+ }
+}

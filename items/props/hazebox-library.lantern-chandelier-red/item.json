@@ -1,0 +1,61 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.lantern-chandelier-red",
+ "key": "hazebox-library.lantern-chandelier-red",
+ "order": 61,
+ "name": "Lantern chandelier, red lacquer (ceiling)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "chandelier",
+  "lantern"
+ ],
+ "size": [
+  0.878,
+  0.748,
+  0.879
+ ],
+ "assets": [
+  {
+   "file": "lantern-chandelier-red.glb",
+   "creator": "Kirill Sannikov",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/chinese_chandelier"
+  }
+ ],
+ "def": {
+  "label": "Lantern chandelier, red lacquer (ceiling)",
+  "file": "lantern-chandelier-red.glb",
+  "sets": [
+   "cabaret",
+   "nightclub"
+  ],
+  "type": "lighting",
+  "style": "classic",
+  "mount": "ceiling",
+  "size": [
+   0.878,
+   0.748,
+   0.879
+  ],
+  "credit": "Kirill Sannikov - Poly Haven (CC0)",
+  "licence": "CC0",
+  "light": {
+   "kind": "house",
+   "k": 2400,
+   "glow": 1.2,
+   "cd": 60,
+   "bulbs": [
+    [
+     0,
+     0.35,
+     0
+    ]
+   ],
+   "sprite": 0.4,
+   "pri": 2
+  }
+ }
+}

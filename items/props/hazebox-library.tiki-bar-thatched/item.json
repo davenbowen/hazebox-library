@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.tiki-bar-thatched",
+ "key": "hazebox-library.tiki-bar-thatched",
+ "order": 28,
+ "name": "Tiki bar, thatched, with stools",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "tiki",
+  "bar",
+  "beach"
+ ],
+ "size": [
+  1.785,
+  2.6,
+  1.55
+ ],
+ "assets": [
+  {
+   "file": "tiki-bar-thatched.glb",
+   "creator": "KristaPolito",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/models/e92b5682574a43aab2ef40e0087f5847",
+   "title": "Tiki Bar and Pineapple Drinks"
+  }
+ ],
+ "def": {
+  "label": "Tiki bar, thatched, with stools",
+  "file": "tiki-bar-thatched.glb",
+  "sets": [
+   "beach",
+   "backyard"
+  ],
+  "type": "bar",
+  "style": "tropical",
+  "mount": "floor",
+  "size": [
+   1.785,
+   2.6,
+   1.55
+  ],
+  "credit": "KristaPolito - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

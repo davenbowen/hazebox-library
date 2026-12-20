@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.ottoman-leather",
+ "key": "hazebox-library.ottoman-leather",
+ "order": 53,
+ "name": "Ottoman, brown leather",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "ottoman"
+ ],
+ "size": [
+  0.885,
+  0.624,
+  0.621
+ ],
+ "assets": [
+  {
+   "file": "ottoman-leather.glb",
+   "creator": "Caspian Fortune",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/Ottoman_01"
+  }
+ ],
+ "def": {
+  "label": "Ottoman, brown leather",
+  "file": "ottoman-leather.glb",
+  "sets": [
+   "cabaret",
+   "lounge",
+   "corporate"
+  ],
+  "type": "seating",
+  "style": "lounge",
+  "mount": "floor",
+  "size": [
+   0.885,
+   0.624,
+   0.621
+  ],
+  "credit": "Caspian Fortune - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

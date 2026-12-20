@@ -1,0 +1,53 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.neon-sign-motel-pole",
+ "key": "hazebox-library.neon-sign-motel-pole",
+ "order": 16,
+ "name": "Neon sign MOTEL on a pole, 3.5 m",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "neon",
+  "sign",
+  "retro"
+ ],
+ "size": [
+  0.911,
+  3.5,
+  0.16
+ ],
+ "assets": [
+  {
+   "file": "neon-sign-motel-pole.glb",
+   "creator": "Black_vizual",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/models/794708f56b4e454caec677701781bca0",
+   "title": "Neon sign Motel in 3 types"
+  }
+ ],
+ "def": {
+  "label": "Neon sign MOTEL on a pole, 3.5 m",
+  "file": "neon-sign-motel-pole.glb",
+  "sets": [
+   "rooftop",
+   "pub",
+   "festival"
+  ],
+  "type": "signage",
+  "style": "neon",
+  "mount": "floor",
+  "size": [
+   0.911,
+   3.5,
+   0.16
+  ],
+  "credit": "Black_vizual - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0",
+  "light": {
+   "kind": "glow",
+   "mapGlow": 1.6
+  }
+ }
+}

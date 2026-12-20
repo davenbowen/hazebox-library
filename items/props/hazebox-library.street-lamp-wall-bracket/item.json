@@ -1,0 +1,65 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.street-lamp-wall-bracket",
+ "key": "hazebox-library.street-lamp-wall-bracket",
+ "order": 39,
+ "name": "Street lantern on a wall bracket",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "lantern",
+  "wall lamp"
+ ],
+ "size": [
+  0.386,
+  1.675,
+  0.807
+ ],
+ "assets": [
+  {
+   "file": "street-lamp-wall-bracket.glb",
+   "creator": "Josh Dean",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/street_lamp_02"
+  }
+ ],
+ "def": {
+  "label": "Street lantern on a wall bracket",
+  "file": "street-lamp-wall-bracket.glb",
+  "sets": [
+   "rooftop",
+   "pub",
+   "barn"
+  ],
+  "type": "lighting",
+  "style": "street",
+  "mount": "wall",
+  "size": [
+   0.386,
+   1.675,
+   0.807
+  ],
+  "credit": "Josh Dean - Poly Haven (CC0)",
+  "licence": "CC0",
+  "light": {
+   "kind": "lamp",
+   "k": 2700,
+   "glow": 1.2,
+   "cd": 60,
+   "bulbs": [
+    [
+     0,
+     1.128,
+     0.21
+    ]
+   ],
+   "sprite": 0.35,
+   "pri": 2,
+   "mats": [
+    "street_lamp_02_glass"
+   ]
+  }
+ }
+}

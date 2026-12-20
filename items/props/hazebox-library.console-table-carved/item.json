@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.console-table-carved",
+ "key": "hazebox-library.console-table-carved",
+ "order": 56,
+ "name": "Console table, carved dark timber",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "console"
+ ],
+ "size": [
+  1.543,
+  0.949,
+  0.589
+ ],
+ "assets": [
+  {
+   "file": "console-table-carved.glb",
+   "creator": "Kirill Sannikov",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/ClassicConsole_01"
+  }
+ ],
+ "def": {
+  "label": "Console table, carved dark timber",
+  "file": "console-table-carved.glb",
+  "sets": [
+   "cabaret",
+   "wedding",
+   "theatre"
+  ],
+  "type": "furniture",
+  "style": "classic",
+  "mount": "floor",
+  "size": [
+   1.543,
+   0.949,
+   0.589
+  ],
+  "credit": "Kirill Sannikov - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

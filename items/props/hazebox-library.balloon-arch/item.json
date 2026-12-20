@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.balloon-arch",
+ "key": "hazebox-library.balloon-arch",
+ "order": 5,
+ "name": "Balloon arch, pastel, 3.5 m",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "balloons",
+  "arch",
+  "party"
+ ],
+ "size": [
+  3.488,
+  2.598,
+  0.753
+ ],
+ "assets": [
+  {
+   "file": "balloon-arch.glb",
+   "creator": "syedabbas0815",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/models/f5582aebdbc4438684916c0b989f6cb7",
+   "title": "Celebration Arch"
+  }
+ ],
+ "def": {
+  "label": "Balloon arch, pastel, 3.5 m",
+  "file": "balloon-arch.glb",
+  "sets": [
+   "event",
+   "wedding",
+   "corporate"
+  ],
+  "type": "decor",
+  "style": "party",
+  "mount": "floor",
+  "size": [
+   3.488,
+   2.598,
+   0.753
+  ],
+  "credit": "syedabbas0815 - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

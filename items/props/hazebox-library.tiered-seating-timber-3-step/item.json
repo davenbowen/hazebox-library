@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.tiered-seating-timber-3-step",
+ "key": "hazebox-library.tiered-seating-timber-3-step",
+ "order": 27,
+ "name": "Tiered seating, timber, 3 steps, 3.3 m",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "bleachers",
+  "tiered seating"
+ ],
+ "size": [
+  3.293,
+  1.074,
+  1.875
+ ],
+ "assets": [
+  {
+   "file": "tiered-seating-timber-3-step.glb",
+   "creator": "daedalJS",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/models/2cb49ee9a63741d489c0ec2606c3f98e",
+   "title": "Cheap Seats Short"
+  }
+ ],
+ "def": {
+  "label": "Tiered seating, timber, 3 steps, 3.3 m",
+  "file": "tiered-seating-timber-3-step.glb",
+  "sets": [
+   "school-hall",
+   "church",
+   "theatre"
+  ],
+  "type": "seating",
+  "style": "sport",
+  "mount": "floor",
+  "size": [
+   3.293,
+   1.074,
+   1.875
+  ],
+  "credit": "daedalJS - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

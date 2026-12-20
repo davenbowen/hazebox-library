@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.basketball-hoop-post",
+ "key": "hazebox-library.basketball-hoop-post",
+ "order": 24,
+ "name": "Basketball hoop on a square post",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "basketball",
+  "gym"
+ ],
+ "size": [
+  1.829,
+  4.098,
+  2.174
+ ],
+ "assets": [
+  {
+   "file": "basketball-hoop-post.glb",
+   "creator": "nimrodassaf",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/models/a30a5de53a6748c39cbd2923946b5993",
+   "title": "Basketball Hoop Panel"
+  }
+ ],
+ "def": {
+  "label": "Basketball hoop on a square post",
+  "file": "basketball-hoop-post.glb",
+  "sets": [
+   "school-hall"
+  ],
+  "type": "sport",
+  "style": "sport",
+  "mount": "floor",
+  "size": [
+   1.829,
+   4.098,
+   2.174
+  ],
+  "credit": "nimrodassaf - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

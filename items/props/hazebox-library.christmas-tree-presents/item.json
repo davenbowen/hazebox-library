@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.christmas-tree-presents",
+ "key": "hazebox-library.christmas-tree-presents",
+ "order": 0,
+ "name": "Christmas tree with presents, 2.2 m",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "christmas",
+  "tree",
+  "seasonal"
+ ],
+ "size": [
+  1.285,
+  2.227,
+  1.283
+ ],
+ "assets": [
+  {
+   "file": "christmas-tree-presents.glb",
+   "creator": "jeandiz",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/models/1fd1cdc4c2d94ecfa8d80a25f1818e8c",
+   "title": "2.5k Followers Christmas Special"
+  }
+ ],
+ "def": {
+  "label": "Christmas tree with presents, 2.2 m",
+  "file": "christmas-tree-presents.glb",
+  "sets": [
+   "christmas",
+   "event",
+   "wedding"
+  ],
+  "type": "decor",
+  "style": "seasonal",
+  "mount": "floor",
+  "size": [
+   1.285,
+   2.227,
+   1.283
+  ],
+  "credit": "jeandiz - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

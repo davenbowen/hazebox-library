@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.church-pew-panelled",
+ "key": "hazebox-library.church-pew-panelled",
+ "order": 18,
+ "name": "Church pew, dark panelled, 2.7 m",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "church",
+  "pew",
+  "seating"
+ ],
+ "size": [
+  2.691,
+  1,
+  0.538
+ ],
+ "assets": [
+  {
+   "file": "church-pew-panelled.glb",
+   "creator": "Cry11y",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/models/ec58359843354bd59c14bfb425366822",
+   "title": "Dark cathedral pew"
+  }
+ ],
+ "def": {
+  "label": "Church pew, dark panelled, 2.7 m",
+  "file": "church-pew-panelled.glb",
+  "sets": [
+   "church"
+  ],
+  "type": "seating",
+  "style": "traditional",
+  "mount": "floor",
+  "size": [
+   2.691,
+   1,
+   0.538
+  ],
+  "credit": "Cry11y - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

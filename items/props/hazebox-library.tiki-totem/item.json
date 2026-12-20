@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.tiki-totem",
+ "key": "hazebox-library.tiki-totem",
+ "order": 31,
+ "name": "Tiki totem, carved, 1.8 m",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "tiki",
+  "totem"
+ ],
+ "size": [
+  0.853,
+  1.8,
+  0.856
+ ],
+ "assets": [
+  {
+   "file": "tiki-totem.glb",
+   "creator": "Dav1d-",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/models/a6131829d7834be7a8522ffe099343b7",
+   "title": "Totem Tiki 4"
+  }
+ ],
+ "def": {
+  "label": "Tiki totem, carved, 1.8 m",
+  "file": "tiki-totem.glb",
+  "sets": [
+   "beach"
+  ],
+  "type": "decor",
+  "style": "tropical",
+  "mount": "floor",
+  "size": [
+   0.853,
+   1.8,
+   0.856
+  ],
+  "credit": "Dav1d- - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

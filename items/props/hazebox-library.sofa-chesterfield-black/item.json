@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.sofa-chesterfield-black",
+ "key": "hazebox-library.sofa-chesterfield-black",
+ "order": 54,
+ "name": "Sofa, black chesterfield, 1.8 m",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "sofa"
+ ],
+ "size": [
+  1.807,
+  0.709,
+  0.818
+ ],
+ "assets": [
+  {
+   "file": "sofa-chesterfield-black.glb",
+   "creator": "Kirill Sannikov",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/sofa_02"
+  }
+ ],
+ "def": {
+  "label": "Sofa, black chesterfield, 1.8 m",
+  "file": "sofa-chesterfield-black.glb",
+  "sets": [
+   "cabaret",
+   "nightclub",
+   "lounge"
+  ],
+  "type": "seating",
+  "style": "lounge",
+  "mount": "floor",
+  "size": [
+   1.807,
+   0.709,
+   0.818
+  ],
+  "credit": "Kirill Sannikov - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

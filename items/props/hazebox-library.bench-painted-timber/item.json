@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.bench-painted-timber",
+ "key": "hazebox-library.bench-painted-timber",
+ "order": 21,
+ "name": "Bench, painted timber, 1.2 m",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "bench"
+ ],
+ "size": [
+  1.165,
+  0.889,
+  0.497
+ ],
+ "assets": [
+  {
+   "file": "bench-painted-timber.glb",
+   "creator": "Kirill Sannikov",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/painted_wooden_bench"
+  }
+ ],
+ "def": {
+  "label": "Bench, painted timber, 1.2 m",
+  "file": "bench-painted-timber.glb",
+  "sets": [
+   "church",
+   "barn",
+   "backyard"
+  ],
+  "type": "seating",
+  "style": "rustic",
+  "mount": "floor",
+  "size": [
+   1.165,
+   0.889,
+   0.497
+  ],
+  "credit": "Kirill Sannikov - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

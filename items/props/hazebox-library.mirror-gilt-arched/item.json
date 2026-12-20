@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.mirror-gilt-arched",
+ "key": "hazebox-library.mirror-gilt-arched",
+ "order": 57,
+ "name": "Mirror, gilt arched (wall)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "mirror"
+ ],
+ "size": [
+  0.486,
+  0.744,
+  0.026
+ ],
+ "assets": [
+  {
+   "file": "mirror-gilt-arched.glb",
+   "creator": "James Ray Cock",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/ornate_mirror_01"
+  }
+ ],
+ "def": {
+  "label": "Mirror, gilt arched (wall)",
+  "file": "mirror-gilt-arched.glb",
+  "sets": [
+   "cabaret",
+   "wedding",
+   "theatre"
+  ],
+  "type": "decor",
+  "style": "classic",
+  "mount": "wall",
+  "size": [
+   0.486,
+   0.744,
+   0.026
+  ],
+  "credit": "James Ray Cock - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

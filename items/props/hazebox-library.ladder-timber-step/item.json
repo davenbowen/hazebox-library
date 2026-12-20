@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.ladder-timber-step",
+ "key": "hazebox-library.ladder-timber-step",
+ "order": 47,
+ "name": "Step ladder, timber (decor)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "ladder"
+ ],
+ "size": [
+  0.959,
+  1.335,
+  0.5
+ ],
+ "assets": [
+  {
+   "file": "ladder-timber-step.glb",
+   "creator": "Miroslav Turura",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/wooden_ladder"
+  }
+ ],
+ "def": {
+  "label": "Step ladder, timber (decor)",
+  "file": "ladder-timber-step.glb",
+  "sets": [
+   "barn",
+   "backyard"
+  ],
+  "type": "decor",
+  "style": "rustic",
+  "mount": "floor",
+  "size": [
+   0.959,
+   1.335,
+   0.5
+  ],
+  "credit": "Miroslav Turura - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

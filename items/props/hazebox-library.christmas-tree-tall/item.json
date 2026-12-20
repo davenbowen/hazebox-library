@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.christmas-tree-tall",
+ "key": "hazebox-library.christmas-tree-tall",
+ "order": 1,
+ "name": "Christmas tree, tall with lights, 3.1 m",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "christmas",
+  "tree",
+  "seasonal"
+ ],
+ "size": [
+  1.838,
+  3.077,
+  1.741
+ ],
+ "assets": [
+  {
+   "file": "christmas-tree-tall.glb",
+   "creator": "anybody",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/models/97a40736d2e149e5b0af1e856abb00d3",
+   "title": "XMas Tree"
+  }
+ ],
+ "def": {
+  "label": "Christmas tree, tall with lights, 3.1 m",
+  "file": "christmas-tree-tall.glb",
+  "sets": [
+   "christmas",
+   "event"
+  ],
+  "type": "decor",
+  "style": "seasonal",
+  "mount": "floor",
+  "size": [
+   1.838,
+   3.077,
+   1.741
+  ],
+  "credit": "anybody - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

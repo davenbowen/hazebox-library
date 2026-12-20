@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.tiki-torch",
+ "key": "hazebox-library.tiki-torch",
+ "order": 30,
+ "name": "Tiki torch, 2 m",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "tiki",
+  "torch"
+ ],
+ "size": [
+  0.127,
+  2,
+  0.127
+ ],
+ "assets": [
+  {
+   "file": "tiki-torch.glb",
+   "creator": "duz_vr",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/models/8f9ceeff9f264a2688e7280e0d379c3f",
+   "title": "Outdoor Torch"
+  }
+ ],
+ "def": {
+  "label": "Tiki torch, 2 m",
+  "file": "tiki-torch.glb",
+  "sets": [
+   "beach",
+   "backyard"
+  ],
+  "type": "outdoor",
+  "style": "tropical",
+  "mount": "floor",
+  "size": [
+   0.127,
+   2,
+   0.127
+  ],
+  "credit": "duz_vr - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0",
+  "light": {
+   "kind": "lamp",
+   "k": 1900,
+   "glow": 1.2,
+   "cd": 8,
+   "bulbs": [
+    [
+     0,
+     1.9,
+     0
+    ]
+   ],
+   "sprite": 0.25,
+   "pri": 3
+  }
+ }
+}

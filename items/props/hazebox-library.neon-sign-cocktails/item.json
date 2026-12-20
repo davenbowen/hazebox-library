@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.neon-sign-cocktails",
+ "key": "hazebox-library.neon-sign-cocktails",
+ "order": 15,
+ "name": "Neon sign COCKTAILS (wall)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "neon",
+  "sign",
+  "bar"
+ ],
+ "size": [
+  1.2,
+  0.183,
+  0.123
+ ],
+ "assets": [
+  {
+   "file": "neon-sign-cocktails.glb",
+   "creator": "jqueary1991",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/models/1698da3aa0c94ac2bdbc0f38ad178e04",
+   "title": "Cocktails Neon Sign"
+  }
+ ],
+ "def": {
+  "label": "Neon sign COCKTAILS (wall)",
+  "file": "neon-sign-cocktails.glb",
+  "sets": [
+   "pub",
+   "nightclub",
+   "rooftop",
+   "beach"
+  ],
+  "type": "signage",
+  "style": "neon",
+  "mount": "wall",
+  "size": [
+   1.2,
+   0.183,
+   0.123
+  ],
+  "credit": "jqueary1991 - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0",
+  "light": {
+   "kind": "glow",
+   "mapGlow": 1.6
+  }
+ }
+}

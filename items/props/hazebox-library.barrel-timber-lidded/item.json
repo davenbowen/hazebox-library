@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.barrel-timber-lidded",
+ "key": "hazebox-library.barrel-timber-lidded",
+ "order": 45,
+ "name": "Barrel, old timber with lid",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "barrel"
+ ],
+ "size": [
+  0.743,
+  0.917,
+  0.743
+ ],
+ "assets": [
+  {
+   "file": "barrel-timber-lidded.glb",
+   "creator": "James Ray Cock",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/wooden_barrels_01"
+  }
+ ],
+ "def": {
+  "label": "Barrel, old timber with lid",
+  "file": "barrel-timber-lidded.glb",
+  "sets": [
+   "barn",
+   "pub"
+  ],
+  "type": "decor",
+  "style": "rustic",
+  "mount": "floor",
+  "size": [
+   0.743,
+   0.917,
+   0.743
+  ],
+  "credit": "James Ray Cock - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

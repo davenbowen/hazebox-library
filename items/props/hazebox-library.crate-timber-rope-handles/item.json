@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.crate-timber-rope-handles",
+ "key": "hazebox-library.crate-timber-rope-handles",
+ "order": 46,
+ "name": "Crate, timber with rope handles",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "crate"
+ ],
+ "size": [
+  0.825,
+  0.35,
+  0.409
+ ],
+ "assets": [
+  {
+   "file": "crate-timber-rope-handles.glb",
+   "creator": "James Ray Cock",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/wooden_crate_01"
+  }
+ ],
+ "def": {
+  "label": "Crate, timber with rope handles",
+  "file": "crate-timber-rope-handles.glb",
+  "sets": [
+   "barn",
+   "pub"
+  ],
+  "type": "decor",
+  "style": "rustic",
+  "mount": "floor",
+  "size": [
+   0.825,
+   0.35,
+   0.409
+  ],
+  "credit": "James Ray Cock - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.grandfather-clock",
+ "key": "hazebox-library.grandfather-clock",
+ "order": 60,
+ "name": "Grandfather clock, 2.2 m",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "clock"
+ ],
+ "size": [
+  0.626,
+  2.191,
+  0.427
+ ],
+ "assets": [
+  {
+   "file": "grandfather-clock.glb",
+   "creator": "Yann Kervran, James Ray Cock",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/vintage_grandfather_clock_01"
+  }
+ ],
+ "def": {
+  "label": "Grandfather clock, 2.2 m",
+  "file": "grandfather-clock.glb",
+  "sets": [
+   "cabaret",
+   "pub",
+   "theatre"
+  ],
+  "type": "decor",
+  "style": "classic",
+  "mount": "floor",
+  "size": [
+   0.626,
+   2.191,
+   0.427
+  ],
+  "credit": "Yann Kervran, James Ray Cock - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.deck-chair-striped",
+ "key": "hazebox-library.deck-chair-striped",
+ "order": 35,
+ "name": "Deck chair, striped canvas",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "deck chair",
+  "beach"
+ ],
+ "size": [
+  0.59,
+  0.851,
+  1.102
+ ],
+ "assets": [
+  {
+   "file": "deck-chair-striped.glb",
+   "creator": "klaxoneer",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/models/3e6b91194c6348c0bc0c88d8d2f83cfd",
+   "title": "Lazy Deck Chair"
+  }
+ ],
+ "def": {
+  "label": "Deck chair, striped canvas",
+  "file": "deck-chair-striped.glb",
+  "sets": [
+   "beach",
+   "backyard"
+  ],
+  "type": "seating",
+  "style": "tropical",
+  "mount": "floor",
+  "size": [
+   0.59,
+   0.851,
+   1.102
+  ],
+  "credit": "klaxoneer - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

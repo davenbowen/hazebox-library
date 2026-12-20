@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.surfboards-row-4",
+ "key": "hazebox-library.surfboards-row-4",
+ "order": 36,
+ "name": "Surfboards standing, row of 4",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "surfboard",
+  "beach"
+ ],
+ "size": [
+  2.921,
+  2.049,
+  0.188
+ ],
+ "assets": [
+  {
+   "file": "surfboards-row-4.glb",
+   "creator": "Saritasa",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/models/e79d7347ea4e4d6fbb649200d4911592",
+   "title": "Free Surfboards"
+  }
+ ],
+ "def": {
+  "label": "Surfboards standing, row of 4",
+  "file": "surfboards-row-4.glb",
+  "sets": [
+   "beach"
+  ],
+  "type": "decor",
+  "style": "tropical",
+  "mount": "floor",
+  "size": [
+   2.921,
+   2.049,
+   0.188
+  ],
+  "credit": "Saritasa - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

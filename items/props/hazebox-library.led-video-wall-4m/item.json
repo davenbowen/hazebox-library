@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.led-video-wall-4m",
+ "key": "hazebox-library.led-video-wall-4m",
+ "order": 11,
+ "name": "LED video wall 4 x 2.5 m on ground stack",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "led wall",
+  "screen",
+  "video"
+ ],
+ "size": [
+  4.04,
+  3.72,
+  1.2
+ ],
+ "assets": [
+  {
+   "file": "led-video-wall-4m.glb",
+   "creator": "Hazebox Library",
+   "licence": "own"
+  }
+ ],
+ "def": {
+  "label": "LED video wall 4 x 2.5 m on ground stack",
+  "file": "led-video-wall-4m.glb",
+  "sets": [
+   "event",
+   "corporate",
+   "nightclub",
+   "festival"
+  ],
+  "type": "av",
+  "style": "technical",
+  "mount": "floor",
+  "size": [
+   4.04,
+   3.72,
+   1.2
+  ],
+  "credit": "Hazebox Library (built in code)",
+  "licence": "own",
+  "light": {
+   "kind": "glow",
+   "mapGlow": 1.6
+  }
+ }
+}

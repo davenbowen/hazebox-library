@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.red-carpet-runner-6m",
+ "key": "hazebox-library.red-carpet-runner-6m",
+ "order": 13,
+ "name": "Red carpet runner 1.2 x 6 m",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "carpet",
+  "runner"
+ ],
+ "size": [
+  1.2,
+  0.016,
+  6
+ ],
+ "assets": [
+  {
+   "file": "red-carpet-runner-6m.glb",
+   "creator": "Hazebox Library",
+   "licence": "own"
+  }
+ ],
+ "def": {
+  "label": "Red carpet runner 1.2 x 6 m",
+  "file": "red-carpet-runner-6m.glb",
+  "sets": [
+   "event",
+   "wedding",
+   "corporate"
+  ],
+  "type": "floor",
+  "style": "formal",
+  "mount": "floor",
+  "size": [
+   1.2,
+   0.016,
+   6
+  ],
+  "credit": "Hazebox Library (built in code)",
+  "licence": "own"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.garden-arbour-white-bench",
+ "key": "hazebox-library.garden-arbour-white-bench",
+ "order": 50,
+ "name": "Garden arbour, white lattice with bench",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "arbour",
+  "arch",
+  "wedding"
+ ],
+ "size": [
+  2.312,
+  2.3,
+  0.937
+ ],
+ "assets": [
+  {
+   "file": "garden-arbour-white-bench.glb",
+   "creator": "alex999m",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/models/eca838f2af7b4969813747fbc64f207f",
+   "title": "Pergola"
+  }
+ ],
+ "def": {
+  "label": "Garden arbour, white lattice with bench",
+  "file": "garden-arbour-white-bench.glb",
+  "sets": [
+   "wedding",
+   "backyard",
+   "barn"
+  ],
+  "type": "decor",
+  "style": "garden",
+  "mount": "floor",
+  "size": [
+   2.312,
+   2.3,
+   0.937
+  ],
+  "credit": "alex999m - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

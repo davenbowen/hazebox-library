@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.school-chair",
+ "key": "hazebox-library.school-chair",
+ "order": 22,
+ "name": "School chair, blue shell",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "school",
+  "chair"
+ ],
+ "size": [
+  0.566,
+  1.006,
+  0.675
+ ],
+ "assets": [
+  {
+   "file": "school-chair.glb",
+   "creator": "Ethan Place",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/SchoolChair_01"
+  }
+ ],
+ "def": {
+  "label": "School chair, blue shell",
+  "file": "school-chair.glb",
+  "sets": [
+   "school-hall"
+  ],
+  "type": "seating",
+  "style": "school",
+  "mount": "floor",
+  "size": [
+   0.566,
+   1.006,
+   0.675
+  ],
+  "credit": "Ethan Place - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

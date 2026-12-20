@@ -1,0 +1,69 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.work-lights-tripod-twin",
+ "key": "hazebox-library.work-lights-tripod-twin",
+ "order": 65,
+ "name": "Work lights, twin on a tripod, 1.8 m",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "work light",
+  "flood"
+ ],
+ "size": [
+  0.778,
+  1.788,
+  1.282
+ ],
+ "assets": [
+  {
+   "file": "work-lights-tripod-twin.glb",
+   "creator": "James Ray Cock",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/flood_lights"
+  }
+ ],
+ "def": {
+  "label": "Work lights, twin on a tripod, 1.8 m",
+  "file": "work-lights-tripod-twin.glb",
+  "sets": [
+   "festival",
+   "backyard"
+  ],
+  "type": "lighting",
+  "style": "technical",
+  "mount": "floor",
+  "size": [
+   0.778,
+   1.788,
+   1.282
+  ],
+  "credit": "James Ray Cock - Poly Haven (CC0)",
+  "licence": "CC0",
+  "light": {
+   "kind": "lamp",
+   "k": 5000,
+   "glow": 1.0,
+   "cd": 200,
+   "bulbs": [
+    [
+     -0.2,
+     1.571,
+     0.32
+    ],
+    [
+     0.2,
+     1.571,
+     0.32
+    ]
+   ],
+   "sprite": 0.3,
+   "pri": 2,
+   "mats": [
+    "flood_lights_glass"
+   ]
+  }
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.street-lamp-classic-3m9",
+ "key": "hazebox-library.street-lamp-classic-3m9",
+ "order": 38,
+ "name": "Street lamp, classic post, 3.9 m",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "street lamp"
+ ],
+ "size": [
+  0.704,
+  3.871,
+  0.386
+ ],
+ "assets": [
+  {
+   "file": "street-lamp-classic-3m9.glb",
+   "creator": "Josh Dean",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/street_lamp_01"
+  }
+ ],
+ "def": {
+  "label": "Street lamp, classic post, 3.9 m",
+  "file": "street-lamp-classic-3m9.glb",
+  "sets": [
+   "rooftop",
+   "backyard",
+   "festival"
+  ],
+  "type": "lighting",
+  "style": "street",
+  "mount": "floor",
+  "size": [
+   0.704,
+   3.871,
+   0.386
+  ],
+  "credit": "Josh Dean - Poly Haven (CC0)",
+  "licence": "CC0",
+  "light": {
+   "kind": "lamp",
+   "k": 3000,
+   "glow": 1.2,
+   "cd": 150,
+   "bulbs": [
+    [
+     0,
+     3.324,
+     0
+    ]
+   ],
+   "sprite": 0.4,
+   "pri": 2,
+   "mats": [
+    "street_lamp_01_glass"
+   ]
+  }
+ }
+}

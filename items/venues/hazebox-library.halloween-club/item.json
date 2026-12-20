@@ -1,0 +1,224 @@
+{
+ "schema": 1,
+ "type": "venue",
+ "role": "layout",
+ "id": "hazebox-library.halloween-club",
+ "name": "Halloween club night",
+ "version": 1,
+ "author": "Hazebox Library",
+ "description": "The black-box rock club dressed for Halloween: carved jack-o-lanterns on the stage lip and the poseur tables, pumpkin piles beside the stage and by the bar, standing room in front, booths down one wall, bar across the back.",
+ "tags": [
+  "halloween",
+  "club",
+  "standing room"
+ ],
+ "size": [
+  12,
+  4.5,
+  18.3
+ ],
+ "assets": [],
+ "requires": [
+  "hazebox-library.jack-o-lantern",
+  "hazebox-library.pumpkins-carved-trio"
+ ],
+ "def": {
+  "label": "Halloween club night",
+  "base": "rock-club-gig",
+  "notes": "The black-box rock club dressed for Halloween: carved jack-o-lanterns on the stage lip and the poseur tables, pumpkin piles beside the stage and by the bar, standing room in front, booths down one wall, bar across the back.",
+  "room": {
+   "w": 12,
+   "d": 18.3,
+   "h": 4.5
+  },
+  "min_room": {
+   "w": 4,
+   "d": 4
+  },
+  "stage": {
+   "w": 7,
+   "d": 3.5,
+   "h": 1
+  },
+  "sets": [
+   "library"
+  ],
+  "snapshot": {
+   "room": {
+    "width": 12,
+    "depth": 18.3,
+    "height": 4.5,
+    "curtain": {
+     "on": true,
+     "overlap": 0.5,
+     "pipe": 4,
+     "fabric": "black"
+    },
+    "walls": {
+     "side": "blackBrick",
+     "front": "acoustic"
+    },
+    "sideDrapes": {
+     "on": true,
+     "fabric": "black",
+     "length": 4.8
+    },
+    "windows": {
+     "on": false,
+     "wall": "right"
+    },
+    "ceiling": {
+     "finish": "paintedBlack",
+     "overStage": "same",
+     "fitting": "pendant",
+     "fade": true,
+     "beams": true,
+     "ducts": true,
+     "tray": true,
+     "fans": false,
+     "cornice": false,
+     "borders": false,
+     "trusses": false,
+     "servicesOverStage": false
+    }
+   },
+   "stage": {
+    "width": 7,
+    "depth": 3.5,
+    "riser": 1,
+    "fromBackWall": 0,
+    "surface": "blackCarpet",
+    "skirt": true
+   },
+   "venue": {
+    "tpl": "rock-club-gig",
+    "edits": {
+     "removed": [],
+     "moved": {},
+     "added": [
+      {
+       "id": "hazebox-library.jack-o-lantern",
+       "ax": "C",
+       "az": "F",
+       "x": -3.2,
+       "z": -0.3,
+       "y": 1,
+       "rotY": 10
+      },
+      {
+       "id": "hazebox-library.jack-o-lantern",
+       "ax": "C",
+       "az": "F",
+       "x": 3.2,
+       "z": -0.3,
+       "y": 1,
+       "rotY": -10
+      },
+      {
+       "id": "hazebox-library.pumpkins-carved-trio",
+       "ax": "R",
+       "az": "F",
+       "x": -1.1,
+       "z": 0.5,
+       "y": 0,
+       "rotY": -25
+      },
+      {
+       "id": "hazebox-library.jack-o-lantern",
+       "ax": "C",
+       "az": "F",
+       "x": 2,
+       "z": 8.3,
+       "y": 1.1,
+       "rotY": 0
+      },
+      {
+       "id": "hazebox-library.jack-o-lantern",
+       "ax": "C",
+       "az": "F",
+       "x": 1,
+       "z": 10.9,
+       "y": 1.1,
+       "rotY": 30
+      },
+      {
+       "id": "hazebox-library.jack-o-lantern",
+       "ax": "R",
+       "az": "F",
+       "x": -2,
+       "z": 9.5,
+       "y": 1.1,
+       "rotY": -20
+      },
+      {
+       "id": "hazebox-library.jack-o-lantern",
+       "ax": "R",
+       "az": "F",
+       "x": -1.6,
+       "z": 6.5,
+       "y": 1.1,
+       "rotY": 200
+      },
+      {
+       "id": "hazebox-library.pumpkins-carved-trio",
+       "ax": "C",
+       "az": "B",
+       "x": -3.2,
+       "z": -2.7,
+       "y": 0,
+       "rotY": 180
+      },
+      {
+       "id": "hazebox-library.pumpkins-carved-trio",
+       "ax": "R",
+       "az": "F",
+       "x": -0.6,
+       "z": 1.1,
+       "y": 0,
+       "rotY": -90
+      },
+      {
+       "id": "hazebox-library.pumpkins-carved-trio",
+       "ax": "L",
+       "az": "F",
+       "x": 0.7,
+       "z": 1.1,
+       "y": 0,
+       "rotY": 90
+      }
+     ]
+    },
+    "floor": {
+     "tex": "concrete_floor_painted",
+     "tile": 2,
+     "tint": null
+    },
+    "look": "textured",
+    "crowd": {
+     "fill": 0.7,
+     "density": 1,
+     "seed": 1,
+     "mix": {
+      "seat": 1,
+      "perch": 1,
+      "stand": 1,
+      "dance": 1
+     }
+    },
+    "uplights": {
+     "on": false,
+     "colour": "amber",
+     "spacing": 2.5,
+     "level": 1
+    },
+    "preset": "rock-club",
+    "paFit": {
+     "sig": "12,18.3,4.5,7,3.5,1,0",
+     "snap": "[[[\"pa-jbl-srx718s\",-4.05,3.12,0,8,1],[\"pa-line-array-6-hang\",-3.7,4.21,2.4,8,1],[\"pa-jbl-srx718s\",4.05,3.12,0,-8,1],[\"pa-line-array-6-hang\",3.7,4.21,2.4,-8,1]],[]]"
+    },
+    "models": "textured",
+    "stageModels": "textured"
+   }
+  }
+ }
+}

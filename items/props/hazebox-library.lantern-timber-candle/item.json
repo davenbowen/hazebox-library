@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.lantern-timber-candle",
+ "key": "hazebox-library.lantern-timber-candle",
+ "order": 51,
+ "name": "Lantern, timber with candle (floor or table)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "lantern"
+ ],
+ "size": [
+  0.221,
+  0.53,
+  0.235
+ ],
+ "assets": [
+  {
+   "file": "lantern-timber-candle.glb",
+   "creator": "James Ray Cock",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/wooden_lantern_01"
+  }
+ ],
+ "def": {
+  "label": "Lantern, timber with candle (floor or table)",
+  "file": "lantern-timber-candle.glb",
+  "sets": [
+   "barn",
+   "wedding",
+   "backyard"
+  ],
+  "type": "lighting",
+  "style": "rustic",
+  "mount": "table-top",
+  "size": [
+   0.221,
+   0.53,
+   0.235
+  ],
+  "credit": "James Ray Cock - Poly Haven (CC0)",
+  "licence": "CC0",
+  "light": {
+   "kind": "lamp",
+   "k": 1900,
+   "glow": 0.9,
+   "cd": 4,
+   "bulbs": [
+    [
+     0,
+     0.186,
+     0
+    ]
+   ],
+   "sprite": 0.15,
+   "pri": 3,
+   "mats": [
+    "wooden_lantern_01_glass"
+   ]
+  }
+ }
+}

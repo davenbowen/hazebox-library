@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.candlestick-timber",
+ "key": "hazebox-library.candlestick-timber",
+ "order": 20,
+ "name": "Candlestick, timber (table)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "candle"
+ ],
+ "size": [
+  0.097,
+  0.22,
+  0.099
+ ],
+ "assets": [
+  {
+   "file": "candlestick-timber.glb",
+   "creator": "Josh Dean",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/wooden_candlestick"
+  }
+ ],
+ "def": {
+  "label": "Candlestick, timber (table)",
+  "file": "candlestick-timber.glb",
+  "sets": [
+   "church",
+   "barn",
+   "wedding"
+  ],
+  "type": "decor",
+  "style": "traditional",
+  "mount": "table-top",
+  "size": [
+   0.097,
+   0.22,
+   0.099
+  ],
+  "credit": "Josh Dean - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.lantern-brass-hurricane",
+ "key": "hazebox-library.lantern-brass-hurricane",
+ "order": 52,
+ "name": "Hurricane lantern, brass (table)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "lantern"
+ ],
+ "size": [
+  0.122,
+  0.294,
+  0.097
+ ],
+ "assets": [
+  {
+   "file": "lantern-brass-hurricane.glb",
+   "creator": "Rajil Jose Macatangay",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/Lantern_01"
+  }
+ ],
+ "def": {
+  "label": "Hurricane lantern, brass (table)",
+  "file": "lantern-brass-hurricane.glb",
+  "sets": [
+   "barn",
+   "wedding",
+   "beach"
+  ],
+  "type": "lighting",
+  "style": "rustic",
+  "mount": "table-top",
+  "size": [
+   0.122,
+   0.294,
+   0.097
+  ],
+  "credit": "Rajil Jose Macatangay - Poly Haven (CC0)",
+  "licence": "CC0",
+  "light": {
+   "kind": "lamp",
+   "k": 1900,
+   "glow": 0.9,
+   "cd": 3,
+   "bulbs": [
+    [
+     0,
+     0.096,
+     0
+    ]
+   ],
+   "sprite": 0.1,
+   "pri": 3,
+   "mats": [
+    "Lantern_01_glass"
+   ]
+  }
+ }
+}

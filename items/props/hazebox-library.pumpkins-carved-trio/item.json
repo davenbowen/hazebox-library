@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.pumpkins-carved-trio",
+ "key": "hazebox-library.pumpkins-carved-trio",
+ "order": 66,
+ "name": "Carved pumpkins, trio with leaves",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "halloween",
+  "pumpkin"
+ ],
+ "size": [
+  0.9,
+  0.395,
+  0.595
+ ],
+ "assets": [
+  {
+   "file": "pumpkins-carved-trio.glb",
+   "creator": "W_illness",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/models/0917d2e5b6fc425f9e266d088fe20c17",
+   "title": "Carved Pumpkin Trio"
+  }
+ ],
+ "def": {
+  "label": "Carved pumpkins, trio with leaves",
+  "file": "pumpkins-carved-trio.glb",
+  "sets": [
+   "halloween"
+  ],
+  "type": "decor",
+  "style": "seasonal",
+  "mount": "floor",
+  "size": [
+   0.9,
+   0.395,
+   0.595
+  ],
+  "credit": "W_illness - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

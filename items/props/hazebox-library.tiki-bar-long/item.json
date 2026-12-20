@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.tiki-bar-long",
+ "key": "hazebox-library.tiki-bar-long",
+ "order": 29,
+ "name": "Tiki bar, long, thatched roof, 4.2 m",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "tiki",
+  "bar",
+  "beach"
+ ],
+ "size": [
+  4.162,
+  2.6,
+  1.833
+ ],
+ "assets": [
+  {
+   "file": "tiki-bar-long.glb",
+   "creator": "shirlanne",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/models/b13d13310ce6436a8e2a27bd81e44797",
+   "title": "TIKI BAR"
+  }
+ ],
+ "def": {
+  "label": "Tiki bar, long, thatched roof, 4.2 m",
+  "file": "tiki-bar-long.glb",
+  "sets": [
+   "beach",
+   "festival"
+  ],
+  "type": "bar",
+  "style": "tropical",
+  "mount": "floor",
+  "size": [
+   4.162,
+   2.6,
+   1.833
+  ],
+  "credit": "shirlanne - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

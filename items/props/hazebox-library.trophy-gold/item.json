@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.trophy-gold",
+ "key": "hazebox-library.trophy-gold",
+ "order": 8,
+ "name": "Gold trophy cup (table)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "trophy",
+  "awards"
+ ],
+ "size": [
+  0.31,
+  0.45,
+  0.191
+ ],
+ "assets": [
+  {
+   "file": "trophy-gold.glb",
+   "creator": "incg5764",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/models/79389eecca164e27a75d362fbbecfe3b",
+   "title": "Golden Trophy"
+  }
+ ],
+ "def": {
+  "label": "Gold trophy cup (table)",
+  "file": "trophy-gold.glb",
+  "sets": [
+   "event",
+   "corporate",
+   "social-club"
+  ],
+  "type": "decor",
+  "style": "awards",
+  "mount": "table-top",
+  "size": [
+   0.31,
+   0.45,
+   0.191
+  ],
+  "credit": "incg5764 - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

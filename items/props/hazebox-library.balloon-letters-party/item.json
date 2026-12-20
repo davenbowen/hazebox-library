@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.balloon-letters-party",
+ "key": "hazebox-library.balloon-letters-party",
+ "order": 6,
+ "name": "Balloon letters PARTY, gold foil",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "balloons",
+  "letters",
+  "party"
+ ],
+ "size": [
+  4.825,
+  1,
+  0.266
+ ],
+ "assets": [
+  {
+   "file": "balloon-letters-party.glb",
+   "creator": "dannyp_3d",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/models/1dddbbd0e345485bbe557e68827ce9be",
+   "title": "Letter-balloons"
+  }
+ ],
+ "def": {
+  "label": "Balloon letters PARTY, gold foil",
+  "file": "balloon-letters-party.glb",
+  "sets": [
+   "event",
+   "nightclub"
+  ],
+  "type": "decor",
+  "style": "party",
+  "mount": "floor",
+  "size": [
+   4.825,
+   1,
+   0.266
+  ],
+  "credit": "dannyp_3d - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

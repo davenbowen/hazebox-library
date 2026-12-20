@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.basketball-hoop-pole",
+ "key": "hazebox-library.basketball-hoop-pole",
+ "order": 25,
+ "name": "Basketball hoop on a round pole",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "basketball",
+  "gym"
+ ],
+ "size": [
+  1.642,
+  3.585,
+  2.48
+ ],
+ "assets": [
+  {
+   "file": "basketball-hoop-pole.glb",
+   "creator": "paethon",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/models/d3fc2490cbe54e37b6d5b159704c787f",
+   "title": "Basketball Hoop"
+  }
+ ],
+ "def": {
+  "label": "Basketball hoop on a round pole",
+  "file": "basketball-hoop-pole.glb",
+  "sets": [
+   "school-hall",
+   "backyard"
+  ],
+  "type": "sport",
+  "style": "sport",
+  "mount": "floor",
+  "size": [
+   1.642,
+   3.585,
+   2.48
+  ],
+  "credit": "paethon - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.armchair-rococo-green",
+ "key": "hazebox-library.armchair-rococo-green",
+ "order": 55,
+ "name": "Armchair, rococo, green velvet",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "armchair"
+ ],
+ "size": [
+  0.673,
+  1.059,
+  0.664
+ ],
+ "assets": [
+  {
+   "file": "armchair-rococo-green.glb",
+   "creator": "Kirill Sannikov",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/GreenChair_01"
+  }
+ ],
+ "def": {
+  "label": "Armchair, rococo, green velvet",
+  "file": "armchair-rococo-green.glb",
+  "sets": [
+   "cabaret",
+   "wedding",
+   "theatre"
+  ],
+  "type": "seating",
+  "style": "classic",
+  "mount": "floor",
+  "size": [
+   0.673,
+   1.059,
+   0.664
+  ],
+  "credit": "Kirill Sannikov - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

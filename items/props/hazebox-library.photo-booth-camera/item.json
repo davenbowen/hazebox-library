@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.photo-booth-camera",
+ "key": "hazebox-library.photo-booth-camera",
+ "order": 7,
+ "name": "Photo booth camera on tripod, vintage",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "photo booth",
+  "wedding"
+ ],
+ "size": [
+  0.877,
+  1.647,
+  0.786
+ ],
+ "assets": [
+  {
+   "file": "photo-booth-camera.glb",
+   "creator": "edemaistre",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/models/73db2c5a543048aab4ca6ff3b150c129",
+   "title": "Vintage wooden photo booth"
+  }
+ ],
+ "def": {
+  "label": "Photo booth camera on tripod, vintage",
+  "file": "photo-booth-camera.glb",
+  "sets": [
+   "event",
+   "wedding",
+   "corporate"
+  ],
+  "type": "decor",
+  "style": "vintage",
+  "mount": "floor",
+  "size": [
+   0.877,
+   1.647,
+   0.786
+  ],
+  "credit": "edemaistre - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

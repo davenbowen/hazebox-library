@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.christmas-presents-box-set",
+ "key": "hazebox-library.christmas-presents-box-set",
+ "order": 2,
+ "name": "Christmas presents, box set",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "christmas",
+  "gifts"
+ ],
+ "size": [
+  0.9,
+  0.362,
+  0.818
+ ],
+ "assets": [
+  {
+   "file": "christmas-presents-box-set.glb",
+   "creator": "glowbox3d",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/models/d2d49cdc642e4ae6bb052d5d19e06d0b",
+   "title": "Christmas Present Box Set"
+  }
+ ],
+ "def": {
+  "label": "Christmas presents, box set",
+  "file": "christmas-presents-box-set.glb",
+  "sets": [
+   "christmas"
+  ],
+  "type": "decor",
+  "style": "seasonal",
+  "mount": "floor",
+  "size": [
+   0.9,
+   0.362,
+   0.818
+  ],
+  "credit": "glowbox3d - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

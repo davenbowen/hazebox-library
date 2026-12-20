@@ -1,0 +1,65 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.lantern-chandelier-iron",
+ "key": "hazebox-library.lantern-chandelier-iron",
+ "order": 62,
+ "name": "Lantern chandelier, wrought iron (ceiling)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "chandelier",
+  "lantern"
+ ],
+ "size": [
+  0.579,
+  0.878,
+  0.575
+ ],
+ "assets": [
+  {
+   "file": "lantern-chandelier-iron.glb",
+   "creator": "Kirill Sannikov",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/lantern_chandelier_01"
+  }
+ ],
+ "def": {
+  "label": "Lantern chandelier, wrought iron (ceiling)",
+  "file": "lantern-chandelier-iron.glb",
+  "sets": [
+   "barn",
+   "cabaret",
+   "pub"
+  ],
+  "type": "lighting",
+  "style": "rustic",
+  "mount": "ceiling",
+  "size": [
+   0.579,
+   0.878,
+   0.575
+  ],
+  "credit": "Kirill Sannikov - Poly Haven (CC0)",
+  "licence": "CC0",
+  "light": {
+   "kind": "house",
+   "k": 2700,
+   "glow": 1.4,
+   "cd": 80,
+   "bulbs": [
+    [
+     0,
+     0.349,
+     0
+    ]
+   ],
+   "sprite": 0.4,
+   "pri": 2,
+   "mats": [
+    "lantern_chandelier_01_lamp"
+   ]
+  }
+ }
+}

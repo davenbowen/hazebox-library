@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.bleachers-aluminium-4-row",
+ "key": "hazebox-library.bleachers-aluminium-4-row",
+ "order": 26,
+ "name": "Bleachers, aluminium, 4 rows, 3 m",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "bleachers",
+  "tiered seating"
+ ],
+ "size": [
+  2.968,
+  1.8,
+  1.186
+ ],
+ "assets": [
+  {
+   "file": "bleachers-aluminium-4-row.glb",
+   "creator": "JanStano",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/models/4960023d1ea340bfb07625aaa7f9713b",
+   "title": "Bleacher"
+  }
+ ],
+ "def": {
+  "label": "Bleachers, aluminium, 4 rows, 3 m",
+  "file": "bleachers-aluminium-4-row.glb",
+  "sets": [
+   "school-hall",
+   "festival"
+  ],
+  "type": "seating",
+  "style": "sport",
+  "mount": "floor",
+  "size": [
+   2.968,
+   1.8,
+   1.186
+  ],
+  "credit": "JanStano - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

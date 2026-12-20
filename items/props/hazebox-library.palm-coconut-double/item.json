@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.palm-coconut-double",
+ "key": "hazebox-library.palm-coconut-double",
+ "order": 32,
+ "name": "Coconut palm, double trunk, 6.3 m",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "palm",
+  "tree"
+ ],
+ "size": [
+  6.296,
+  6.284,
+  4.023
+ ],
+ "assets": [
+  {
+   "file": "palm-coconut-double.glb",
+   "creator": "evolveduk",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/models/26e787f2ff2e4c0fb004c3b0210805a3",
+   "title": "Coconut Palm"
+  }
+ ],
+ "def": {
+  "label": "Coconut palm, double trunk, 6.3 m",
+  "file": "palm-coconut-double.glb",
+  "sets": [
+   "beach",
+   "backyard",
+   "festival"
+  ],
+  "type": "outdoor",
+  "style": "tropical",
+  "mount": "floor",
+  "size": [
+   6.296,
+   6.284,
+   4.023
+  ],
+  "credit": "evolveduk - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0",
+  "canopy": true
+ }
+}

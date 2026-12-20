@@ -1,0 +1,66 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.wall-sconce-industrial-arm",
+ "key": "hazebox-library.wall-sconce-industrial-arm",
+ "order": 63,
+ "name": "Wall sconce, industrial arm",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "sconce",
+  "wall lamp"
+ ],
+ "size": [
+  0.15,
+  0.342,
+  0.252
+ ],
+ "assets": [
+  {
+   "file": "wall-sconce-industrial-arm.glb",
+   "creator": "Ulan Cabanilla",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/industrial_wall_sconce"
+  }
+ ],
+ "def": {
+  "label": "Wall sconce, industrial arm",
+  "file": "wall-sconce-industrial-arm.glb",
+  "sets": [
+   "rooftop",
+   "pub",
+   "cafe",
+   "barn"
+  ],
+  "type": "lighting",
+  "style": "industrial",
+  "mount": "wall",
+  "size": [
+   0.15,
+   0.342,
+   0.252
+  ],
+  "credit": "Ulan Cabanilla - Poly Haven (CC0)",
+  "licence": "CC0",
+  "light": {
+   "kind": "lamp",
+   "k": 2700,
+   "glow": 1.0,
+   "cd": 14,
+   "bulbs": [
+    [
+     0,
+     0.127,
+     0.059
+    ]
+   ],
+   "sprite": 0.2,
+   "pri": 2,
+   "mats": [
+    "industrial_wall_sconce_bulb"
+   ]
+  }
+ }
+}

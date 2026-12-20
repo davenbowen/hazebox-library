@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.led-dance-floor-4m8",
+ "key": "hazebox-library.led-dance-floor-4m8",
+ "order": 14,
+ "name": "LED dance floor 4.8 m, colour tiles",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "dance floor",
+  "led",
+  "light-up"
+ ],
+ "size": [
+  5,
+  0.04,
+  5
+ ],
+ "assets": [
+  {
+   "file": "led-dance-floor-4m8.glb",
+   "creator": "Hazebox Library",
+   "licence": "own"
+  }
+ ],
+ "def": {
+  "label": "LED dance floor 4.8 m, colour tiles",
+  "file": "led-dance-floor-4m8.glb",
+  "sets": [
+   "event",
+   "nightclub",
+   "wedding"
+  ],
+  "type": "floor",
+  "style": "party",
+  "mount": "floor",
+  "size": [
+   5,
+   0.04,
+   5
+  ],
+  "credit": "Hazebox Library (built in code)",
+  "licence": "own",
+  "light": {
+   "kind": "glow",
+   "mapGlow": 1.6
+  }
+ }
+}

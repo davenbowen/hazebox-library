@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.jack-o-lantern",
+ "key": "hazebox-library.jack-o-lantern",
+ "order": 67,
+ "name": "Jack-o-lantern, large",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "halloween",
+  "pumpkin"
+ ],
+ "size": [
+  0.382,
+  0.344,
+  0.382
+ ],
+ "assets": [
+  {
+   "file": "jack-o-lantern.glb",
+   "creator": "patrakeevasveta",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/models/cda283e2838844559748720ee075d0df",
+   "title": "Jack-o'-lantern"
+  }
+ ],
+ "def": {
+  "label": "Jack-o-lantern, large",
+  "file": "jack-o-lantern.glb",
+  "sets": [
+   "halloween"
+  ],
+  "type": "decor",
+  "style": "seasonal",
+  "mount": "table-top",
+  "size": [
+   0.382,
+   0.344,
+   0.382
+  ],
+  "credit": "patrakeevasveta - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

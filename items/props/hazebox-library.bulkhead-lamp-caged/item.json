@@ -1,0 +1,65 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.bulkhead-lamp-caged",
+ "key": "hazebox-library.bulkhead-lamp-caged",
+ "order": 64,
+ "name": "Bulkhead lamp, caged (wall)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "bulkhead",
+  "wall lamp"
+ ],
+ "size": [
+  0.273,
+  0.43,
+  0.14
+ ],
+ "assets": [
+  {
+   "file": "bulkhead-lamp-caged.glb",
+   "creator": "Kuutti Siitonen",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/industrial_wall_lamp"
+  }
+ ],
+ "def": {
+  "label": "Bulkhead lamp, caged (wall)",
+  "file": "bulkhead-lamp-caged.glb",
+  "sets": [
+   "rooftop",
+   "pub",
+   "nightclub"
+  ],
+  "type": "lighting",
+  "style": "industrial",
+  "mount": "wall",
+  "size": [
+   0.273,
+   0.43,
+   0.14
+  ],
+  "credit": "Kuutti Siitonen - Poly Haven (CC0)",
+  "licence": "CC0",
+  "light": {
+   "kind": "lamp",
+   "k": 3000,
+   "glow": 1.0,
+   "cd": 20,
+   "bulbs": [
+    [
+     0,
+     0.215,
+     0.03
+    ]
+   ],
+   "sprite": 0.25,
+   "pri": 2,
+   "mats": [
+    "industrial_wall_lamp_glass"
+   ]
+  }
+ }
+}

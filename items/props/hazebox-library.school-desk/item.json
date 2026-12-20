@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.school-desk",
+ "key": "hazebox-library.school-desk",
+ "order": 23,
+ "name": "School desk",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "school",
+  "desk"
+ ],
+ "size": [
+  0.712,
+  0.883,
+  0.546
+ ],
+ "assets": [
+  {
+   "file": "school-desk.glb",
+   "creator": "Ethan Place",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/SchoolDesk_01"
+  }
+ ],
+ "def": {
+  "label": "School desk",
+  "file": "school-desk.glb",
+  "sets": [
+   "school-hall"
+  ],
+  "type": "furniture",
+  "style": "school",
+  "mount": "floor",
+  "size": [
+   0.712,
+   0.883,
+   0.546
+  ],
+  "credit": "Ethan Place - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

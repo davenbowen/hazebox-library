@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.trophy-cups-silver",
+ "key": "hazebox-library.trophy-cups-silver",
+ "order": 9,
+ "name": "Silver trophy cups, set of 3 (table)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "trophy",
+  "awards"
+ ],
+ "size": [
+  1.084,
+  0.313,
+  0.156
+ ],
+ "assets": [
+  {
+   "file": "trophy-cups-silver.glb",
+   "creator": "Mad_Lobster_Workshop",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/models/07b46238d3d34842af48ad817f38f341",
+   "title": "Antique Trophy Goblets"
+  }
+ ],
+ "def": {
+  "label": "Silver trophy cups, set of 3 (table)",
+  "file": "trophy-cups-silver.glb",
+  "sets": [
+   "event",
+   "corporate",
+   "social-club"
+  ],
+  "type": "decor",
+  "style": "awards",
+  "mount": "table-top",
+  "size": [
+   1.084,
+   0.313,
+   0.156
+  ],
+  "credit": "Mad_Lobster_Workshop - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

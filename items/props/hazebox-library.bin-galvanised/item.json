@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.bin-galvanised",
+ "key": "hazebox-library.bin-galvanised",
+ "order": 43,
+ "name": "Bin, galvanised steel",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "bin"
+ ],
+ "size": [
+  0.651,
+  0.906,
+  0.552
+ ],
+ "assets": [
+  {
+   "file": "bin-galvanised.glb",
+   "creator": "GurJas Studios",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/metal_trash_can"
+  }
+ ],
+ "def": {
+  "label": "Bin, galvanised steel",
+  "file": "bin-galvanised.glb",
+  "sets": [
+   "rooftop",
+   "festival",
+   "backyard"
+  ],
+  "type": "outdoor",
+  "style": "street",
+  "mount": "floor",
+  "size": [
+   0.651,
+   0.906,
+   0.552
+  ],
+  "credit": "GurJas Studios - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.cube-shelves-timber",
+ "key": "hazebox-library.cube-shelves-timber",
+ "order": 48,
+ "name": "Cube shelves, pine, 9 cubes",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "shelves"
+ ],
+ "size": [
+  1.078,
+  1.556,
+  0.372
+ ],
+ "assets": [
+  {
+   "file": "cube-shelves-timber.glb",
+   "creator": "James Ray Cock",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/wooden_display_shelves_01"
+  }
+ ],
+ "def": {
+  "label": "Cube shelves, pine, 9 cubes",
+  "file": "cube-shelves-timber.glb",
+  "sets": [
+   "barn",
+   "cafe"
+  ],
+  "type": "furniture",
+  "style": "rustic",
+  "mount": "floor",
+  "size": [
+   1.078,
+   1.556,
+   0.372
+  ],
+  "credit": "James Ray Cock - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

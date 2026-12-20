@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.oil-drum-red",
+ "key": "hazebox-library.oil-drum-red",
+ "order": 44,
+ "name": "Oil drum, red",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "drum",
+  "industrial"
+ ],
+ "size": [
+  0.563,
+  0.88,
+  0.563
+ ],
+ "assets": [
+  {
+   "file": "oil-drum-red.glb",
+   "creator": "Jorge Camacho",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/Barrel_01"
+  }
+ ],
+ "def": {
+  "label": "Oil drum, red",
+  "file": "oil-drum-red.glb",
+  "sets": [
+   "rooftop",
+   "festival",
+   "nightclub"
+  ],
+  "type": "decor",
+  "style": "industrial",
+  "mount": "floor",
+  "size": [
+   0.563,
+   0.88,
+   0.563
+  ],
+  "credit": "Jorge Camacho - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

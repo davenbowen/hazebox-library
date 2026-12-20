@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.lifeguard-tower",
+ "key": "hazebox-library.lifeguard-tower",
+ "order": 37,
+ "name": "Lifeguard tower, 4 m",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "lifeguard",
+  "beach"
+ ],
+ "size": [
+  2.67,
+  4,
+  2.967
+ ],
+ "assets": [
+  {
+   "file": "lifeguard-tower.glb",
+   "creator": "Chenchanchong",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/models/81c4b045b52045dcae34dfa89d5b1e94",
+   "title": "Lifeguard tower"
+  }
+ ],
+ "def": {
+  "label": "Lifeguard tower, 4 m",
+  "file": "lifeguard-tower.glb",
+  "sets": [
+   "beach"
+  ],
+  "type": "outdoor",
+  "style": "tropical",
+  "mount": "floor",
+  "size": [
+   2.67,
+   4,
+   2.967
+  ],
+  "credit": "Chenchanchong - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

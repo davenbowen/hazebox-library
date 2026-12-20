@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.church-pew-carved",
+ "key": "hazebox-library.church-pew-carved",
+ "order": 17,
+ "name": "Church pew, carved ends, 3.3 m",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "church",
+  "pew",
+  "seating"
+ ],
+ "size": [
+  3.324,
+  0.95,
+  0.653
+ ],
+ "assets": [
+  {
+   "file": "church-pew-carved.glb",
+   "creator": "awenram",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/models/0fdeca01a1214150aeae21f46cfe98d5",
+   "title": "Church Pew"
+  }
+ ],
+ "def": {
+  "label": "Church pew, carved ends, 3.3 m",
+  "file": "church-pew-carved.glb",
+  "sets": [
+   "church"
+  ],
+  "type": "seating",
+  "style": "traditional",
+  "mount": "floor",
+  "size": [
+   3.324,
+   0.95,
+   0.653
+  ],
+  "credit": "awenram - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

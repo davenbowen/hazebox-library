@@ -1,0 +1,438 @@
+{
+ "schema": 1,
+ "type": "venue",
+ "role": "layout",
+ "id": "hazebox-library.beach-party",
+ "name": "Beach party",
+ "version": 1,
+ "author": "Hazebox Library",
+ "description": "Open-air beach party at dusk: a low stage between coconut palms with tiki totems, a thatched tiki bar and a long tiki bar on either side, tiki torches lining the dance area, striped umbrellas and deck chairs at the back, surfboards and a lifeguard tower. The ground is worn grass: Hazebox has no sand ground yet.",
+ "tags": [
+  "beach",
+  "tiki",
+  "open air",
+  "party"
+ ],
+ "size": [
+  28,
+  0,
+  30
+ ],
+ "assets": [],
+ "requires": [
+  "hazebox-library.tiki-bar-thatched",
+  "hazebox-library.tiki-bar-long",
+  "hazebox-library.palm-coconut-double",
+  "hazebox-library.palm-tall-slender",
+  "hazebox-library.tiki-totem",
+  "hazebox-library.tiki-torch",
+  "hazebox-library.surfboards-row-4",
+  "hazebox-library.beach-umbrella-striped",
+  "hazebox-library.deck-chair-striped",
+  "hazebox-library.lifeguard-tower"
+ ],
+ "def": {
+  "label": "Beach party",
+  "base": "blank",
+  "notes": "Open-air beach party at dusk: a low stage between coconut palms with tiki totems, a thatched tiki bar and a long tiki bar on either side, tiki torches lining the dance area, striped umbrellas and deck chairs at the back, surfboards and a lifeguard tower. The ground is worn grass: Hazebox has no sand ground yet.",
+  "room": {
+   "w": 28,
+   "d": 30,
+   "h": 0
+  },
+  "min_room": {
+   "w": 4,
+   "d": 4
+  },
+  "stage": {
+   "w": 7,
+   "d": 4,
+   "h": 0.6
+  },
+  "sets": [
+   "library"
+  ],
+  "snapshot": {
+   "room": {
+    "width": 28,
+    "depth": 30,
+    "height": 0,
+    "curtain": {
+     "on": true,
+     "overlap": 0.5,
+     "pipe": 4,
+     "fabric": "black"
+    },
+    "walls": {
+     "side": "plaster",
+     "front": "plaster"
+    },
+    "sideDrapes": {
+     "on": false,
+     "fabric": "black",
+     "length": 4.8
+    },
+    "windows": {
+     "on": true,
+     "wall": "left"
+    },
+    "ceiling": {
+     "finish": "timber",
+     "overStage": "same",
+     "fitting": "pendant",
+     "fade": true,
+     "beams": true,
+     "ducts": false,
+     "tray": false,
+     "fans": false,
+     "cornice": false,
+     "borders": false,
+     "trusses": false,
+     "servicesOverStage": false
+    },
+    "roof": {
+     "kind": "gable",
+     "pitch": 35
+    },
+    "outdoor": {
+     "sky": "dusk",
+     "skyK": null,
+     "ground": "sparse_grass",
+     "haze": 0.4,
+     "horizon": "none"
+    }
+   },
+   "stage": {
+    "width": 7,
+    "depth": 4,
+    "riser": 0.6,
+    "fromBackWall": 0,
+    "surface": "boards",
+    "skirt": true
+   },
+   "venue": {
+    "tpl": "blank",
+    "edits": {
+     "removed": [],
+     "moved": {},
+     "added": [
+      {
+       "id": "hazebox-library.tiki-bar-thatched",
+       "ax": "C",
+       "az": "F",
+       "x": -10.5,
+       "z": 13,
+       "y": 0,
+       "rotY": 90
+      },
+      {
+       "id": "hazebox-library.tiki-bar-long",
+       "ax": "C",
+       "az": "F",
+       "x": 10.5,
+       "z": 13,
+       "y": 0,
+       "rotY": 270
+      },
+      {
+       "id": "hazebox-library.palm-coconut-double",
+       "ax": "C",
+       "az": "F",
+       "x": -5.8,
+       "z": -2.8,
+       "y": 0,
+       "rotY": -40
+      },
+      {
+       "id": "hazebox-library.palm-tall-slender",
+       "ax": "L",
+       "az": "F",
+       "x": 2,
+       "z": 2,
+       "y": 0,
+       "rotY": -70
+      },
+      {
+       "id": "hazebox-library.palm-tall-slender",
+       "ax": "L",
+       "az": "F",
+       "x": 1.5,
+       "z": 20,
+       "y": 0,
+       "rotY": -120
+      },
+      {
+       "id": "hazebox-library.tiki-totem",
+       "ax": "C",
+       "az": "F",
+       "x": -4.3,
+       "z": 0.4,
+       "y": 0,
+       "rotY": 20
+      },
+      {
+       "id": "hazebox-library.tiki-torch",
+       "ax": "C",
+       "az": "F",
+       "x": -5.2,
+       "z": 3,
+       "y": 0,
+       "rotY": 0
+      },
+      {
+       "id": "hazebox-library.tiki-torch",
+       "ax": "C",
+       "az": "F",
+       "x": -5.2,
+       "z": 6,
+       "y": 0,
+       "rotY": 0
+      },
+      {
+       "id": "hazebox-library.tiki-torch",
+       "ax": "C",
+       "az": "F",
+       "x": -5.2,
+       "z": 9,
+       "y": 0,
+       "rotY": 0
+      },
+      {
+       "id": "hazebox-library.tiki-torch",
+       "ax": "C",
+       "az": "F",
+       "x": -5.2,
+       "z": 12,
+       "y": 0,
+       "rotY": 0
+      },
+      {
+       "id": "hazebox-library.palm-coconut-double",
+       "ax": "C",
+       "az": "F",
+       "x": 5.8,
+       "z": -2.8,
+       "y": 0,
+       "rotY": 40
+      },
+      {
+       "id": "hazebox-library.palm-tall-slender",
+       "ax": "R",
+       "az": "F",
+       "x": -2,
+       "z": 2,
+       "y": 0,
+       "rotY": 70
+      },
+      {
+       "id": "hazebox-library.palm-tall-slender",
+       "ax": "R",
+       "az": "F",
+       "x": -1.5,
+       "z": 20,
+       "y": 0,
+       "rotY": 120
+      },
+      {
+       "id": "hazebox-library.tiki-totem",
+       "ax": "C",
+       "az": "F",
+       "x": 4.3,
+       "z": 0.4,
+       "y": 0,
+       "rotY": -20
+      },
+      {
+       "id": "hazebox-library.tiki-torch",
+       "ax": "C",
+       "az": "F",
+       "x": 5.2,
+       "z": 3,
+       "y": 0,
+       "rotY": 0
+      },
+      {
+       "id": "hazebox-library.tiki-torch",
+       "ax": "C",
+       "az": "F",
+       "x": 5.2,
+       "z": 6,
+       "y": 0,
+       "rotY": 0
+      },
+      {
+       "id": "hazebox-library.tiki-torch",
+       "ax": "C",
+       "az": "F",
+       "x": 5.2,
+       "z": 9,
+       "y": 0,
+       "rotY": 0
+      },
+      {
+       "id": "hazebox-library.tiki-torch",
+       "ax": "C",
+       "az": "F",
+       "x": 5.2,
+       "z": 12,
+       "y": 0,
+       "rotY": 0
+      },
+      {
+       "id": "hazebox-library.surfboards-row-4",
+       "ax": "C",
+       "az": "F",
+       "x": -10.6,
+       "z": 17.5,
+       "y": 0,
+       "rotY": 90
+      },
+      {
+       "id": "hazebox-library.beach-umbrella-striped",
+       "ax": "C",
+       "az": "F",
+       "x": -5,
+       "z": 20,
+       "y": 0,
+       "rotY": 10
+      },
+      {
+       "id": "hazebox-library.deck-chair-striped",
+       "ax": "C",
+       "az": "F",
+       "x": -5.7,
+       "z": 20.6,
+       "y": 0,
+       "rotY": 190
+      },
+      {
+       "id": "hazebox-library.deck-chair-striped",
+       "ax": "C",
+       "az": "F",
+       "x": -4.3,
+       "z": 20.6,
+       "y": 0,
+       "rotY": 170
+      },
+      {
+       "id": "hazebox-library.beach-umbrella-striped",
+       "ax": "C",
+       "az": "F",
+       "x": -1,
+       "z": 21.5,
+       "y": 0,
+       "rotY": -15
+      },
+      {
+       "id": "hazebox-library.deck-chair-striped",
+       "ax": "C",
+       "az": "F",
+       "x": -1.7,
+       "z": 22.1,
+       "y": 0,
+       "rotY": 165
+      },
+      {
+       "id": "hazebox-library.deck-chair-striped",
+       "ax": "C",
+       "az": "F",
+       "x": -0.3,
+       "z": 22.1,
+       "y": 0,
+       "rotY": 195
+      },
+      {
+       "id": "hazebox-library.beach-umbrella-striped",
+       "ax": "C",
+       "az": "F",
+       "x": 3,
+       "z": 20.5,
+       "y": 0,
+       "rotY": 5
+      },
+      {
+       "id": "hazebox-library.deck-chair-striped",
+       "ax": "C",
+       "az": "F",
+       "x": 2.3,
+       "z": 21.1,
+       "y": 0,
+       "rotY": 185
+      },
+      {
+       "id": "hazebox-library.deck-chair-striped",
+       "ax": "C",
+       "az": "F",
+       "x": 3.7,
+       "z": 21.1,
+       "y": 0,
+       "rotY": 175
+      },
+      {
+       "id": "hazebox-library.beach-umbrella-striped",
+       "ax": "C",
+       "az": "F",
+       "x": 7,
+       "z": 21.8,
+       "y": 0,
+       "rotY": -20
+      },
+      {
+       "id": "hazebox-library.deck-chair-striped",
+       "ax": "C",
+       "az": "F",
+       "x": 6.3,
+       "z": 22.4,
+       "y": 0,
+       "rotY": 160
+      },
+      {
+       "id": "hazebox-library.deck-chair-striped",
+       "ax": "C",
+       "az": "F",
+       "x": 7.7,
+       "z": 22.4,
+       "y": 0,
+       "rotY": 200
+      },
+      {
+       "id": "hazebox-library.lifeguard-tower",
+       "ax": "R",
+       "az": "B",
+       "x": -2,
+       "z": -2,
+       "y": 0,
+       "rotY": 210
+      }
+     ]
+    },
+    "floor": null,
+    "look": "textured",
+    "crowd": {
+     "fill": 0.7,
+     "density": 1,
+     "seed": 1,
+     "mix": {
+      "seat": 1,
+      "perch": 1,
+      "stand": 1,
+      "dance": 1
+     }
+    },
+    "uplights": {
+     "on": false,
+     "colour": "amber",
+     "spacing": 2.5,
+     "level": 1
+    },
+    "preset": "festival-outdoor",
+    "paFit": {
+     "sig": "28,30,0,7,4,0.6,0",
+     "snap": "[[[\"pa-jbl-srx-stack\",-4.05,3.62,0,8,1],[\"pa-jbl-srx-stack\",4.05,3.62,0,-8,1]],[]]"
+    },
+    "models": "textured",
+    "stageModels": "textured"
+   }
+  }
+ }
+}

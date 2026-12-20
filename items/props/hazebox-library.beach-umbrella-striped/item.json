@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.beach-umbrella-striped",
+ "key": "hazebox-library.beach-umbrella-striped",
+ "order": 34,
+ "name": "Beach umbrella, striped, 2.3 m",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "umbrella",
+  "beach"
+ ],
+ "size": [
+  1.8,
+  2.3,
+  2.072
+ ],
+ "assets": [
+  {
+   "file": "beach-umbrella-striped.glb",
+   "creator": "stealth86",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/models/1014ad7c8a4c4aa8ba5e88fc6151aa4f",
+   "title": "Beach Umbrella"
+  }
+ ],
+ "def": {
+  "label": "Beach umbrella, striped, 2.3 m",
+  "file": "beach-umbrella-striped.glb",
+  "sets": [
+   "beach",
+   "backyard"
+  ],
+  "type": "outdoor",
+  "style": "tropical",
+  "mount": "floor",
+  "size": [
+   1.8,
+   2.3,
+   2.072
+  ],
+  "credit": "stealth86 - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

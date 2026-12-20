@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.lectern-turned-timber",
+ "key": "hazebox-library.lectern-turned-timber",
+ "order": 19,
+ "name": "Lectern, turned timber",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "lectern",
+  "church"
+ ],
+ "size": [
+  0.459,
+  1.25,
+  0.459
+ ],
+ "assets": [
+  {
+   "file": "lectern-turned-timber.glb",
+   "creator": "distant_voices",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/models/17562d27f70b4b4a834cd778cd5e6c06",
+   "title": "Lectern"
+  }
+ ],
+ "def": {
+  "label": "Lectern, turned timber",
+  "file": "lectern-turned-timber.glb",
+  "sets": [
+   "church",
+   "corporate"
+  ],
+  "type": "decor",
+  "style": "traditional",
+  "mount": "floor",
+  "size": [
+   0.459,
+   1.25,
+   0.459
+  ],
+  "credit": "distant_voices - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

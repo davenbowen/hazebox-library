@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.picnic-table-timber",
+ "key": "hazebox-library.picnic-table-timber",
+ "order": 42,
+ "name": "Picnic table, timber, 3 m",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "picnic table"
+ ],
+ "size": [
+  2.241,
+  0.746,
+  3.022
+ ],
+ "assets": [
+  {
+   "file": "picnic-table-timber.glb",
+   "creator": "Ulan Cabanilla",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/wooden_picnic_table"
+  }
+ ],
+ "def": {
+  "label": "Picnic table, timber, 3 m",
+  "file": "picnic-table-timber.glb",
+  "sets": [
+   "backyard",
+   "festival",
+   "barn",
+   "beach"
+  ],
+  "type": "furniture",
+  "style": "outdoor",
+  "mount": "floor",
+  "size": [
+   2.241,
+   0.746,
+   3.022
+  ],
+  "credit": "Ulan Cabanilla - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.drum-riser-skirted",
+ "key": "hazebox-library.drum-riser-skirted",
+ "order": 12,
+ "name": "Drum riser 2.4 x 1.8 m, 0.4 m high, skirted",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "riser",
+  "stage",
+  "drums"
+ ],
+ "size": [
+  2.456,
+  0.4,
+  1.868
+ ],
+ "assets": [
+  {
+   "file": "drum-riser-skirted.glb",
+   "creator": "Hazebox Library",
+   "licence": "own"
+  }
+ ],
+ "def": {
+  "label": "Drum riser 2.4 x 1.8 m, 0.4 m high, skirted",
+  "file": "drum-riser-skirted.glb",
+  "sets": [
+   "event",
+   "pub",
+   "nightclub",
+   "wedding",
+   "corporate"
+  ],
+  "type": "staging",
+  "style": "technical",
+  "mount": "floor",
+  "size": [
+   2.456,
+   0.4,
+   1.868
+  ],
+  "credit": "Hazebox Library (built in code)",
+  "licence": "own"
+ }
+}

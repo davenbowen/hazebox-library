@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.marble-bust",
+ "key": "hazebox-library.marble-bust",
+ "order": 59,
+ "name": "Marble bust (plinth or table)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "bust",
+  "statue"
+ ],
+ "size": [
+  0.272,
+  0.515,
+  0.3
+ ],
+ "assets": [
+  {
+   "file": "marble-bust.glb",
+   "creator": "Rico Cilliers",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/marble_bust_01"
+  }
+ ],
+ "def": {
+  "label": "Marble bust (plinth or table)",
+  "file": "marble-bust.glb",
+  "sets": [
+   "cabaret",
+   "theatre",
+   "corporate"
+  ],
+  "type": "decor",
+  "style": "classic",
+  "mount": "table-top",
+  "size": [
+   0.272,
+   0.515,
+   0.3
+  ],
+  "credit": "Rico Cilliers - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}
