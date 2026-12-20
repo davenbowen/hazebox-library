@@ -16,7 +16,8 @@ import struct
 
 SCHEMA_VERSION = 1
 # library folder -> the item `type` it holds (same as server.py ITEM_FOLDERS)
-FOLDERS = {"props": "gear", "gear": "gear", "fixtures": "fixture", "venues": "venue", "rooms": "venue", "rigging": "rigging"}
+FOLDERS = {"props": "gear", "gear": "gear", "fixtures": "fixture", "venues": "venue", "rigging": "rigging"}
+# no "rooms": a saved venue carries its whole room, so room presets are not shared on their own (Dave 20 Dec) [no-rooms-20dec]
 SCHEMA_OF = {"gear": "gear.schema.json", "fixture": "fixture.schema.json", "venue": "venue.schema.json",
              "rigging": "rigging.schema.json"}
 
@@ -204,7 +205,7 @@ def sha256(b):
 # ------------------------------------------------------------------------------------------------- one item
 
 def check_item(path, folder, schemas, share=False, owner=None):
-    """Check one item folder. folder: props | gear | fixtures | venues | rooms | rigging.
+    """Check one item folder. folder: props | gear | fixtures | venues | rigging.
     share=True adds the rules for the public library (credits, licences, preview picture, id = folder name, owner).
     owner: the GitHub login that may publish under this id (its author part), or None to skip that rule.
     Returns {'ok', 'errors', 'warnings', 'item', 'files': [{name, size, sha256}], 'stats'}."""

@@ -1,7 +1,7 @@
 # Hazebox library
 
 Shared items for Hazebox, the 3D previsualiser for MaestroDMX
-rigs: venue props, stage gear, fixture types, venues and room presets, made and shared by Hazebox users.
+rigs: venue props, stage gear, fixture types and venues, made and shared by Hazebox users.
 
 You don't need to visit this repository to use it. Hazebox's **Library** tab browses, previews and installs
 items, and its **Share** button sends your own items here as a pull request.
@@ -16,8 +16,8 @@ One folder per item, under `items/<type>/<author>.<name>/`:
 | `thumb.jpg` | the Library tab tile (512 px or less) |
 | `preview.jpg` | the picture Hazebox makes when you share it (shown on the pull request) |
 
-Types: `props` (venue props), `gear` (stage gear), `fixtures` (fixture types), `venues` (saved venues),
-`rooms` (room presets).
+Types: `props` (venue props), `gear` (stage gear), `fixtures` (fixture types), `venues` (saved venues; a venue carries
+its whole room, so rooms aren't shared on their own).
 
 **Data only.** No scripts, shaders or anything that runs. Only `item.json`, `.glb`, `.jpg` and `.png` files.
 

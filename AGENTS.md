@@ -4,7 +4,7 @@ You can add items to this repository directly, or (better) build them in Hazebox
 `library_submit` MCP tool, which renders the preview picture and runs the same checks.
 
 ## Rules
-1. One folder per item: `items/<props|gear|fixtures|venues|rooms>/<github-login>.<slug>/`. The slug is lower case,
+1. One folder per item: `items/<props|gear|fixtures|venues>/<github-login>.<slug>/`. The slug is lower case,
    letters, digits and hyphens. The folder name is the item's `id`.
 2. Files: `item.json` (required), `*.glb`, `*.jpg`, `*.png`. No sub-folders, no other file types, nothing that runs.
 3. `item.json` validates against `schemas/<type>.schema.json` (which includes `schemas/common.schema.json`):
@@ -28,7 +28,7 @@ You can add items to this repository directly, or (better) build them in Hazebox
 - **Fixture type** (`items/fixtures`): `type: fixture`, `family`, `key` (= id), `def` (the rig type: `label`,
   `kind`, beam / field angles, pan / tilt range, body sizes, colour wheel ...). Uses a built-in renderer kind.
 - **Venue** (`items/venues`): `type: venue`, `role: layout`, `def: {label, base, room, snapshot}`, `requires`.
-- **Room preset** (`items/rooms`): `type: venue`, `role: room`, `def` like Hazebox's room presets.
+- No room presets: a venue carries its whole room, so share the venue instead.
 
 ## Check locally
 ```
