@@ -6,7 +6,7 @@
  "key": "hazebox-library.bench-painted-timber",
  "order": 21,
  "name": "Bench, painted timber, 1.2 m",
- "version": 1,
+ "version": 2,
  "author": "Hazebox Library",
  "tags": [
   "bench"
@@ -41,6 +41,24 @@
    0.497
   ],
   "credit": "Kirill Sannikov - Poly Haven (CC0)",
-  "licence": "CC0"
+  "licence": "CC0",
+  "slots": [
+   {
+    "x": -0.3,
+    "z": 0,
+    "rotY": 0,
+    "kind": "perch",
+    "h": 0.65,
+    "sink": 0.01
+   },
+   {
+    "x": 0.3,
+    "z": 0,
+    "rotY": 0,
+    "kind": "perch",
+    "h": 0.65,
+    "sink": 0.01
+   }
+  ]
  }
 }

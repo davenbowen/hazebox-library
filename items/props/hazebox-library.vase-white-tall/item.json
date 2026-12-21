@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.vase-white-tall",
+ "key": "hazebox-library.vase-white-tall",
+ "order": 19,
+ "name": "Vase, tall white ceramic (table)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "vase"
+ ],
+ "size": [
+  0.112,
+  0.414,
+  0.112
+ ],
+ "assets": [
+  {
+   "file": "vase-white-tall.glb",
+   "creator": "James Ray Cock",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/ceramic_vase_03"
+  }
+ ],
+ "def": {
+  "label": "Vase, tall white ceramic (table)",
+  "file": "vase-white-tall.glb",
+  "sets": [
+   "garden-party",
+   "wedding",
+   "lounge"
+  ],
+  "type": "decor",
+  "style": "modern",
+  "mount": "table-top",
+  "size": [
+   0.112,
+   0.414,
+   0.112
+  ],
+  "credit": "James Ray Cock - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

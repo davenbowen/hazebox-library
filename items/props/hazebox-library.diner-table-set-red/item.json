@@ -1,0 +1,66 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.diner-table-set-red",
+ "key": "hazebox-library.diner-table-set-red",
+ "order": 59,
+ "name": "Diner table and 2 chairs, red",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "diner",
+  "table",
+  "chairs"
+ ],
+ "size": [
+  0.968,
+  0.9,
+  1.544
+ ],
+ "assets": [
+  {
+   "file": "diner-table-set-red.glb",
+   "creator": "deleted_cube",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/307918ddc85645da9805b105584ee77b",
+   "title": "Retro Diner Table Set"
+  }
+ ],
+ "def": {
+  "label": "Diner table and 2 chairs, red",
+  "file": "diner-table-set-red.glb",
+  "sets": [
+   "diner",
+   "cafe"
+  ],
+  "type": "furniture",
+  "style": "retro",
+  "mount": "floor",
+  "size": [
+   0.968,
+   0.9,
+   1.544
+  ],
+  "credit": "deleted_cube - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0",
+  "slots": [
+   {
+    "x": 0,
+    "z": -0.58,
+    "rotY": 0,
+    "kind": "seat",
+    "h": 0.39,
+    "sink": 0.01
+   },
+   {
+    "x": 0,
+    "z": 0.58,
+    "rotY": 180,
+    "kind": "seat",
+    "h": 0.39,
+    "sink": 0.01
+   }
+  ]
+ }
+}

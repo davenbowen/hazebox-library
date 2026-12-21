@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.saloon-swing-doors",
+ "key": "hazebox-library.saloon-swing-doors",
+ "order": 65,
+ "name": "Saloon swing doors",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "saloon",
+  "doors",
+  "western"
+ ],
+ "size": [
+  3.85,
+  2.4,
+  0.203
+ ],
+ "assets": [
+  {
+   "file": "saloon-swing-doors.glb",
+   "creator": "yevheniia",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/e5e025ed66c545628ad6fb6b9d9deae0",
+   "title": "Saloon doors"
+  }
+ ],
+ "def": {
+  "label": "Saloon swing doors",
+  "file": "saloon-swing-doors.glb",
+  "sets": [
+   "western"
+  ],
+  "type": "structure",
+  "style": "western",
+  "mount": "floor",
+  "size": [
+   3.85,
+   2.4,
+   0.203
+  ],
+  "credit": "yevheniia - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

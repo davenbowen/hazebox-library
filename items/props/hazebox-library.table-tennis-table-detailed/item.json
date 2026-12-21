@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.table-tennis-table-detailed",
+ "key": "hazebox-library.table-tennis-table-detailed",
+ "order": 77,
+ "name": "Table tennis table, detailed",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "table tennis",
+  "ping pong"
+ ],
+ "size": [
+  2.74,
+  0.911,
+  1.561
+ ],
+ "assets": [
+  {
+   "file": "table-tennis-table-detailed.glb",
+   "creator": "MH",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/e3600e525d444209bc69b32de44c6bb8",
+   "title": "Ping Pong Table"
+  }
+ ],
+ "def": {
+  "label": "Table tennis table, detailed",
+  "file": "table-tennis-table-detailed.glb",
+  "sets": [
+   "sports-club",
+   "school-hall"
+  ],
+  "type": "sport",
+  "style": "sport",
+  "mount": "floor",
+  "size": [
+   2.74,
+   0.911,
+   1.561
+  ],
+  "credit": "MH - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

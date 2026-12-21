@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.stool-folding-timber",
+ "key": "hazebox-library.stool-folding-timber",
+ "order": 35,
+ "name": "Folding stool, timber",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "stool",
+  "folding"
+ ],
+ "size": [
+  0.528,
+  0.442,
+  0.547
+ ],
+ "assets": [
+  {
+   "file": "stool-folding-timber.glb",
+   "creator": "Ulan Cabanilla",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/folding_wooden_stool"
+  }
+ ],
+ "def": {
+  "label": "Folding stool, timber",
+  "file": "stool-folding-timber.glb",
+  "sets": [
+   "campsite",
+   "beach",
+   "backyard"
+  ],
+  "type": "seating",
+  "style": "rustic",
+  "mount": "floor",
+  "size": [
+   0.528,
+   0.442,
+   0.547
+  ],
+  "credit": "Ulan Cabanilla - Poly Haven (CC0)",
+  "licence": "CC0",
+  "slots": [
+   {
+    "x": 0,
+    "z": 0,
+    "rotY": 0,
+    "kind": "seat",
+    "h": 0.44,
+    "sink": 0.01
+   }
+  ]
+ }
+}

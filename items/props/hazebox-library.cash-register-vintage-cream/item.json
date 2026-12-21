@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.cash-register-vintage-cream",
+ "key": "hazebox-library.cash-register-vintage-cream",
+ "order": 0,
+ "name": "Cash register, vintage cream (counter)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "cash register",
+  "diner",
+  "retro"
+ ],
+ "size": [
+  0.6,
+  0.621,
+  0.624
+ ],
+ "assets": [
+  {
+   "file": "cash-register-vintage-cream.glb",
+   "creator": "Joe Seabuhr",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/CashRegister_01"
+  }
+ ],
+ "def": {
+  "label": "Cash register, vintage cream (counter)",
+  "file": "cash-register-vintage-cream.glb",
+  "sets": [
+   "diner",
+   "cafe",
+   "pub"
+  ],
+  "type": "decor",
+  "style": "retro",
+  "mount": "table-top",
+  "size": [
+   0.6,
+   0.621,
+   0.624
+  ],
+  "credit": "Joe Seabuhr - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

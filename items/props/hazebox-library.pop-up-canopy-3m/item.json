@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.pop-up-canopy-3m",
+ "key": "hazebox-library.pop-up-canopy-3m",
+ "order": 51,
+ "name": "Pop-up canopy, 3 m",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "canopy",
+  "gazebo"
+ ],
+ "size": [
+  3,
+  3.282,
+  3
+ ],
+ "assets": [
+  {
+   "file": "pop-up-canopy-3m.glb",
+   "creator": "exhibitbook",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/2fe8f394c7244d9aa7d7b0d31fe213f0",
+   "title": "Steel Casita Canopy"
+  }
+ ],
+ "def": {
+  "label": "Pop-up canopy, 3 m",
+  "file": "pop-up-canopy-3m.glb",
+  "sets": [
+   "festival",
+   "event",
+   "campsite",
+   "backyard"
+  ],
+  "type": "structure",
+  "style": "event",
+  "mount": "floor",
+  "size": [
+   3,
+   3.282,
+   3
+  ],
+  "credit": "exhibitbook - Sketchfab (CC BY 4.0, modified)",
+  "licence": "CC-BY-4.0"
+ }
+}

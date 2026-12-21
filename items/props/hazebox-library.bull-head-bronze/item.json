@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.bull-head-bronze",
+ "key": "hazebox-library.bull-head-bronze",
+ "order": 3,
+ "name": "Bull head bust, bronze",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "bull",
+  "statue",
+  "western"
+ ],
+ "size": [
+  0.306,
+  0.433,
+  0.281
+ ],
+ "assets": [
+  {
+   "file": "bull-head-bronze.glb",
+   "creator": "Tina",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/bull_head"
+  }
+ ],
+ "def": {
+  "label": "Bull head bust, bronze",
+  "file": "bull-head-bronze.glb",
+  "sets": [
+   "western",
+   "pub",
+   "lounge"
+  ],
+  "type": "decor",
+  "style": "western",
+  "mount": "table-top",
+  "size": [
+   0.306,
+   0.433,
+   0.281
+  ],
+  "credit": "Tina - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

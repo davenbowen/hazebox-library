@@ -1,0 +1,59 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.wicker-chair-round",
+ "key": "hazebox-library.wicker-chair-round",
+ "order": 70,
+ "name": "Wicker chair, round",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "chair",
+  "wicker",
+  "rattan"
+ ],
+ "size": [
+  0.736,
+  0.779,
+  0.649
+ ],
+ "assets": [
+  {
+   "file": "wicker-chair-round.glb",
+   "creator": "Kless",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/3c582242055b4438affeaa79c75ab36b",
+   "title": "Wicker Chair"
+  }
+ ],
+ "def": {
+  "label": "Wicker chair, round",
+  "file": "wicker-chair-round.glb",
+  "sets": [
+   "garden-party",
+   "beach",
+   "lounge"
+  ],
+  "type": "seating",
+  "style": "garden",
+  "mount": "floor",
+  "size": [
+   0.736,
+   0.779,
+   0.649
+  ],
+  "credit": "Kless - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0",
+  "slots": [
+   {
+    "x": 0,
+    "z": 0.03,
+    "rotY": 0,
+    "kind": "seat",
+    "h": 0.42,
+    "sink": 0.03
+   }
+  ]
+ }
+}

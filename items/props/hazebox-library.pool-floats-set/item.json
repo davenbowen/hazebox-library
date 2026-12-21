@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.pool-floats-set",
+ "key": "hazebox-library.pool-floats-set",
+ "order": 93,
+ "name": "Pool floats, set",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "pool float",
+  "inflatable"
+ ],
+ "size": [
+  2,
+  0.485,
+  1.048
+ ],
+ "assets": [
+  {
+   "file": "pool-floats-set.glb",
+   "creator": "Fezz",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/2c40fd8dc6b344509149ec968f4341d9",
+   "title": "Floaty Pack"
+  }
+ ],
+ "def": {
+  "label": "Pool floats, set",
+  "file": "pool-floats-set.glb",
+  "sets": [
+   "beach",
+   "backyard"
+  ],
+  "type": "decor",
+  "style": "tropical",
+  "mount": "floor",
+  "size": [
+   2,
+   0.485,
+   1.048
+  ],
+  "credit": "Fezz - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.chaise-lounge-carved",
+ "key": "hazebox-library.chaise-lounge-carved",
+ "order": 75,
+ "name": "Chaise lounge, carved",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "chaise",
+  "sofa"
+ ],
+ "size": [
+  0.774,
+  1.1,
+  1.62
+ ],
+ "assets": [
+  {
+   "file": "chaise-lounge-carved.glb",
+   "creator": "iGauravRajput",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/80d242d9ec3a4e15a7bc11b84d027c75",
+   "title": "Chaise lounge"
+  }
+ ],
+ "def": {
+  "label": "Chaise lounge, carved",
+  "file": "chaise-lounge-carved.glb",
+  "sets": [
+   "vip",
+   "cabaret",
+   "lounge"
+  ],
+  "type": "seating",
+  "style": "classic",
+  "mount": "floor",
+  "size": [
+   0.774,
+   1.1,
+   1.62
+  ],
+  "credit": "iGauravRajput - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0",
+  "slots": [
+   {
+    "x": 0.05,
+    "z": -0.25,
+    "rotY": 90,
+    "kind": "seat",
+    "h": 0.45,
+    "sink": 0.03
+   },
+   {
+    "x": 0.05,
+    "z": 0.25,
+    "rotY": 90,
+    "kind": "seat",
+    "h": 0.45,
+    "sink": 0.03
+   }
+  ]
+ }
+}

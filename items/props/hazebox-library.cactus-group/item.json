@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.cactus-group",
+ "key": "hazebox-library.cactus-group",
+ "order": 67,
+ "name": "Cactus group",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "cactus",
+  "desert"
+ ],
+ "size": [
+  4.467,
+  2.4,
+  4.046
+ ],
+ "assets": [
+  {
+   "file": "cactus-group.glb",
+   "creator": "YadroGames",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/588596f1601d48e6ad4cb24b31c3f33c",
+   "title": "Cactus Pack"
+  }
+ ],
+ "def": {
+  "label": "Cactus group",
+  "file": "cactus-group.glb",
+  "sets": [
+   "western",
+   "beach"
+  ],
+  "type": "outdoor",
+  "style": "western",
+  "mount": "floor",
+  "size": [
+   4.467,
+   2.4,
+   4.046
+  ],
+  "credit": "YadroGames - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

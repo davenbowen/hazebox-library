@@ -1,0 +1,73 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.day-bed-painted-grey",
+ "key": "hazebox-library.day-bed-painted-grey",
+ "order": 10,
+ "name": "Day bed, painted grey timber, 2.4 m",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "sofa",
+  "day bed"
+ ],
+ "size": [
+  2.452,
+  1.281,
+  0.787
+ ],
+ "assets": [
+  {
+   "file": "day-bed-painted-grey.glb",
+   "creator": "Kirill Sannikov",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/painted_wooden_sofa"
+  }
+ ],
+ "def": {
+  "label": "Day bed, painted grey timber, 2.4 m",
+  "file": "day-bed-painted-grey.glb",
+  "sets": [
+   "garden-party",
+   "backyard",
+   "lounge"
+  ],
+  "type": "seating",
+  "style": "rustic",
+  "mount": "floor",
+  "size": [
+   2.452,
+   1.281,
+   0.787
+  ],
+  "credit": "Kirill Sannikov - Poly Haven (CC0)",
+  "licence": "CC0",
+  "slots": [
+   {
+    "x": -0.7,
+    "z": 0.0,
+    "rotY": 0,
+    "kind": "seat",
+    "h": 0.62,
+    "sink": 0.03
+   },
+   {
+    "x": 0,
+    "z": 0.0,
+    "rotY": 0,
+    "kind": "seat",
+    "h": 0.62,
+    "sink": 0.03
+   },
+   {
+    "x": 0.7,
+    "z": 0.0,
+    "rotY": 0,
+    "kind": "seat",
+    "h": 0.62,
+    "sink": 0.03
+   }
+  ]
+ }
+}

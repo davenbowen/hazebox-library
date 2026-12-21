@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.beach-hut-with-deck",
+ "key": "hazebox-library.beach-hut-with-deck",
+ "order": 92,
+ "name": "Beach hut with deck",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "beach hut",
+  "cabana"
+ ],
+ "size": [
+  3.078,
+  2.8,
+  6.288
+ ],
+ "assets": [
+  {
+   "file": "beach-hut-with-deck.glb",
+   "creator": "rhcreations",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/fde51449d03840528d31d060597c53e5",
+   "title": "Large Beach Hut"
+  }
+ ],
+ "def": {
+  "label": "Beach hut with deck",
+  "file": "beach-hut-with-deck.glb",
+  "sets": [
+   "beach",
+   "backyard"
+  ],
+  "type": "structure",
+  "style": "tropical",
+  "mount": "floor",
+  "size": [
+   3.078,
+   2.8,
+   6.288
+  ],
+  "credit": "rhcreations - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

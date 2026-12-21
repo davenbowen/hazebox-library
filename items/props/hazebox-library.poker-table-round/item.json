@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.poker-table-round",
+ "key": "hazebox-library.poker-table-round",
+ "order": 54,
+ "name": "Poker table, round",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "poker",
+  "casino"
+ ],
+ "size": [
+  1.46,
+  0.78,
+  1.46
+ ],
+ "assets": [
+  {
+   "file": "poker-table-round.glb",
+   "creator": "thethieme",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/5c335b7eff684213bd955b05ef90a354",
+   "title": "Pokertable Round"
+  }
+ ],
+ "def": {
+  "label": "Poker table, round",
+  "file": "poker-table-round.glb",
+  "sets": [
+   "casino",
+   "vip",
+   "sports-club"
+  ],
+  "type": "furniture",
+  "style": "casino",
+  "mount": "floor",
+  "size": [
+   1.46,
+   0.78,
+   1.46
+  ],
+  "credit": "thethieme - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

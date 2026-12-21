@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.casino-chips-cards",
+ "key": "hazebox-library.casino-chips-cards",
+ "order": 56,
+ "name": "Casino chips and cards (table)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "chips",
+  "cards",
+  "casino"
+ ],
+ "size": [
+  0.45,
+  0.132,
+  0.367
+ ],
+ "assets": [
+  {
+   "file": "casino-chips-cards.glb",
+   "creator": "Designed By Jonathan",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/8420090cc79a49d9a0b85f53c5074616",
+   "title": "Low Poly Poker Chips & Cards"
+  }
+ ],
+ "def": {
+  "label": "Casino chips and cards (table)",
+  "file": "casino-chips-cards.glb",
+  "sets": [
+   "casino",
+   "vip"
+  ],
+  "type": "decor",
+  "style": "casino",
+  "mount": "table-top",
+  "size": [
+   0.45,
+   0.132,
+   0.367
+  ],
+  "credit": "Designed By Jonathan - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

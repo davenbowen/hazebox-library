@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.cannon-ship",
+ "key": "hazebox-library.cannon-ship",
+ "order": 44,
+ "name": "Ship cannon on a carriage",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "cannon",
+  "pirate"
+ ],
+ "size": [
+  1.233,
+  0.776,
+  2.299
+ ],
+ "assets": [
+  {
+   "file": "cannon-ship.glb",
+   "creator": "Yann Kervran, James Ray Cock",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/cannon_01"
+  }
+ ],
+ "def": {
+  "label": "Ship cannon on a carriage",
+  "file": "cannon-ship.glb",
+  "sets": [
+   "ship",
+   "beach"
+  ],
+  "type": "decor",
+  "style": "nautical",
+  "mount": "floor",
+  "size": [
+   1.233,
+   0.776,
+   2.299
+  ],
+  "credit": "Yann Kervran, James Ray Cock - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.table-tennis-table",
+ "key": "hazebox-library.table-tennis-table",
+ "order": 76,
+ "name": "Table tennis table",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "table tennis",
+  "ping pong"
+ ],
+ "size": [
+  2.8,
+  0.642,
+  1.541
+ ],
+ "assets": [
+  {
+   "file": "table-tennis-table.glb",
+   "creator": "Cyber Sun Studio",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/541b94352ae443be8e2bfb9de0e80865",
+   "title": "Low Poly Ping Pong Table"
+  }
+ ],
+ "def": {
+  "label": "Table tennis table",
+  "file": "table-tennis-table.glb",
+  "sets": [
+   "sports-club",
+   "school-hall",
+   "backyard"
+  ],
+  "type": "sport",
+  "style": "sport",
+  "mount": "floor",
+  "size": [
+   2.8,
+   0.642,
+   1.541
+  ],
+  "credit": "Cyber Sun Studio - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

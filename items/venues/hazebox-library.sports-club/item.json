@@ -1,0 +1,352 @@
+{
+ "schema": 1,
+ "type": "venue",
+ "role": "layout",
+ "id": "hazebox-library.sports-club",
+ "name": "Sports and games club",
+ "version": 1,
+ "author": "Hazebox Library",
+ "description": "Sports and games club: table tennis, air hockey, a basketball arcade, arcade cabinets, cornhole boards and a scoreboard hut around the walls, a second table tennis table at the back, caf\u00e9 tables with a seated crowd, a parquet dance floor, the bar and slot machines at the back.",
+ "tags": [
+  "sports club",
+  "games",
+  "table tennis",
+  "arcade"
+ ],
+ "size": [
+  16,
+  4,
+  21
+ ],
+ "assets": [],
+ "requires": [
+  "hazebox-library.table-tennis-table",
+  "hazebox-library.air-hockey-table",
+  "hazebox-library.arcade-cabinet",
+  "hazebox-library.basketball-arcade",
+  "hazebox-library.cornhole-boards",
+  "hazebox-library.scoreboard-club",
+  "hazebox-library.table-tennis-table-detailed",
+  "hazebox-library.soccer-balls-worn",
+  "hazebox-library.megaphone"
+ ],
+ "def": {
+  "label": "Sports and games club",
+  "base": "social-club-show",
+  "notes": "Sports and games club: table tennis, air hockey, a basketball arcade, arcade cabinets, cornhole boards and a scoreboard hut around the walls, a second table tennis table at the back, caf\u00e9 tables with a seated crowd, a parquet dance floor, the bar and slot machines at the back.",
+  "room": {
+   "w": 16,
+   "d": 21,
+   "h": 4
+  },
+  "min_room": {
+   "w": 4,
+   "d": 4
+  },
+  "stage": {
+   "w": 5,
+   "d": 3,
+   "h": 0.3
+  },
+  "sets": [
+   "library"
+  ],
+  "snapshot": {
+   "room": {
+    "width": 16,
+    "depth": 21,
+    "height": 4,
+    "curtain": {
+     "on": true,
+     "overlap": 0.5,
+     "pipe": 4,
+     "fabric": "redVelvet"
+    },
+    "walls": {
+     "side": "plaster",
+     "front": "plaster"
+    },
+    "sideDrapes": {
+     "on": true,
+     "fabric": "black",
+     "length": 4.8
+    },
+    "windows": {
+     "on": false,
+     "wall": "right"
+    },
+    "ceiling": {
+     "finish": "grid",
+     "overStage": "same",
+     "fitting": "troffer",
+     "fade": true,
+     "beams": false,
+     "ducts": false,
+     "tray": false,
+     "fans": false,
+     "cornice": false,
+     "borders": false,
+     "trusses": false,
+     "servicesOverStage": false
+    },
+    "roof": {
+     "kind": "flat"
+    }
+   },
+   "stage": {
+    "width": 5,
+    "depth": 3,
+    "riser": 0.3,
+    "fromBackWall": 0,
+    "surface": "boards",
+    "skirt": true
+   },
+   "venue": {
+    "tpl": "social-club-show",
+    "edits": {
+     "removed": [
+      "f0r0c0p0",
+      "f0r0c0p1",
+      "f0r0c0p2",
+      "f0r0c0p3",
+      "f0r0c0p4",
+      "f0r0c6p0",
+      "f0r0c6p1",
+      "f0r0c6p2",
+      "f0r0c6p3",
+      "f0r0c6p4",
+      "f0r1c0p0",
+      "f0r1c0p1",
+      "f0r1c0p2",
+      "f0r1c0p3",
+      "f0r1c0p4",
+      "f0r1c6p0",
+      "f0r1c6p1",
+      "f0r1c6p2",
+      "f0r1c6p3",
+      "f0r1c6p4",
+      "f0r2c0p0",
+      "f0r2c0p1",
+      "f0r2c0p2",
+      "f0r2c0p3",
+      "f0r2c0p4",
+      "f0r2c6p0",
+      "f0r2c6p1",
+      "f0r2c6p2",
+      "f0r2c6p3",
+      "f0r2c6p4",
+      "f0r3c0p0",
+      "f0r3c0p1",
+      "f0r3c0p2",
+      "f0r3c0p3",
+      "f0r3c0p4",
+      "f0r3c6p0",
+      "f0r3c6p1",
+      "f0r3c6p2",
+      "f0r3c6p3",
+      "f0r3c6p4",
+      "f0r4c0p0",
+      "f0r4c0p1",
+      "f0r4c0p2",
+      "f0r4c0p3",
+      "f0r4c0p4",
+      "f0r4c6p0",
+      "f0r4c6p1",
+      "f0r4c6p2",
+      "f0r4c6p3",
+      "f0r4c6p4",
+      "f0r5c0p0",
+      "f0r5c0p1",
+      "f0r5c0p2",
+      "f0r5c0p3",
+      "f0r5c0p4",
+      "f0r5c1p0",
+      "f0r5c1p1",
+      "f0r5c1p2",
+      "f0r5c1p3",
+      "f0r5c1p4",
+      "f0r5c2p0",
+      "f0r5c2p1",
+      "f0r5c2p2",
+      "f0r5c2p3",
+      "f0r5c2p4",
+      "f0r5c4p0",
+      "f0r5c4p1",
+      "f0r5c4p2",
+      "f0r5c4p3",
+      "f0r5c4p4",
+      "f0r5c5p0",
+      "f0r5c5p1",
+      "f0r5c5p2",
+      "f0r5c5p3",
+      "f0r5c5p4",
+      "f0r5c6p0",
+      "f0r5c6p1",
+      "f0r5c6p2",
+      "f0r5c6p3",
+      "f0r5c6p4",
+      "f0r6c0p0",
+      "f0r6c0p1",
+      "f0r6c0p2",
+      "f0r6c0p3",
+      "f0r6c0p4",
+      "f0r6c1p0",
+      "f0r6c1p1",
+      "f0r6c1p2",
+      "f0r6c1p3",
+      "f0r6c1p4",
+      "f0r6c2p0",
+      "f0r6c2p1",
+      "f0r6c2p2",
+      "f0r6c2p3",
+      "f0r6c2p4",
+      "f0r6c4p0",
+      "f0r6c4p1",
+      "f0r6c4p2",
+      "f0r6c4p3",
+      "f0r6c4p4",
+      "f0r6c5p0",
+      "f0r6c5p1",
+      "f0r6c5p2",
+      "f0r6c5p3",
+      "f0r6c5p4"
+     ],
+     "moved": {},
+     "added": [
+      {
+       "id": "hazebox-library.table-tennis-table",
+       "ax": "L",
+       "az": "F",
+       "x": 2,
+       "z": 3.4,
+       "y": 0,
+       "rotY": 90
+      },
+      {
+       "id": "hazebox-library.air-hockey-table",
+       "ax": "L",
+       "az": "F",
+       "x": 1.8,
+       "z": 7.6,
+       "y": 0,
+       "rotY": 90
+      },
+      {
+       "id": "hazebox-library.arcade-cabinet",
+       "ax": "L",
+       "az": "F",
+       "x": 0.55,
+       "z": 10.9,
+       "y": 0,
+       "rotY": 90
+      },
+      {
+       "id": "hazebox-library.arcade-cabinet",
+       "ax": "L",
+       "az": "F",
+       "x": 0.55,
+       "z": 11.9,
+       "y": 0,
+       "rotY": 90
+      },
+      {
+       "id": "hazebox-library.basketball-arcade",
+       "ax": "R",
+       "az": "F",
+       "x": -0.6,
+       "z": 3.4,
+       "y": 0,
+       "rotY": 270
+      },
+      {
+       "id": "hazebox-library.cornhole-boards",
+       "ax": "R",
+       "az": "F",
+       "x": -2,
+       "z": 7.5,
+       "y": 0,
+       "rotY": 90
+      },
+      {
+       "id": "hazebox-library.scoreboard-club",
+       "ax": "R",
+       "az": "F",
+       "x": -1.7,
+       "z": 11.6,
+       "y": 0,
+       "rotY": 270
+      },
+      {
+       "id": "hazebox-library.table-tennis-table-detailed",
+       "ax": "C",
+       "az": "F",
+       "x": 0,
+       "z": 12.4,
+       "y": 0,
+       "rotY": 0
+      },
+      {
+       "id": "hazebox-library.soccer-balls-worn",
+       "ax": "R",
+       "az": "F",
+       "x": -1.4,
+       "z": 5.3,
+       "y": 0,
+       "rotY": 30
+      },
+      {
+       "id": "hazebox-library.megaphone",
+       "ax": "C",
+       "az": "B",
+       "x": 0.6,
+       "z": -2.3,
+       "y": 1.1,
+       "rotY": 200
+      }
+     ]
+    },
+    "floor": {
+     "tex": "dirty_carpet",
+     "tile": 0.6,
+     "tint": [
+      0.5,
+      0.3,
+      0.35
+     ]
+    },
+    "look": "textured",
+    "crowd": {
+     "fill": 0.7,
+     "density": 1,
+     "seed": 1,
+     "mix": {
+      "seat": 1,
+      "perch": 1,
+      "stand": 1,
+      "dance": 1
+     }
+    },
+    "uplights": {
+     "on": false,
+     "colour": "amber",
+     "spacing": 2.5,
+     "level": 1
+    },
+    "preset": "social-club-auditorium",
+    "paFit": {
+     "sig": "16,21,4,5,3,0.3,0",
+     "snap": "[[[\"pa-jbl-srx718s\",-3.5,3.43,0,0,1],[\"pa-rcf-hdl30a-4-hang\",-3.5,2.65,2,0,1],[\"pa-jbl-srx718s\",3.5,3.43,0,0,1],[\"pa-rcf-hdl30a-4-hang\",3.5,2.65,2,0,1]],[[-3.5,1.85,0,3.65],[3.5,1.85,0,3.65]]]"
+    },
+    "models": "textured",
+    "stageModels": "textured",
+    "tech": {
+     "foh": "auto",
+     "mixer": "auto",
+     "wings": "auto",
+     "crew": true,
+     "on": true
+    }
+   }
+  }
+ }
+}

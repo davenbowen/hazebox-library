@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.milk-crate-red",
+ "key": "hazebox-library.milk-crate-red",
+ "order": 32,
+ "name": "Milk crate, red",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "crate"
+ ],
+ "size": [
+  0.298,
+  0.264,
+  0.408
+ ],
+ "assets": [
+  {
+   "file": "milk-crate-red.glb",
+   "creator": "PierreB3D",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/plastic_crate_01"
+  }
+ ],
+ "def": {
+  "label": "Milk crate, red",
+  "file": "milk-crate-red.glb",
+  "sets": [
+   "campsite",
+   "festival",
+   "backyard"
+  ],
+  "type": "decor",
+  "style": "industrial",
+  "mount": "floor",
+  "size": [
+   0.298,
+   0.264,
+   0.408
+  ],
+  "credit": "PierreB3D - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

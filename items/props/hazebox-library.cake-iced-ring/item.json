@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.cake-iced-ring",
+ "key": "hazebox-library.cake-iced-ring",
+ "order": 15,
+ "name": "Cake, iced ring (table)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "cake"
+ ],
+ "size": [
+  0.225,
+  0.098,
+  0.225
+ ],
+ "assets": [
+  {
+   "file": "cake-iced-ring.glb",
+   "creator": "Greg Zaal, James Ray Cock",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/carrot_cake"
+  }
+ ],
+ "def": {
+  "label": "Cake, iced ring (table)",
+  "file": "cake-iced-ring.glb",
+  "sets": [
+   "garden-party",
+   "wedding",
+   "cafe"
+  ],
+  "type": "decor",
+  "style": "party",
+  "mount": "table-top",
+  "size": [
+   0.225,
+   0.098,
+   0.225
+  ],
+  "credit": "Greg Zaal, James Ray Cock - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

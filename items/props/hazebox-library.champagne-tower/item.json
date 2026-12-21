@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.champagne-tower",
+ "key": "hazebox-library.champagne-tower",
+ "order": 73,
+ "name": "Champagne tower (table)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "champagne",
+  "tower"
+ ],
+ "size": [
+  0.719,
+  0.597,
+  0.712
+ ],
+ "assets": [
+  {
+   "file": "champagne-tower.glb",
+   "creator": "local.yany",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/e6b959c3bdff4679a2cee797ce27752c",
+   "title": "Champagne Tower"
+  }
+ ],
+ "def": {
+  "label": "Champagne tower (table)",
+  "file": "champagne-tower.glb",
+  "sets": [
+   "vip",
+   "wedding",
+   "event"
+  ],
+  "type": "decor",
+  "style": "party",
+  "mount": "table-top",
+  "size": [
+   0.719,
+   0.597,
+   0.712
+  ],
+  "credit": "local.yany - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

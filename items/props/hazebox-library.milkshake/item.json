@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.milkshake",
+ "key": "hazebox-library.milkshake",
+ "order": 64,
+ "name": "Milkshake (table)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "milkshake",
+  "diner"
+ ],
+ "size": [
+  0.084,
+  0.22,
+  0.104
+ ],
+ "assets": [
+  {
+   "file": "milkshake.glb",
+   "creator": "felixyadomi",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/3ba52a41b4b248df953684861d9e7a20",
+   "title": "Cute milkshake"
+  }
+ ],
+ "def": {
+  "label": "Milkshake (table)",
+  "file": "milkshake.glb",
+  "sets": [
+   "diner",
+   "cafe"
+  ],
+  "type": "decor",
+  "style": "retro",
+  "mount": "table-top",
+  "size": [
+   0.084,
+   0.22,
+   0.104
+  ],
+  "credit": "felixyadomi - Sketchfab (CC BY 4.0, modified)",
+  "licence": "CC-BY-4.0"
+ }
+}

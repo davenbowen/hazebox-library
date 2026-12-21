@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.soccer-balls-worn",
+ "key": "hazebox-library.soccer-balls-worn",
+ "order": 28,
+ "name": "Soccer balls, worn pair",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "ball",
+  "soccer"
+ ],
+ "size": [
+  0.509,
+  0.222,
+  0.222
+ ],
+ "assets": [
+  {
+   "file": "soccer-balls-worn.glb",
+   "creator": "Amal Kumar",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/football"
+  }
+ ],
+ "def": {
+  "label": "Soccer balls, worn pair",
+  "file": "soccer-balls-worn.glb",
+  "sets": [
+   "sports-club",
+   "school-hall",
+   "backyard"
+  ],
+  "type": "sport",
+  "style": "sport",
+  "mount": "floor",
+  "size": [
+   0.509,
+   0.222,
+   0.222
+  ],
+  "credit": "Amal Kumar - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

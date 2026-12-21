@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.goblets-brass-set",
+ "key": "hazebox-library.goblets-brass-set",
+ "order": 26,
+ "name": "Goblets, brass set of 3 (table)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "goblet",
+  "brass"
+ ],
+ "size": [
+  0.453,
+  0.273,
+  0.298
+ ],
+ "assets": [
+  {
+   "file": "goblets-brass-set.glb",
+   "creator": "Tina",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/brass_goblets"
+  }
+ ],
+ "def": {
+  "label": "Goblets, brass set of 3 (table)",
+  "file": "goblets-brass-set.glb",
+  "sets": [
+   "vip",
+   "cabaret",
+   "western"
+  ],
+  "type": "decor",
+  "style": "classic",
+  "mount": "table-top",
+  "size": [
+   0.453,
+   0.273,
+   0.298
+  ],
+  "credit": "Tina - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

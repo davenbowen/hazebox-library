@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.chest-carved-dark-timber",
+ "key": "hazebox-library.chest-carved-dark-timber",
+ "order": 8,
+ "name": "Low chest, carved dark timber",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "chest",
+  "carved"
+ ],
+ "size": [
+  0.83,
+  0.488,
+  0.518
+ ],
+ "assets": [
+  {
+   "file": "chest-carved-dark-timber.glb",
+   "creator": "Ulan Cabanilla",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/gallinera_table"
+  }
+ ],
+ "def": {
+  "label": "Low chest, carved dark timber",
+  "file": "chest-carved-dark-timber.glb",
+  "sets": [
+   "western",
+   "garden-party",
+   "cabaret"
+  ],
+  "type": "furniture",
+  "style": "classic",
+  "mount": "floor",
+  "size": [
+   0.83,
+   0.488,
+   0.518
+  ],
+  "credit": "Ulan Cabanilla - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.chair-painted-blue",
+ "key": "hazebox-library.chair-painted-blue",
+ "order": 9,
+ "name": "Chair, painted blue timber",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "chair",
+  "painted"
+ ],
+ "size": [
+  0.639,
+  1.264,
+  0.662
+ ],
+ "assets": [
+  {
+   "file": "chair-painted-blue.glb",
+   "creator": "Kirill Sannikov",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/painted_wooden_chair_02"
+  }
+ ],
+ "def": {
+  "label": "Chair, painted blue timber",
+  "file": "chair-painted-blue.glb",
+  "sets": [
+   "garden-party",
+   "backyard",
+   "cafe"
+  ],
+  "type": "seating",
+  "style": "rustic",
+  "mount": "floor",
+  "size": [
+   0.639,
+   1.264,
+   0.662
+  ],
+  "credit": "Kirill Sannikov - Poly Haven (CC0)",
+  "licence": "CC0",
+  "slots": [
+   {
+    "x": 0,
+    "z": 0.02,
+    "rotY": 0,
+    "kind": "seat",
+    "h": 0.58,
+    "sink": 0.02
+   }
+  ]
+ }
+}

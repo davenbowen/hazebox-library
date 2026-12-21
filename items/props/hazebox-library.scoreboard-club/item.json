@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.scoreboard-club",
+ "key": "hazebox-library.scoreboard-club",
+ "order": 80,
+ "name": "Scoreboard, club (wall)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "scoreboard"
+ ],
+ "size": [
+  3.946,
+  3,
+  3.082
+ ],
+ "assets": [
+  {
+   "file": "scoreboard-club.glb",
+   "creator": "sixpence",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/2c0b204bed9c44e39e5c97f8dd63583f",
+   "title": "Cricket Scoreboard"
+  }
+ ],
+ "def": {
+  "label": "Scoreboard, club (wall)",
+  "file": "scoreboard-club.glb",
+  "sets": [
+   "sports-club"
+  ],
+  "type": "sport",
+  "style": "sport",
+  "mount": "wall",
+  "size": [
+   3.946,
+   3,
+   3.082
+  ],
+  "credit": "sixpence - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.campfire-tripod",
+ "key": "hazebox-library.campfire-tripod",
+ "order": 85,
+ "name": "Campfire with tripod",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "campfire",
+  "fire"
+ ],
+ "size": [
+  2.501,
+  1.6,
+  1.916
+ ],
+ "assets": [
+  {
+   "file": "campfire-tripod.glb",
+   "creator": "Mandrake",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/1f6834effb514d4c8a0fd34accb88251",
+   "title": "Campfire"
+  }
+ ],
+ "def": {
+  "label": "Campfire with tripod",
+  "file": "campfire-tripod.glb",
+  "sets": [
+   "campsite",
+   "western",
+   "beach"
+  ],
+  "type": "outdoor",
+  "style": "outdoor",
+  "mount": "floor",
+  "size": [
+   2.501,
+   1.6,
+   1.916
+  ],
+  "credit": "Mandrake - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0",
+  "light": {
+   "kind": "lamp",
+   "k": 1800,
+   "glow": 1.2,
+   "cd": 40,
+   "bulbs": [
+    [
+     0,
+     0.3,
+     0
+    ]
+   ],
+   "sprite": 0.45,
+   "pri": 3
+  }
+ }
+}

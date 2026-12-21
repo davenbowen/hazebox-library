@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.diner-stool-chrome",
+ "key": "hazebox-library.diner-stool-chrome",
+ "order": 60,
+ "name": "Diner stool, chrome",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "stool",
+  "diner"
+ ],
+ "size": [
+  0.502,
+  0.76,
+  0.502
+ ],
+ "assets": [
+  {
+   "file": "diner-stool-chrome.glb",
+   "creator": "Mick Chambers",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/861c5e689ac2483f8083003d2dc64b16",
+   "title": "Diner Stool"
+  }
+ ],
+ "def": {
+  "label": "Diner stool, chrome",
+  "file": "diner-stool-chrome.glb",
+  "sets": [
+   "diner",
+   "pub"
+  ],
+  "type": "seating",
+  "style": "retro",
+  "mount": "floor",
+  "size": [
+   0.502,
+   0.76,
+   0.502
+  ],
+  "credit": "Mick Chambers - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0",
+  "slots": [
+   {
+    "x": 0,
+    "z": 0,
+    "rotY": 0,
+    "kind": "perch",
+    "h": 0.76,
+    "sink": 0.01
+   }
+  ]
+ }
+}

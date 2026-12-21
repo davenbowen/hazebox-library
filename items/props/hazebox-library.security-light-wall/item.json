@@ -1,0 +1,66 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.security-light-wall",
+ "key": "hazebox-library.security-light-wall",
+ "order": 38,
+ "name": "Security light (wall)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "security light",
+  "wall lamp"
+ ],
+ "size": [
+  0.323,
+  0.531,
+  0.417
+ ],
+ "assets": [
+  {
+   "file": "security-light-wall.glb",
+   "creator": "Maximilian Schuster",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/security_light"
+  }
+ ],
+ "def": {
+  "label": "Security light (wall)",
+  "file": "security-light-wall.glb",
+  "sets": [
+   "campsite",
+   "festival",
+   "rooftop",
+   "backyard"
+  ],
+  "type": "lighting",
+  "style": "industrial",
+  "mount": "wall",
+  "size": [
+   0.323,
+   0.531,
+   0.417
+  ],
+  "credit": "Maximilian Schuster - Poly Haven (CC0)",
+  "licence": "CC0",
+  "light": {
+   "kind": "lamp",
+   "k": 4000,
+   "glow": 1.0,
+   "cd": 120,
+   "bulbs": [
+    [
+     0,
+     0.096,
+     0.045
+    ]
+   ],
+   "sprite": 0.3,
+   "pri": 2,
+   "mats": [
+    "security_light_glass"
+   ]
+  }
+ }
+}

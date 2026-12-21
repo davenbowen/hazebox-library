@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.suitcases-vintage-pair",
+ "key": "hazebox-library.suitcases-vintage-pair",
+ "order": 36,
+ "name": "Suitcases, vintage pair",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "suitcase",
+  "luggage"
+ ],
+ "size": [
+  1.608,
+  0.568,
+  0.239
+ ],
+ "assets": [
+  {
+   "file": "suitcases-vintage-pair.glb",
+   "creator": "Maximilian Schuster",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/vintage_suitcase"
+  }
+ ],
+ "def": {
+  "label": "Suitcases, vintage pair",
+  "file": "suitcases-vintage-pair.glb",
+  "sets": [
+   "campsite",
+   "ship",
+   "cabaret"
+  ],
+  "type": "decor",
+  "style": "vintage",
+  "mount": "floor",
+  "size": [
+   1.608,
+   0.568,
+   0.239
+  ],
+  "credit": "Maximilian Schuster - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

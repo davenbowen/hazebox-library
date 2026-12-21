@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.conch-shell",
+ "key": "hazebox-library.conch-shell",
+ "order": 46,
+ "name": "Conch shell (table)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "shell",
+  "beach"
+ ],
+ "size": [
+  0.139,
+  0.047,
+  0.075
+ ],
+ "assets": [
+  {
+   "file": "conch-shell.glb",
+   "creator": "Kuutti Siitonen",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/lambis_shell"
+  }
+ ],
+ "def": {
+  "label": "Conch shell (table)",
+  "file": "conch-shell.glb",
+  "sets": [
+   "beach",
+   "ship"
+  ],
+  "type": "decor",
+  "style": "tropical",
+  "mount": "table-top",
+  "size": [
+   0.139,
+   0.047,
+   0.075
+  ],
+  "credit": "Kuutti Siitonen - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

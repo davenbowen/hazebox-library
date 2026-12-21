@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.jerry-can-red",
+ "key": "hazebox-library.jerry-can-red",
+ "order": 33,
+ "name": "Jerry can, red",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "jerry can",
+  "fuel"
+ ],
+ "size": [
+  0.35,
+  0.455,
+  0.172
+ ],
+ "assets": [
+  {
+   "file": "jerry-can-red.glb",
+   "creator": "Sean Buckley",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/metal_jerrycan"
+  }
+ ],
+ "def": {
+  "label": "Jerry can, red",
+  "file": "jerry-can-red.glb",
+  "sets": [
+   "campsite",
+   "festival"
+  ],
+  "type": "decor",
+  "style": "industrial",
+  "mount": "floor",
+  "size": [
+   0.35,
+   0.455,
+   0.172
+  ],
+  "credit": "Sean Buckley - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.diner-counter",
+ "key": "hazebox-library.diner-counter",
+ "order": 62,
+ "name": "Diner counter",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "counter",
+  "diner"
+ ],
+ "size": [
+  4.461,
+  1.1,
+  2.301
+ ],
+ "assets": [
+  {
+   "file": "diner-counter.glb",
+   "creator": "Mick Chambers",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/24cbc25459c84319bee599dc2ff73c6a",
+   "title": "Diner Counter"
+  }
+ ],
+ "def": {
+  "label": "Diner counter",
+  "file": "diner-counter.glb",
+  "sets": [
+   "diner",
+   "cafe"
+  ],
+  "type": "bar",
+  "style": "retro",
+  "mount": "floor",
+  "size": [
+   4.461,
+   1.1,
+   2.301
+  ],
+  "credit": "Mick Chambers - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

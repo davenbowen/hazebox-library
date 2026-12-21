@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.bollard-ship-double",
+ "key": "hazebox-library.bollard-ship-double",
+ "order": 89,
+ "name": "Ship bollard, double",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "bollard",
+  "nautical"
+ ],
+ "size": [
+  0.499,
+  0.6,
+  1.353
+ ],
+ "assets": [
+  {
+   "file": "bollard-ship-double.glb",
+   "creator": "DOMNIN",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/3730e17805324c24bba2a58f87f0c984",
+   "title": "Ship's bollard"
+  }
+ ],
+ "def": {
+  "label": "Ship bollard, double",
+  "file": "bollard-ship-double.glb",
+  "sets": [
+   "ship",
+   "beach"
+  ],
+  "type": "decor",
+  "style": "nautical",
+  "mount": "floor",
+  "size": [
+   0.499,
+   0.6,
+   1.353
+  ],
+  "credit": "DOMNIN - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

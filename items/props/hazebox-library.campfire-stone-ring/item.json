@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.campfire-stone-ring",
+ "key": "hazebox-library.campfire-stone-ring",
+ "order": 86,
+ "name": "Campfire in a stone ring",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "campfire",
+  "fire"
+ ],
+ "size": [
+  1.2,
+  0.736,
+  1.152
+ ],
+ "assets": [
+  {
+   "file": "campfire-stone-ring.glb",
+   "creator": "Zelad",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/fcb278e6a64c4a34ba84b2b1fce8c3c0",
+   "title": "Campfire"
+  }
+ ],
+ "def": {
+  "label": "Campfire in a stone ring",
+  "file": "campfire-stone-ring.glb",
+  "sets": [
+   "campsite",
+   "beach",
+   "backyard"
+  ],
+  "type": "outdoor",
+  "style": "outdoor",
+  "mount": "floor",
+  "size": [
+   1.2,
+   0.736,
+   1.152
+  ],
+  "credit": "Zelad - Sketchfab (CC BY 4.0, modified)",
+  "licence": "CC-BY-4.0",
+  "light": {
+   "kind": "lamp",
+   "k": 1800,
+   "glow": 1.2,
+   "cd": 40,
+   "bulbs": [
+    [
+     0,
+     0.3,
+     0
+    ]
+   ],
+   "sprite": 0.45,
+   "pri": 3
+  }
+ }
+}

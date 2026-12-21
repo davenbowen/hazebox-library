@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.life-ring-worn",
+ "key": "hazebox-library.life-ring-worn",
+ "order": 40,
+ "name": "Life ring, worn (wall)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "life ring",
+  "nautical"
+ ],
+ "size": [
+  0.783,
+  0.841,
+  0.155
+ ],
+ "assets": [
+  {
+   "file": "life-ring-worn.glb",
+   "creator": "Hank Kaamura",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/lifebuoy"
+  }
+ ],
+ "def": {
+  "label": "Life ring, worn (wall)",
+  "file": "life-ring-worn.glb",
+  "sets": [
+   "ship",
+   "beach"
+  ],
+  "type": "decor",
+  "style": "nautical",
+  "mount": "wall",
+  "size": [
+   0.783,
+   0.841,
+   0.155
+  ],
+  "credit": "Hank Kaamura - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

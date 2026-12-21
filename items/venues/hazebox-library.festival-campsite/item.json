@@ -1,0 +1,388 @@
+{
+ "schema": 1,
+ "type": "venue",
+ "role": "layout",
+ "id": "hazebox-library.festival-campsite",
+ "name": "Festival campsite",
+ "version": 1,
+ "author": "Hazebox Library",
+ "description": "Open-air festival field at dusk with a campsite beside the crowd: dome and canvas tents, two campfires that light the camp, crates, a drum and a jerry can, temporary fencing, a striped festival tent, a round party tent, a big pole marquee, pop-up canopies, food trucks, festoon lights and a crowd in front of the stage.",
+ "tags": [
+  "festival",
+  "campsite",
+  "open air",
+  "tents"
+ ],
+ "size": [
+  60,
+  8,
+  63
+ ],
+ "assets": [],
+ "requires": [
+  "hazebox-library.camping-tent-dome",
+  "hazebox-library.camping-tent-canvas",
+  "hazebox-library.campfire-stone-ring",
+  "hazebox-library.campfire-tripod",
+  "hazebox-library.drum-steel-blue",
+  "hazebox-library.jerry-can-red",
+  "hazebox-library.milk-crate-red",
+  "hazebox-library.stool-folding-timber",
+  "hazebox-library.fence-temporary-panels-8m",
+  "hazebox-library.festival-tent-striped",
+  "hazebox-library.party-tent-pole-large",
+  "hazebox-library.party-tent-round",
+  "hazebox-library.pop-up-canopy-3m",
+  "hazebox-library.bunting-flags-line",
+  "hazebox-library.drum-plastic-blue"
+ ],
+ "def": {
+  "label": "Festival campsite",
+  "base": "festival-outdoor",
+  "notes": "Open-air festival field at dusk with a campsite beside the crowd: dome and canvas tents, two campfires that light the camp, crates, a drum and a jerry can, temporary fencing, a striped festival tent, a round party tent, a big pole marquee, pop-up canopies, food trucks, festoon lights and a crowd in front of the stage.",
+  "room": {
+   "w": 60,
+   "d": 63,
+   "h": 0
+  },
+  "min_room": {
+   "w": 4,
+   "d": 4
+  },
+  "stage": {
+   "w": 5,
+   "d": 9,
+   "h": 0.3
+  },
+  "sets": [
+   "library"
+  ],
+  "snapshot": {
+   "room": {
+    "width": 60,
+    "depth": 63,
+    "height": 8,
+    "curtain": {
+     "on": true,
+     "overlap": 0.5,
+     "pipe": 4,
+     "fabric": "black"
+    },
+    "walls": {
+     "side": "plaster",
+     "front": "plaster"
+    },
+    "sideDrapes": {
+     "on": true,
+     "fabric": "black",
+     "length": 4.8
+    },
+    "windows": {
+     "on": false,
+     "wall": "right"
+    },
+    "ceiling": {
+     "finish": "grid",
+     "overStage": "same",
+     "fitting": "troffer",
+     "fade": true,
+     "beams": false,
+     "ducts": false,
+     "tray": false,
+     "fans": false,
+     "cornice": false,
+     "borders": false,
+     "trusses": false,
+     "servicesOverStage": false
+    },
+    "roof": {
+     "kind": "flat"
+    },
+    "outdoor": {
+     "sky": "dusk",
+     "skyK": null,
+     "ground": "leafy_grass",
+     "haze": 0.55,
+     "horizon": "trees"
+    }
+   },
+   "stage": {
+    "width": 5,
+    "depth": 3,
+    "riser": 0.3,
+    "fromBackWall": 6,
+    "surface": "boards",
+    "skirt": true
+   },
+   "venue": {
+    "tpl": "festival-outdoor",
+    "edits": {
+     "removed": [
+      "i20"
+     ],
+     "moved": {},
+     "added": [
+      {
+       "id": "hazebox-library.camping-tent-dome",
+       "ax": "C",
+       "az": "F",
+       "x": -22,
+       "z": 9,
+       "y": 0,
+       "rotY": 20
+      },
+      {
+       "id": "hazebox-library.camping-tent-canvas",
+       "ax": "C",
+       "az": "F",
+       "x": -25,
+       "z": 12,
+       "y": 0,
+       "rotY": 70
+      },
+      {
+       "id": "hazebox-library.camping-tent-dome",
+       "ax": "C",
+       "az": "F",
+       "x": -19.5,
+       "z": 13.5,
+       "y": 0,
+       "rotY": -15
+      },
+      {
+       "id": "hazebox-library.camping-tent-dome",
+       "ax": "C",
+       "az": "F",
+       "x": -23.5,
+       "z": 17,
+       "y": 0,
+       "rotY": 40
+      },
+      {
+       "id": "hazebox-library.camping-tent-canvas",
+       "ax": "C",
+       "az": "F",
+       "x": -19,
+       "z": 19,
+       "y": 0,
+       "rotY": 100
+      },
+      {
+       "id": "hazebox-library.camping-tent-dome",
+       "ax": "C",
+       "az": "F",
+       "x": -25,
+       "z": 22,
+       "y": 0,
+       "rotY": 10
+      },
+      {
+       "id": "hazebox-library.camping-tent-dome",
+       "ax": "C",
+       "az": "F",
+       "x": -21,
+       "z": 24,
+       "y": 0,
+       "rotY": -30
+      },
+      {
+       "id": "hazebox-library.camping-tent-canvas",
+       "ax": "C",
+       "az": "F",
+       "x": -16.5,
+       "z": 23.5,
+       "y": 0,
+       "rotY": 80
+      },
+      {
+       "id": "hazebox-library.campfire-stone-ring",
+       "ax": "C",
+       "az": "F",
+       "x": -21.5,
+       "z": 16,
+       "y": 0,
+       "rotY": 0
+      },
+      {
+       "id": "hazebox-library.campfire-tripod",
+       "ax": "C",
+       "az": "F",
+       "x": -21,
+       "z": 21.5,
+       "y": 0,
+       "rotY": 30
+      },
+      {
+       "id": "hazebox-library.drum-steel-blue",
+       "ax": "C",
+       "az": "F",
+       "x": -17.5,
+       "z": 10,
+       "y": 0,
+       "rotY": 0
+      },
+      {
+       "id": "hazebox-library.jerry-can-red",
+       "ax": "C",
+       "az": "F",
+       "x": -18,
+       "z": 10.6,
+       "y": 0,
+       "rotY": 40
+      },
+      {
+       "id": "hazebox-library.milk-crate-red",
+       "ax": "C",
+       "az": "F",
+       "x": -20.3,
+       "z": 16.6,
+       "y": 0,
+       "rotY": 10
+      },
+      {
+       "id": "hazebox-library.milk-crate-red",
+       "ax": "C",
+       "az": "F",
+       "x": -22.6,
+       "z": 15.3,
+       "y": 0,
+       "rotY": 60
+      },
+      {
+       "id": "hazebox-library.stool-folding-timber",
+       "ax": "C",
+       "az": "F",
+       "x": -21.4,
+       "z": 14.8,
+       "y": 0,
+       "rotY": 0
+      },
+      {
+       "id": "hazebox-library.fence-temporary-panels-8m",
+       "ax": "C",
+       "az": "F",
+       "x": -14.5,
+       "z": 13,
+       "y": 0,
+       "rotY": 90
+      },
+      {
+       "id": "hazebox-library.fence-temporary-panels-8m",
+       "ax": "C",
+       "az": "F",
+       "x": -14.5,
+       "z": 22,
+       "y": 0,
+       "rotY": 90
+      },
+      {
+       "id": "hazebox-library.festival-tent-striped",
+       "ax": "C",
+       "az": "F",
+       "x": -9,
+       "z": 13,
+       "y": 0,
+       "rotY": 30
+      },
+      {
+       "id": "hazebox-library.party-tent-pole-large",
+       "ax": "C",
+       "az": "F",
+       "x": 20,
+       "z": 7,
+       "y": 0,
+       "rotY": 0
+      },
+      {
+       "id": "hazebox-library.party-tent-round",
+       "ax": "C",
+       "az": "F",
+       "x": -8,
+       "z": 6,
+       "y": 0,
+       "rotY": 0
+      },
+      {
+       "id": "hazebox-library.pop-up-canopy-3m",
+       "ax": "C",
+       "az": "F",
+       "x": 9,
+       "z": 9,
+       "y": 0,
+       "rotY": 0
+      },
+      {
+       "id": "hazebox-library.pop-up-canopy-3m",
+       "ax": "C",
+       "az": "F",
+       "x": 12.5,
+       "z": 9,
+       "y": 0,
+       "rotY": 0
+      },
+      {
+       "id": "hazebox-library.bunting-flags-line",
+       "ax": "C",
+       "az": "F",
+       "x": -3.5,
+       "z": 0.5,
+       "y": 0,
+       "rotY": 0
+      },
+      {
+       "id": "hazebox-library.bunting-flags-line",
+       "ax": "C",
+       "az": "F",
+       "x": 3.5,
+       "z": 0.5,
+       "y": 0,
+       "rotY": 0
+      },
+      {
+       "id": "hazebox-library.drum-plastic-blue",
+       "ax": "C",
+       "az": "F",
+       "x": 10.4,
+       "z": 24.6,
+       "y": 0,
+       "rotY": 0
+      }
+     ]
+    },
+    "floor": null,
+    "look": "textured",
+    "crowd": {
+     "fill": 0.7,
+     "density": 1,
+     "seed": 1,
+     "mix": {
+      "seat": 1,
+      "perch": 1,
+      "stand": 1,
+      "dance": 1
+     }
+    },
+    "uplights": {
+     "on": false,
+     "colour": "amber",
+     "spacing": 2.5,
+     "level": 1
+    },
+    "preset": "festival-outdoor",
+    "paFit": {
+     "sig": "60,63,8,5,3,0.3,6",
+     "snap": "[[[\"pa-jbl-srx718s\",-0.63,9.43,0,0,1],[\"pa-jbl-srx718s\",-1.63,9.43,0,0,1],[\"pa-rcf-hdl30a-6-hang\",-4,8.45,2.7,0,1],[\"pa-jbl-srx718s\",0.63,9.43,0,0,1],[\"pa-jbl-srx718s\",1.63,9.43,0,0,1],[\"pa-rcf-hdl30a-6-hang\",4,8.45,2.7,0,1]],[[-4,8.45,0,5.738],[4,8.45,0,5.738]]]"
+    },
+    "models": "textured",
+    "stageModels": "textured",
+    "tech": {
+     "foh": "auto",
+     "mixer": "auto",
+     "wings": "auto",
+     "crew": true,
+     "on": true
+    }
+   }
+  }
+ }
+}

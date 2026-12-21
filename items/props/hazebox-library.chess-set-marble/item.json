@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.chess-set-marble",
+ "key": "hazebox-library.chess-set-marble",
+ "order": 27,
+ "name": "Chess set, marble board (table)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "chess",
+  "game"
+ ],
+ "size": [
+  0.553,
+  0.112,
+  0.553
+ ],
+ "assets": [
+  {
+   "file": "chess-set-marble.glb",
+   "creator": "Riley Queen",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/chess_set"
+  }
+ ],
+ "def": {
+  "label": "Chess set, marble board (table)",
+  "file": "chess-set-marble.glb",
+  "sets": [
+   "vip",
+   "lounge",
+   "sports-club"
+  ],
+  "type": "decor",
+  "style": "classic",
+  "mount": "table-top",
+  "size": [
+   0.553,
+   0.112,
+   0.553
+  ],
+  "credit": "Riley Queen - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

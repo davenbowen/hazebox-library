@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.water-trough-timber",
+ "key": "hazebox-library.water-trough-timber",
+ "order": 66,
+ "name": "Water trough, timber",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "trough",
+  "western"
+ ],
+ "size": [
+  1.344,
+  0.649,
+  0.684
+ ],
+ "assets": [
+  {
+   "file": "water-trough-timber.glb",
+   "creator": "Avramania",
+   "licence": "CC0",
+   "sourceUrl": "https://sketchfab.com/3d-models/2ba720b8921543b69edad075b9d7c5c5",
+   "title": "Water Trough"
+  }
+ ],
+ "def": {
+  "label": "Water trough, timber",
+  "file": "water-trough-timber.glb",
+  "sets": [
+   "western",
+   "barn"
+  ],
+  "type": "decor",
+  "style": "western",
+  "mount": "floor",
+  "size": [
+   1.344,
+   0.649,
+   0.684
+  ],
+  "credit": "Avramania - Sketchfab (CC0)",
+  "licence": "CC0"
+ }
+}

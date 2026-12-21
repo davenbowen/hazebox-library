@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.coffee-table-cutout-steel",
+ "key": "hazebox-library.coffee-table-cutout-steel",
+ "order": 23,
+ "name": "Coffee table, cut-out steel top",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "coffee table"
+ ],
+ "size": [
+  1.199,
+  0.369,
+  1.2
+ ],
+ "assets": [
+  {
+   "file": "coffee-table-cutout-steel.glb",
+   "creator": "Amin",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/modern_coffee_table_02"
+  }
+ ],
+ "def": {
+  "label": "Coffee table, cut-out steel top",
+  "file": "coffee-table-cutout-steel.glb",
+  "sets": [
+   "vip",
+   "lounge",
+   "nightclub"
+  ],
+  "type": "furniture",
+  "style": "modern",
+  "mount": "floor",
+  "size": [
+   1.199,
+   0.369,
+   1.2
+  ],
+  "credit": "Amin - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

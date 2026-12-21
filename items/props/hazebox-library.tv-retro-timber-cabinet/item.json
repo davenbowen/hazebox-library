@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.tv-retro-timber-cabinet",
+ "key": "hazebox-library.tv-retro-timber-cabinet",
+ "order": 1,
+ "name": "TV, retro timber cabinet",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "tv",
+  "retro"
+ ],
+ "size": [
+  0.6,
+  0.457,
+  0.471
+ ],
+ "assets": [
+  {
+   "file": "tv-retro-timber-cabinet.glb",
+   "creator": "Gabriel Radi\u0107",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/Television_01"
+  }
+ ],
+ "def": {
+  "label": "TV, retro timber cabinet",
+  "file": "tv-retro-timber-cabinet.glb",
+  "sets": [
+   "diner",
+   "lounge",
+   "backyard"
+  ],
+  "type": "decor",
+  "style": "retro",
+  "mount": "table-top",
+  "size": [
+   0.6,
+   0.457,
+   0.471
+  ],
+  "credit": "Gabriel Radi\u0107 - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

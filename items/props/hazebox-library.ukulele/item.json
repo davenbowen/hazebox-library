@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.ukulele",
+ "key": "hazebox-library.ukulele",
+ "order": 45,
+ "name": "Ukulele (prop)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "ukulele",
+  "music"
+ ],
+ "size": [
+  0.178,
+  0.527,
+  0.051
+ ],
+ "assets": [
+  {
+   "file": "ukulele.glb",
+   "creator": "Joseph Burgan",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/Ukulele_01"
+  }
+ ],
+ "def": {
+  "label": "Ukulele (prop)",
+  "file": "ukulele.glb",
+  "sets": [
+   "beach",
+   "backyard"
+  ],
+  "type": "decor",
+  "style": "tropical",
+  "mount": "table-top",
+  "size": [
+   0.178,
+   0.527,
+   0.051
+  ],
+  "credit": "Joseph Burgan - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

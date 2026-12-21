@@ -1,0 +1,66 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.swing-chair-garden",
+ "key": "hazebox-library.swing-chair-garden",
+ "order": 69,
+ "name": "Garden swing chair",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "swing",
+  "chair"
+ ],
+ "size": [
+  1.9,
+  1.95,
+  0.834
+ ],
+ "assets": [
+  {
+   "file": "swing-chair-garden.glb",
+   "creator": "Alkan G\u00f6zar",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/54cadb86f3db4aa6920f673aeff0d1e3",
+   "title": "Garden Swing Chair"
+  }
+ ],
+ "def": {
+  "label": "Garden swing chair",
+  "file": "swing-chair-garden.glb",
+  "sets": [
+   "garden-party",
+   "backyard",
+   "beach"
+  ],
+  "type": "seating",
+  "style": "garden",
+  "mount": "floor",
+  "size": [
+   1.9,
+   1.95,
+   0.834
+  ],
+  "credit": "Alkan G\u00f6zar - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0",
+  "slots": [
+   {
+    "x": -0.45,
+    "z": 0.0,
+    "rotY": 0,
+    "kind": "seat",
+    "h": 0.5,
+    "sink": 0.03
+   },
+   {
+    "x": 0.45,
+    "z": 0.0,
+    "rotY": 0,
+    "kind": "seat",
+    "h": 0.5,
+    "sink": 0.03
+   }
+  ]
+ }
+}

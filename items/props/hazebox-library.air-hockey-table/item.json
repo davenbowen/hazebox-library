@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.air-hockey-table",
+ "key": "hazebox-library.air-hockey-table",
+ "order": 78,
+ "name": "Air hockey table",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "air hockey",
+  "arcade"
+ ],
+ "size": [
+  2.4,
+  1.624,
+  1.34
+ ],
+ "assets": [
+  {
+   "file": "air-hockey-table.glb",
+   "creator": "Lady Lion Studios",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/1034b318b6724a34b92bdb88acf41cb7",
+   "title": "Air Hockey Arcade"
+  }
+ ],
+ "def": {
+  "label": "Air hockey table",
+  "file": "air-hockey-table.glb",
+  "sets": [
+   "sports-club",
+   "nightclub"
+  ],
+  "type": "sport",
+  "style": "arcade",
+  "mount": "floor",
+  "size": [
+   2.4,
+   1.624,
+   1.34
+  ],
+  "credit": "Lady Lion Studios - Sketchfab (CC BY 4.0, modified)",
+  "licence": "CC-BY-4.0"
+ }
+}

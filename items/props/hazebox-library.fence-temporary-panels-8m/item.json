@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.fence-temporary-panels-8m",
+ "key": "hazebox-library.fence-temporary-panels-8m",
+ "order": 37,
+ "name": "Temporary fence panels, 8 m run",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "fence",
+  "barrier"
+ ],
+ "size": [
+  8.114,
+  2.522,
+  2.148
+ ],
+ "assets": [
+  {
+   "file": "fence-temporary-panels-8m.glb",
+   "creator": "James Ray Cock, Amal Kumar",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/modular_chainlink_fence"
+  }
+ ],
+ "def": {
+  "label": "Temporary fence panels, 8 m run",
+  "file": "fence-temporary-panels-8m.glb",
+  "sets": [
+   "campsite",
+   "festival"
+  ],
+  "type": "outdoor",
+  "style": "technical",
+  "mount": "floor",
+  "size": [
+   8.114,
+   2.522,
+   2.148
+  ],
+  "credit": "James Ray Cock, Amal Kumar - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

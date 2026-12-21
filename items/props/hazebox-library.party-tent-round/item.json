@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.party-tent-round",
+ "key": "hazebox-library.party-tent-round",
+ "order": 48,
+ "name": "Party tent, round peak",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "marquee",
+  "tent"
+ ],
+ "size": [
+  3.754,
+  4.2,
+  5.389
+ ],
+ "assets": [
+  {
+   "file": "party-tent-round.glb",
+   "creator": "shirlanne",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/26d74515942a480e928c6cd084c24520",
+   "title": "Round Party Tent"
+  }
+ ],
+ "def": {
+  "label": "Party tent, round peak",
+  "file": "party-tent-round.glb",
+  "sets": [
+   "marquee",
+   "wedding",
+   "event",
+   "garden-party"
+  ],
+  "type": "structure",
+  "style": "event",
+  "mount": "floor",
+  "size": [
+   3.754,
+   4.2,
+   5.389
+  ],
+  "credit": "shirlanne - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.rope-coil",
+ "key": "hazebox-library.rope-coil",
+ "order": 90,
+ "name": "Rope coil",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "rope",
+  "nautical"
+ ],
+ "size": [
+  0.655,
+  0.328,
+  0.657
+ ],
+ "assets": [
+  {
+   "file": "rope-coil.glb",
+   "creator": "Avramania",
+   "licence": "CC0",
+   "sourceUrl": "https://sketchfab.com/3d-models/f61c5106eaaa45188e2cb805ed998f21",
+   "title": "Rope Coil"
+  }
+ ],
+ "def": {
+  "label": "Rope coil",
+  "file": "rope-coil.glb",
+  "sets": [
+   "ship",
+   "beach",
+   "western"
+  ],
+  "type": "decor",
+  "style": "nautical",
+  "mount": "floor",
+  "size": [
+   0.655,
+   0.328,
+   0.657
+  ],
+  "credit": "Avramania - Sketchfab (CC0)",
+  "licence": "CC0"
+ }
+}

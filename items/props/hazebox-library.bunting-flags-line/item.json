@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.bunting-flags-line",
+ "key": "hazebox-library.bunting-flags-line",
+ "order": 72,
+ "name": "Bunting flags on poles",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "bunting",
+  "flags"
+ ],
+ "size": [
+  1.797,
+  1.824,
+  0.021
+ ],
+ "assets": [
+  {
+   "file": "bunting-flags-line.glb",
+   "creator": "nadiya69",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/f8f0f6dcad85423bbbf2249bdd18bad7",
+   "title": "Festival Bunting"
+  }
+ ],
+ "def": {
+  "label": "Bunting flags on poles",
+  "file": "bunting-flags-line.glb",
+  "sets": [
+   "garden-party",
+   "festival",
+   "backyard",
+   "event"
+  ],
+  "type": "decor",
+  "style": "party",
+  "mount": "floor",
+  "size": [
+   1.797,
+   1.824,
+   0.021
+  ],
+  "credit": "nadiya69 - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

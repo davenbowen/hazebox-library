@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.poker-table-oval",
+ "key": "hazebox-library.poker-table-oval",
+ "order": 53,
+ "name": "Poker table, oval",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "poker",
+  "casino"
+ ],
+ "size": [
+  2.449,
+  0.78,
+  1.239
+ ],
+ "assets": [
+  {
+   "file": "poker-table-oval.glb",
+   "creator": "Pieter Ferreira",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/a48473a5ae7c437496a7aa388f8c458b",
+   "title": "Poker Table"
+  }
+ ],
+ "def": {
+  "label": "Poker table, oval",
+  "file": "poker-table-oval.glb",
+  "sets": [
+   "casino",
+   "vip"
+  ],
+  "type": "furniture",
+  "style": "casino",
+  "mount": "floor",
+  "size": [
+   2.449,
+   0.78,
+   1.239
+  ],
+  "credit": "Pieter Ferreira - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

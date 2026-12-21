@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.festival-tent-striped",
+ "key": "hazebox-library.festival-tent-striped",
+ "order": 50,
+ "name": "Festival tent, red and yellow stripes",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "tent",
+  "festival"
+ ],
+ "size": [
+  2.487,
+  3.2,
+  2.318
+ ],
+ "assets": [
+  {
+   "file": "festival-tent-striped.glb",
+   "creator": "Heat Of Fusion",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/98fad9fbc0104380811244b1e9962fcf",
+   "title": "Festival tent"
+  }
+ ],
+ "def": {
+  "label": "Festival tent, red and yellow stripes",
+  "file": "festival-tent-striped.glb",
+  "sets": [
+   "festival",
+   "event",
+   "campsite"
+  ],
+  "type": "structure",
+  "style": "event",
+  "mount": "floor",
+  "size": [
+   2.487,
+   3.2,
+   2.318
+  ],
+  "credit": "Heat Of Fusion - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

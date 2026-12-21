@@ -6,7 +6,7 @@
  "key": "hazebox-library.armchair-rococo-green",
  "order": 55,
  "name": "Armchair, rococo, green velvet",
- "version": 1,
+ "version": 2,
  "author": "Hazebox Library",
  "tags": [
   "armchair"
@@ -41,6 +41,16 @@
    0.664
   ],
   "credit": "Kirill Sannikov - Poly Haven (CC0)",
-  "licence": "CC0"
+  "licence": "CC0",
+  "slots": [
+   {
+    "x": 0,
+    "z": 0.03,
+    "rotY": 0,
+    "kind": "seat",
+    "h": 0.45,
+    "sink": 0.03
+   }
+  ]
  }
 }

@@ -1,0 +1,430 @@
+{
+ "schema": 1,
+ "type": "venue",
+ "role": "layout",
+ "id": "hazebox-library.ship-deck",
+ "name": "Ship deck party",
+ "version": 1,
+ "author": "Hazebox Library",
+ "description": "Party on the open deck of a ship at dusk: timber decking with white rails, a ship's wheel at the stern, a deck cannon and treasure chest, double bollards and rope coils, life rings on the rails, timber deck loungers under an umbrella, pool floats and a beach ball, a white bar and a crowd in front of the stage.",
+ "tags": [
+  "ship",
+  "deck",
+  "cruise",
+  "open air"
+ ],
+ "size": [
+  16,
+  0,
+  24
+ ],
+ "assets": [],
+ "requires": [
+  "hazebox-library.ships-wheel",
+  "hazebox-library.bollard-ship-double",
+  "hazebox-library.rope-coil",
+  "hazebox-library.life-ring-red-white",
+  "hazebox-library.life-ring-worn",
+  "hazebox-library.cannon-ship",
+  "hazebox-library.treasure-chest",
+  "hazebox-library.chest-crate-timber",
+  "hazebox-library.deck-lounger-timber",
+  "hazebox-library.pool-floats-set",
+  "hazebox-library.beach-ball",
+  "hazebox-library.life-jacket-orange"
+ ],
+ "def": {
+  "label": "Ship deck party",
+  "base": "blank",
+  "notes": "Party on the open deck of a ship at dusk: timber decking with white rails, a ship's wheel at the stern, a deck cannon and treasure chest, double bollards and rope coils, life rings on the rails, timber deck loungers under an umbrella, pool floats and a beach ball, a white bar and a crowd in front of the stage.",
+  "room": {
+   "w": 16,
+   "d": 24,
+   "h": 0
+  },
+  "min_room": {
+   "w": 4,
+   "d": 4
+  },
+  "stage": {
+   "w": 7,
+   "d": 4,
+   "h": 0.6
+  },
+  "sets": [
+   "library"
+  ],
+  "snapshot": {
+   "room": {
+    "width": 16,
+    "depth": 24,
+    "height": 0,
+    "curtain": {
+     "on": true,
+     "overlap": 0.5,
+     "pipe": 4,
+     "fabric": "black"
+    },
+    "walls": {
+     "side": "plaster",
+     "front": "plaster"
+    },
+    "sideDrapes": {
+     "on": false,
+     "fabric": "black",
+     "length": 4.8
+    },
+    "windows": {
+     "on": true,
+     "wall": "left"
+    },
+    "ceiling": {
+     "finish": "timber",
+     "overStage": "same",
+     "fitting": "pendant",
+     "fade": true,
+     "beams": true,
+     "ducts": false,
+     "tray": false,
+     "fans": false,
+     "cornice": false,
+     "borders": false,
+     "trusses": false,
+     "servicesOverStage": false
+    },
+    "roof": {
+     "kind": "gable",
+     "pitch": 35
+    },
+    "outdoor": {
+     "sky": "dusk",
+     "skyK": 1.6,
+     "ground": "sparse_grass",
+     "haze": 0.4,
+     "horizon": "none"
+    }
+   },
+   "stage": {
+    "width": 7,
+    "depth": 4,
+    "riser": 0.6,
+    "fromBackWall": 0,
+    "surface": "boards",
+    "skirt": true
+   },
+   "venue": {
+    "tpl": "blank",
+    "edits": {
+     "removed": [],
+     "moved": {},
+     "added": [
+      {
+       "id": "by-fence-picket-white",
+       "ax": "L",
+       "az": "F",
+       "x": 0.05,
+       "z": 3,
+       "y": 0,
+       "rotY": 90
+      },
+      {
+       "id": "by-fence-picket-white",
+       "ax": "R",
+       "az": "F",
+       "x": -0.05,
+       "z": 3,
+       "y": 0,
+       "rotY": 90
+      },
+      {
+       "id": "by-fence-picket-white",
+       "ax": "L",
+       "az": "F",
+       "x": 0.05,
+       "z": 8.6,
+       "y": 0,
+       "rotY": 90
+      },
+      {
+       "id": "by-fence-picket-white",
+       "ax": "R",
+       "az": "F",
+       "x": -0.05,
+       "z": 8.6,
+       "y": 0,
+       "rotY": 90
+      },
+      {
+       "id": "by-fence-picket-white",
+       "ax": "L",
+       "az": "F",
+       "x": 0.05,
+       "z": 14.2,
+       "y": 0,
+       "rotY": 90
+      },
+      {
+       "id": "by-fence-picket-white",
+       "ax": "R",
+       "az": "F",
+       "x": -0.05,
+       "z": 14.2,
+       "y": 0,
+       "rotY": 90
+      },
+      {
+       "id": "by-fence-picket-white",
+       "ax": "C",
+       "az": "B",
+       "x": -5.2,
+       "z": -0.05,
+       "y": 0,
+       "rotY": 0
+      },
+      {
+       "id": "by-fence-picket-white",
+       "ax": "C",
+       "az": "B",
+       "x": 0,
+       "z": -0.05,
+       "y": 0,
+       "rotY": 0
+      },
+      {
+       "id": "by-fence-picket-white",
+       "ax": "C",
+       "az": "B",
+       "x": 5.2,
+       "z": -0.05,
+       "y": 0,
+       "rotY": 0
+      },
+      {
+       "id": "hazebox-library.ships-wheel",
+       "ax": "C",
+       "az": "B",
+       "x": 0,
+       "z": -2.2,
+       "y": 0,
+       "rotY": 0
+      },
+      {
+       "id": "hazebox-library.bollard-ship-double",
+       "ax": "L",
+       "az": "F",
+       "x": 0.9,
+       "z": 5.8,
+       "y": 0,
+       "rotY": 90
+      },
+      {
+       "id": "hazebox-library.bollard-ship-double",
+       "ax": "R",
+       "az": "F",
+       "x": -0.9,
+       "z": 5.8,
+       "y": 0,
+       "rotY": 90
+      },
+      {
+       "id": "hazebox-library.bollard-ship-double",
+       "ax": "L",
+       "az": "B",
+       "x": 0.9,
+       "z": -3,
+       "y": 0,
+       "rotY": 90
+      },
+      {
+       "id": "hazebox-library.bollard-ship-double",
+       "ax": "R",
+       "az": "B",
+       "x": -0.9,
+       "z": -3,
+       "y": 0,
+       "rotY": 90
+      },
+      {
+       "id": "hazebox-library.rope-coil",
+       "ax": "L",
+       "az": "F",
+       "x": 1,
+       "z": 7.4,
+       "y": 0,
+       "rotY": 0
+      },
+      {
+       "id": "hazebox-library.rope-coil",
+       "ax": "R",
+       "az": "B",
+       "x": -1,
+       "z": -1.4,
+       "y": 0,
+       "rotY": 0
+      },
+      {
+       "id": "hazebox-library.life-ring-red-white",
+       "ax": "L",
+       "az": "F",
+       "x": 0.12,
+       "z": 11.4,
+       "y": 0.25,
+       "rotY": 90
+      },
+      {
+       "id": "hazebox-library.life-ring-red-white",
+       "ax": "R",
+       "az": "F",
+       "x": -0.12,
+       "z": 11.4,
+       "y": 0.25,
+       "rotY": 270
+      },
+      {
+       "id": "hazebox-library.life-ring-worn",
+       "ax": "L",
+       "az": "F",
+       "x": 0.12,
+       "z": 2,
+       "y": 0.25,
+       "rotY": 90
+      },
+      {
+       "id": "hazebox-library.cannon-ship",
+       "ax": "C",
+       "az": "B",
+       "x": -5.2,
+       "z": -2.2,
+       "y": 0,
+       "rotY": 180
+      },
+      {
+       "id": "hazebox-library.treasure-chest",
+       "ax": "C",
+       "az": "B",
+       "x": -3.6,
+       "z": -1.4,
+       "y": 0,
+       "rotY": 160
+      },
+      {
+       "id": "hazebox-library.chest-crate-timber",
+       "ax": "L",
+       "az": "F",
+       "x": 1.2,
+       "z": 12.6,
+       "y": 0,
+       "rotY": 0
+      },
+      {
+       "id": "hazebox-library.deck-lounger-timber",
+       "ax": "R",
+       "az": "F",
+       "x": -1.7,
+       "z": 6.5,
+       "y": 0,
+       "rotY": 0
+      },
+      {
+       "id": "hazebox-library.deck-lounger-timber",
+       "ax": "R",
+       "az": "F",
+       "x": -1.7,
+       "z": 9.4,
+       "y": 0,
+       "rotY": 0
+      },
+      {
+       "id": "hazebox-library.deck-lounger-timber",
+       "ax": "R",
+       "az": "F",
+       "x": -1.7,
+       "z": 12.3,
+       "y": 0,
+       "rotY": 0
+      },
+      {
+       "id": "by-umbrella-white",
+       "ax": "C",
+       "az": "F",
+       "x": 5.4,
+       "z": 9.4,
+       "y": 0,
+       "rotY": 0
+      },
+      {
+       "id": "hazebox-library.pool-floats-set",
+       "ax": "C",
+       "az": "F",
+       "x": 4.6,
+       "z": 15.4,
+       "y": 0,
+       "rotY": 20
+      },
+      {
+       "id": "hazebox-library.beach-ball",
+       "ax": "C",
+       "az": "F",
+       "x": 3.6,
+       "z": 4.2,
+       "y": 0,
+       "rotY": 0
+      },
+      {
+       "id": "wed-bar-white",
+       "ax": "L",
+       "az": "F",
+       "x": 1.4,
+       "z": 9,
+       "y": 0,
+       "rotY": 90
+      },
+      {
+       "id": "hazebox-library.life-jacket-orange",
+       "ax": "R",
+       "az": "F",
+       "x": -0.1,
+       "z": 2.5,
+       "y": 0.1,
+       "rotY": 270
+      }
+     ]
+    },
+    "floor": {
+     "tex": "plank_flooring_02",
+     "tile": 2,
+     "tint": [
+      0.85,
+      0.75,
+      0.62
+     ]
+    },
+    "look": "textured",
+    "crowd": {
+     "fill": 0.35,
+     "density": 1,
+     "seed": 1,
+     "mix": {
+      "seat": 1,
+      "perch": 1,
+      "stand": 1,
+      "dance": 1
+     }
+    },
+    "uplights": {
+     "on": false,
+     "colour": "amber",
+     "spacing": 2.5,
+     "level": 1
+    },
+    "preset": "festival-outdoor",
+    "paFit": {
+     "sig": "16,24,0,7,4,0.6,0",
+     "snap": "[[[\"pa-jbl-srx-stack\",-4.05,3.62,0,8,1],[\"pa-jbl-srx-stack\",4.05,3.62,0,-8,1]],[]]"
+    },
+    "models": "textured",
+    "stageModels": "textured"
+   }
+  }
+ }
+}

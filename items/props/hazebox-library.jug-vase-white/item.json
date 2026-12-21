@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.jug-vase-white",
+ "key": "hazebox-library.jug-vase-white",
+ "order": 20,
+ "name": "Jug vase, white ceramic (table)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "vase",
+  "jug"
+ ],
+ "size": [
+  0.181,
+  0.342,
+  0.181
+ ],
+ "assets": [
+  {
+   "file": "jug-vase-white.glb",
+   "creator": "James Ray Cock",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/ceramic_vase_04"
+  }
+ ],
+ "def": {
+  "label": "Jug vase, white ceramic (table)",
+  "file": "jug-vase-white.glb",
+  "sets": [
+   "garden-party",
+   "wedding",
+   "cafe"
+  ],
+  "type": "decor",
+  "style": "modern",
+  "mount": "table-top",
+  "size": [
+   0.181,
+   0.342,
+   0.181
+  ],
+  "credit": "James Ray Cock - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

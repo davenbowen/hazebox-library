@@ -1,0 +1,270 @@
+{
+ "schema": 1,
+ "type": "venue",
+ "role": "layout",
+ "id": "hazebox-library.50s-diner",
+ "name": "50s diner",
+ "version": 1,
+ "author": "Hazebox Library",
+ "description": "Small 1950s-style diner with a small stage: an L-shaped diner counter with chrome stools and a vintage cash register, red booths with tables down one wall, caf\u00e9 tables with milkshakes, a retro cream fridge, a jukebox, globe pendants and brick walls.",
+ "tags": [
+  "diner",
+  "retro",
+  "cafe",
+  "fifties"
+ ],
+ "size": [
+  9,
+  3.2,
+  13.8
+ ],
+ "assets": [],
+ "requires": [
+  "hazebox-library.diner-booth-with-table",
+  "hazebox-library.diner-counter",
+  "hazebox-library.diner-stool-chrome",
+  "hazebox-library.fridge-retro-cream",
+  "hazebox-library.cash-register-vintage-cream",
+  "hazebox-library.milkshake"
+ ],
+ "def": {
+  "label": "50s diner",
+  "base": "cafe-acoustic",
+  "notes": "Small 1950s-style diner with a small stage: an L-shaped diner counter with chrome stools and a vintage cash register, red booths with tables down one wall, caf\u00e9 tables with milkshakes, a retro cream fridge, a jukebox, globe pendants and brick walls.",
+  "room": {
+   "w": 9,
+   "d": 13.8,
+   "h": 3.2
+  },
+  "min_room": {
+   "w": 4,
+   "d": 4
+  },
+  "stage": {
+   "w": 6,
+   "d": 3.8,
+   "h": 0.6
+  },
+  "sets": [
+   "library"
+  ],
+  "snapshot": {
+   "room": {
+    "width": 9,
+    "depth": 13.8,
+    "height": 3.2,
+    "curtain": {
+     "on": true,
+     "overlap": 0.5,
+     "pipe": 4,
+     "fabric": "black"
+    },
+    "walls": {
+     "side": "redBrick",
+     "front": "plaster"
+    },
+    "sideDrapes": {
+     "on": true,
+     "fabric": "black",
+     "length": 4.8
+    },
+    "windows": {
+     "on": false,
+     "wall": "right"
+    },
+    "ceiling": {
+     "finish": "paintedWhite",
+     "overStage": "same",
+     "fitting": "none",
+     "fade": true,
+     "beams": false,
+     "ducts": false,
+     "tray": false,
+     "fans": false,
+     "cornice": false,
+     "borders": false,
+     "trusses": false,
+     "servicesOverStage": false
+    }
+   },
+   "stage": {
+    "width": 6,
+    "depth": 3.8,
+    "riser": 0.6,
+    "fromBackWall": 0,
+    "surface": "blackCarpet",
+    "skirt": true
+   },
+   "venue": {
+    "tpl": "cafe-acoustic",
+    "edits": {
+     "removed": [
+      "i2",
+      "i0",
+      "i1",
+      "i13",
+      "f0r0c0p0",
+      "f0r0c0p1",
+      "f0r0c0p2",
+      "f0r1c0p0",
+      "f0r1c0p1",
+      "f0r1c0p2",
+      "f0r2c0p0",
+      "f0r2c0p1",
+      "f0r2c0p2"
+     ],
+     "moved": {},
+     "added": [
+      {
+       "id": "hazebox-library.diner-booth-with-table",
+       "ax": "L",
+       "az": "F",
+       "x": 0.7,
+       "z": 2.9,
+       "y": 0,
+       "rotY": 0
+      },
+      {
+       "id": "hazebox-library.diner-booth-with-table",
+       "ax": "L",
+       "az": "F",
+       "x": 0.7,
+       "z": 6.1,
+       "y": 0,
+       "rotY": 0
+      },
+      {
+       "id": "hazebox-library.diner-counter",
+       "ax": "R",
+       "az": "F",
+       "x": -1.4,
+       "z": 5.2,
+       "y": 0,
+       "rotY": 90
+      },
+      {
+       "id": "hazebox-library.diner-stool-chrome",
+       "ax": "C",
+       "az": "F",
+       "x": 1.7,
+       "z": 3.8,
+       "y": 0,
+       "rotY": 0
+      },
+      {
+       "id": "hazebox-library.diner-stool-chrome",
+       "ax": "C",
+       "az": "F",
+       "x": 1.7,
+       "z": 4.6,
+       "y": 0,
+       "rotY": 0
+      },
+      {
+       "id": "hazebox-library.diner-stool-chrome",
+       "ax": "C",
+       "az": "F",
+       "x": 1.7,
+       "z": 5.4,
+       "y": 0,
+       "rotY": 0
+      },
+      {
+       "id": "hazebox-library.diner-stool-chrome",
+       "ax": "C",
+       "az": "F",
+       "x": 1.7,
+       "z": 6.2,
+       "y": 0,
+       "rotY": 0
+      },
+      {
+       "id": "hazebox-library.fridge-retro-cream",
+       "ax": "R",
+       "az": "B",
+       "x": -0.5,
+       "z": -1.6,
+       "y": 0,
+       "rotY": 270
+      },
+      {
+       "id": "hazebox-library.cash-register-vintage-cream",
+       "ax": "R",
+       "az": "B",
+       "x": -1.95,
+       "z": -3.5,
+       "y": 1.08,
+       "rotY": 270
+      },
+      {
+       "id": "hazebox-library.milkshake",
+       "ax": "C",
+       "az": "F",
+       "x": -1.15,
+       "z": 2.35,
+       "y": 0.74,
+       "rotY": 0
+      },
+      {
+       "id": "hazebox-library.milkshake",
+       "ax": "C",
+       "az": "F",
+       "x": 0.55,
+       "z": 4.15,
+       "y": 0.74,
+       "rotY": 0
+      },
+      {
+       "id": "hazebox-library.milkshake",
+       "ax": "C",
+       "az": "F",
+       "x": -1.15,
+       "z": 5.95,
+       "y": 0.74,
+       "rotY": 0
+      },
+      {
+       "id": "club-jukebox",
+       "ax": "L",
+       "az": "B",
+       "x": 0.4,
+       "z": -1.4,
+       "y": 0,
+       "rotY": 90
+      }
+     ]
+    },
+    "floor": {
+     "tex": "terrazzo_tiles",
+     "tile": 2,
+     "tint": null
+    },
+    "look": "textured",
+    "crowd": {
+     "fill": 0.7,
+     "density": 1,
+     "seed": 1,
+     "mix": {
+      "seat": 1,
+      "perch": 1,
+      "stand": 1,
+      "dance": 1
+     }
+    },
+    "uplights": {
+     "on": false,
+     "colour": "amber",
+     "spacing": 2.5,
+     "level": 1
+    },
+    "preset": "cafe",
+    "paFit": {
+     "sig": "9,13.8,3.2,6,3.8,0.6,0",
+     "snap": "[[[\"pa-top-212\",-2.63,3.39,0,8,1],[\"pa-top-212\",2.63,3.39,0,-8,1]],[]]"
+    },
+    "models": "textured",
+    "stageModels": "textured"
+   }
+  }
+ }
+}

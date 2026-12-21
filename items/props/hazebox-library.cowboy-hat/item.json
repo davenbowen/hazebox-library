@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.cowboy-hat",
+ "key": "hazebox-library.cowboy-hat",
+ "order": 68,
+ "name": "Cowboy hat (table)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "hat",
+  "western"
+ ],
+ "size": [
+  0.38,
+  0.147,
+  0.483
+ ],
+ "assets": [
+  {
+   "file": "cowboy-hat.glb",
+   "creator": "Pieter Ferreira",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/13943f326b8041c0a26ee19f41cabdb6",
+   "title": "Cowboy Hat"
+  }
+ ],
+ "def": {
+  "label": "Cowboy hat (table)",
+  "file": "cowboy-hat.glb",
+  "sets": [
+   "western",
+   "barn"
+  ],
+  "type": "decor",
+  "style": "western",
+  "mount": "table-top",
+  "size": [
+   0.38,
+   0.147,
+   0.483
+  ],
+  "credit": "Pieter Ferreira - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

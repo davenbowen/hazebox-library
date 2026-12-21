@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.drum-plastic-blue",
+ "key": "hazebox-library.drum-plastic-blue",
+ "order": 30,
+ "name": "Plastic drum, blue, 0.9 m",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "drum",
+  "barrel"
+ ],
+ "size": [
+  0.488,
+  0.88,
+  0.485
+ ],
+ "assets": [
+  {
+   "file": "drum-plastic-blue.glb",
+   "creator": "Jorge Camacho",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/Barrel_02"
+  }
+ ],
+ "def": {
+  "label": "Plastic drum, blue, 0.9 m",
+  "file": "drum-plastic-blue.glb",
+  "sets": [
+   "campsite",
+   "festival",
+   "beach",
+   "ship"
+  ],
+  "type": "decor",
+  "style": "industrial",
+  "mount": "floor",
+  "size": [
+   0.488,
+   0.88,
+   0.485
+  ],
+  "credit": "Jorge Camacho - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

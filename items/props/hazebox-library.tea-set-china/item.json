@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.tea-set-china",
+ "key": "hazebox-library.tea-set-china",
+ "order": 14,
+ "name": "Tea set, white china (table)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "tea set",
+  "china"
+ ],
+ "size": [
+  0.918,
+  0.165,
+  0.484
+ ],
+ "assets": [
+  {
+   "file": "tea-set-china.glb",
+   "creator": "James Ray Cock, Rico Cilliers, Jurita Burger",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/tea_set_01"
+  }
+ ],
+ "def": {
+  "label": "Tea set, white china (table)",
+  "file": "tea-set-china.glb",
+  "sets": [
+   "garden-party",
+   "wedding",
+   "cafe"
+  ],
+  "type": "decor",
+  "style": "classic",
+  "mount": "table-top",
+  "size": [
+   0.918,
+   0.165,
+   0.484
+  ],
+  "credit": "James Ray Cock, Rico Cilliers, Jurita Burger - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

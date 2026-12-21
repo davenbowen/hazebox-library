@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.blackjack-table",
+ "key": "hazebox-library.blackjack-table",
+ "order": 55,
+ "name": "Blackjack table",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "blackjack",
+  "casino"
+ ],
+ "size": [
+  1.85,
+  0.9,
+  1.247
+ ],
+ "assets": [
+  {
+   "file": "blackjack-table.glb",
+   "creator": "Nathan Powell",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/f36fc75d825148618aa6e5cbfb43f28e",
+   "title": "Casino Poker Table"
+  }
+ ],
+ "def": {
+  "label": "Blackjack table",
+  "file": "blackjack-table.glb",
+  "sets": [
+   "casino"
+  ],
+  "type": "furniture",
+  "style": "casino",
+  "mount": "floor",
+  "size": [
+   1.85,
+   0.9,
+   1.247
+  ],
+  "credit": "Nathan Powell - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

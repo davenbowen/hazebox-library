@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.cornhole-boards",
+ "key": "hazebox-library.cornhole-boards",
+ "order": 81,
+ "name": "Cornhole boards, pair",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "cornhole",
+  "game"
+ ],
+ "size": [
+  3.386,
+  0.21,
+  0.706
+ ],
+ "assets": [
+  {
+   "file": "cornhole-boards.glb",
+   "creator": "zarinahsart1",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/a5220b7f8a2649cea3bdf02ead87553b",
+   "title": "Cornhole"
+  }
+ ],
+ "def": {
+  "label": "Cornhole boards, pair",
+  "file": "cornhole-boards.glb",
+  "sets": [
+   "sports-club",
+   "backyard",
+   "festival"
+  ],
+  "type": "sport",
+  "style": "sport",
+  "mount": "floor",
+  "size": [
+   3.386,
+   0.21,
+   0.706
+  ],
+  "credit": "zarinahsart1 - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

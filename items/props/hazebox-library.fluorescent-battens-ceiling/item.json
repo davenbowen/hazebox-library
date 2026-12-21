@@ -1,0 +1,65 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.fluorescent-battens-ceiling",
+ "key": "hazebox-library.fluorescent-battens-ceiling",
+ "order": 39,
+ "name": "Fluorescent battens (ceiling)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "fluorescent",
+  "batten"
+ ],
+ "size": [
+  0.912,
+  0.035,
+  0.645
+ ],
+ "assets": [
+  {
+   "file": "fluorescent-battens-ceiling.glb",
+   "creator": "Ulan Cabanilla",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/mounted_fluorescent_lights"
+  }
+ ],
+ "def": {
+  "label": "Fluorescent battens (ceiling)",
+  "file": "fluorescent-battens-ceiling.glb",
+  "sets": [
+   "campsite",
+   "school-hall",
+   "sports-club"
+  ],
+  "type": "lighting",
+  "style": "industrial",
+  "mount": "ceiling",
+  "size": [
+   0.912,
+   0.035,
+   0.645
+  ],
+  "credit": "Ulan Cabanilla - Poly Haven (CC0)",
+  "licence": "CC0",
+  "light": {
+   "kind": "house",
+   "k": 5000,
+   "glow": 1.0,
+   "cd": 120,
+   "bulbs": [
+    [
+     0,
+     0.013,
+     0
+    ]
+   ],
+   "sprite": 0.3,
+   "pri": 2,
+   "mats": [
+    "mounted_fluorescent_lights_glass"
+   ]
+  }
+ }
+}

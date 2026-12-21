@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.beach-ball",
+ "key": "hazebox-library.beach-ball",
+ "order": 94,
+ "name": "Beach ball",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "beach ball"
+ ],
+ "size": [
+  0.5,
+  0.498,
+  0.5
+ ],
+ "assets": [
+  {
+   "file": "beach-ball.glb",
+   "creator": "Maggatron",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/25e1816c0e22444bb62816d3999d1b0b",
+   "title": "Beach Ball"
+  }
+ ],
+ "def": {
+  "label": "Beach ball",
+  "file": "beach-ball.glb",
+  "sets": [
+   "beach",
+   "backyard"
+  ],
+  "type": "decor",
+  "style": "tropical",
+  "mount": "floor",
+  "size": [
+   0.5,
+   0.498,
+   0.5
+  ],
+  "credit": "Maggatron - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

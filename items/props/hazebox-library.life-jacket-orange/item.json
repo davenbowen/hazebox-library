@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.life-jacket-orange",
+ "key": "hazebox-library.life-jacket-orange",
+ "order": 41,
+ "name": "Life jacket, orange (wall)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "life jacket",
+  "nautical"
+ ],
+ "size": [
+  0.696,
+  0.992,
+  0.184
+ ],
+ "assets": [
+  {
+   "file": "life-jacket-orange.glb",
+   "creator": "PierreB3D",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/life_jacket"
+  }
+ ],
+ "def": {
+  "label": "Life jacket, orange (wall)",
+  "file": "life-jacket-orange.glb",
+  "sets": [
+   "ship",
+   "beach"
+  ],
+  "type": "decor",
+  "style": "nautical",
+  "mount": "wall",
+  "size": [
+   0.696,
+   0.992,
+   0.184
+  ],
+  "credit": "PierreB3D - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

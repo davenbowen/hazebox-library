@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.horse-head-bust-bronze",
+ "key": "hazebox-library.horse-head-bust-bronze",
+ "order": 4,
+ "name": "Horse head bust, bronze",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "horse",
+  "statue",
+  "western"
+ ],
+ "size": [
+  0.215,
+  0.419,
+  0.334
+ ],
+ "assets": [
+  {
+   "file": "horse-head-bust-bronze.glb",
+   "creator": "Tina",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/horse_head"
+  }
+ ],
+ "def": {
+  "label": "Horse head bust, bronze",
+  "file": "horse-head-bust-bronze.glb",
+  "sets": [
+   "western",
+   "lounge",
+   "cabaret"
+  ],
+  "type": "decor",
+  "style": "western",
+  "mount": "table-top",
+  "size": [
+   0.215,
+   0.419,
+   0.334
+  ],
+  "credit": "Tina - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.oil-lamp-glass-chimney",
+ "key": "hazebox-library.oil-lamp-glass-chimney",
+ "order": 6,
+ "name": "Oil lamp, glass chimney (table)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "oil lamp",
+  "lamp",
+  "western"
+ ],
+ "size": [
+  0.22,
+  0.802,
+  0.22
+ ],
+ "assets": [
+  {
+   "file": "oil-lamp-glass-chimney.glb",
+   "creator": "Monsta3D",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/vintage_oil_lamp"
+  }
+ ],
+ "def": {
+  "label": "Oil lamp, glass chimney (table)",
+  "file": "oil-lamp-glass-chimney.glb",
+  "sets": [
+   "western",
+   "barn",
+   "cabaret"
+  ],
+  "type": "lighting",
+  "style": "rustic",
+  "mount": "table-top",
+  "size": [
+   0.22,
+   0.802,
+   0.22
+  ],
+  "credit": "Monsta3D - Poly Haven (CC0)",
+  "licence": "CC0",
+  "light": {
+   "kind": "lamp",
+   "k": 1900,
+   "glow": 1.2,
+   "cd": 4,
+   "bulbs": [
+    [
+     0,
+     0.497,
+     0
+    ]
+   ],
+   "sprite": 0.15,
+   "pri": 3,
+   "mats": [
+    "vintage_oil_lamp_flame"
+   ]
+  }
+ }
+}

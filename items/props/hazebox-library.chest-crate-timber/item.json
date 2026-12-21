@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.chest-crate-timber",
+ "key": "hazebox-library.chest-crate-timber",
+ "order": 34,
+ "name": "Chest crate, timber with rope handles",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "crate",
+  "chest"
+ ],
+ "size": [
+  0.529,
+  0.464,
+  1.166
+ ],
+ "assets": [
+  {
+   "file": "chest-crate-timber.glb",
+   "creator": "James Ray Cock, Jurita Burger",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/wooden_crate_02"
+  }
+ ],
+ "def": {
+  "label": "Chest crate, timber with rope handles",
+  "file": "chest-crate-timber.glb",
+  "sets": [
+   "campsite",
+   "ship",
+   "western",
+   "barn"
+  ],
+  "type": "decor",
+  "style": "rustic",
+  "mount": "floor",
+  "size": [
+   0.529,
+   0.464,
+   1.166
+  ],
+  "credit": "James Ray Cock, Jurita Burger - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

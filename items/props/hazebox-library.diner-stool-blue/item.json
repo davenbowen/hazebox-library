@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.diner-stool-blue",
+ "key": "hazebox-library.diner-stool-blue",
+ "order": 61,
+ "name": "Diner stool, blue top",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "stool",
+  "diner"
+ ],
+ "size": [
+  0.408,
+  0.76,
+  0.408
+ ],
+ "assets": [
+  {
+   "file": "diner-stool-blue.glb",
+   "creator": "Aiden Pain",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/bfccfc8c6ec549eb9e6864d2a849111b",
+   "title": "Diner Stool (Textured)"
+  }
+ ],
+ "def": {
+  "label": "Diner stool, blue top",
+  "file": "diner-stool-blue.glb",
+  "sets": [
+   "diner",
+   "pub"
+  ],
+  "type": "seating",
+  "style": "retro",
+  "mount": "floor",
+  "size": [
+   0.408,
+   0.76,
+   0.408
+  ],
+  "credit": "Aiden Pain - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0",
+  "slots": [
+   {
+    "x": 0,
+    "z": 0,
+    "rotY": 0,
+    "kind": "perch",
+    "h": 0.76,
+    "sink": 0.01
+   }
+  ]
+ }
+}

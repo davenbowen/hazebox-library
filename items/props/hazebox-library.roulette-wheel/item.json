@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.roulette-wheel",
+ "key": "hazebox-library.roulette-wheel",
+ "order": 52,
+ "name": "Roulette wheel (table-top)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "roulette",
+  "casino"
+ ],
+ "size": [
+  0.82,
+  0.318,
+  0.82
+ ],
+ "assets": [
+  {
+   "file": "roulette-wheel.glb",
+   "creator": "Robilben",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/18a27b0e326644a0b47887d07e0d0f99",
+   "title": "Roulette Table"
+  }
+ ],
+ "def": {
+  "label": "Roulette wheel (table-top)",
+  "file": "roulette-wheel.glb",
+  "sets": [
+   "casino"
+  ],
+  "type": "decor",
+  "style": "casino",
+  "mount": "table-top",
+  "size": [
+   0.82,
+   0.318,
+   0.82
+  ],
+  "credit": "Robilben - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

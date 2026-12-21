@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.stool-painted-white",
+ "key": "hazebox-library.stool-painted-white",
+ "order": 11,
+ "name": "Stool, painted white timber",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "stool"
+ ],
+ "size": [
+  0.385,
+  0.579,
+  0.406
+ ],
+ "assets": [
+  {
+   "file": "stool-painted-white.glb",
+   "creator": "Kirill Sannikov",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/painted_wooden_stool"
+  }
+ ],
+ "def": {
+  "label": "Stool, painted white timber",
+  "file": "stool-painted-white.glb",
+  "sets": [
+   "garden-party",
+   "backyard",
+   "barn"
+  ],
+  "type": "seating",
+  "style": "rustic",
+  "mount": "floor",
+  "size": [
+   0.385,
+   0.579,
+   0.406
+  ],
+  "credit": "Kirill Sannikov - Poly Haven (CC0)",
+  "licence": "CC0",
+  "slots": [
+   {
+    "x": 0,
+    "z": 0,
+    "rotY": 0,
+    "kind": "perch",
+    "h": 0.58,
+    "sink": 0.01
+   }
+  ]
+ }
+}

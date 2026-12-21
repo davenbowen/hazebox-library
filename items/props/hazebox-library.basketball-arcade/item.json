@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.basketball-arcade",
+ "key": "hazebox-library.basketball-arcade",
+ "order": 79,
+ "name": "Basketball arcade machine",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "basketball",
+  "arcade"
+ ],
+ "size": [
+  2.731,
+  2.7,
+  1.044
+ ],
+ "assets": [
+  {
+   "file": "basketball-arcade.glb",
+   "creator": "Lady Lion Studios",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/ed85ea4375724b21b0a696f7f5a8d0dc",
+   "title": "Basketball Arcade"
+  }
+ ],
+ "def": {
+  "label": "Basketball arcade machine",
+  "file": "basketball-arcade.glb",
+  "sets": [
+   "sports-club",
+   "nightclub"
+  ],
+  "type": "sport",
+  "style": "arcade",
+  "mount": "floor",
+  "size": [
+   2.731,
+   2.7,
+   1.044
+  ],
+  "credit": "Lady Lion Studios - Sketchfab (CC BY 4.0, modified)",
+  "licence": "CC-BY-4.0"
+ }
+}

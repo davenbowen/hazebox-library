@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.folding-screen-painted",
+ "key": "hazebox-library.folding-screen-painted",
+ "order": 25,
+ "name": "Folding screen, painted panels",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "screen",
+  "divider"
+ ],
+ "size": [
+  1.294,
+  1.603,
+  0.377
+ ],
+ "assets": [
+  {
+   "file": "folding-screen-painted.glb",
+   "creator": "Kirill Sannikov",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/chinese_screen_panels"
+  }
+ ],
+ "def": {
+  "label": "Folding screen, painted panels",
+  "file": "folding-screen-painted.glb",
+  "sets": [
+   "vip",
+   "cabaret",
+   "wedding",
+   "theatre"
+  ],
+  "type": "decor",
+  "style": "classic",
+  "mount": "floor",
+  "size": [
+   1.294,
+   1.603,
+   0.377
+  ],
+  "credit": "Kirill Sannikov - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

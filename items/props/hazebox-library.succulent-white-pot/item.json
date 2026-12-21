@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.succulent-white-pot",
+ "key": "hazebox-library.succulent-white-pot",
+ "order": 22,
+ "name": "Succulent in a white pot (table)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "plant",
+  "succulent"
+ ],
+ "size": [
+  0.168,
+  0.267,
+  0.185
+ ],
+ "assets": [
+  {
+   "file": "succulent-white-pot.glb",
+   "creator": "James Ray Cock",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/potted_plant_04"
+  }
+ ],
+ "def": {
+  "label": "Succulent in a white pot (table)",
+  "file": "succulent-white-pot.glb",
+  "sets": [
+   "garden-party",
+   "cafe",
+   "lounge"
+  ],
+  "type": "decor",
+  "style": "garden",
+  "mount": "table-top",
+  "size": [
+   0.168,
+   0.267,
+   0.185
+  ],
+  "credit": "James Ray Cock - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

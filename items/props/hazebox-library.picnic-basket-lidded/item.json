@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.picnic-basket-lidded",
+ "key": "hazebox-library.picnic-basket-lidded",
+ "order": 18,
+ "name": "Picnic basket, lidded",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "basket",
+  "picnic"
+ ],
+ "size": [
+  0.347,
+  0.2,
+  0.254
+ ],
+ "assets": [
+  {
+   "file": "picnic-basket-lidded.glb",
+   "creator": "Kuutti Siitonen",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/wicker_basket_02"
+  }
+ ],
+ "def": {
+  "label": "Picnic basket, lidded",
+  "file": "picnic-basket-lidded.glb",
+  "sets": [
+   "garden-party",
+   "backyard",
+   "beach"
+  ],
+  "type": "decor",
+  "style": "rustic",
+  "mount": "floor",
+  "size": [
+   0.347,
+   0.2,
+   0.254
+  ],
+  "credit": "Kuutti Siitonen - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

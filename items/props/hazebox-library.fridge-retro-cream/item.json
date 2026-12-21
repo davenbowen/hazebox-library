@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.fridge-retro-cream",
+ "key": "hazebox-library.fridge-retro-cream",
+ "order": 63,
+ "name": "Fridge, retro cream",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "fridge",
+  "retro"
+ ],
+ "size": [
+  0.895,
+  1.5,
+  0.865
+ ],
+ "assets": [
+  {
+   "file": "fridge-retro-cream.glb",
+   "creator": "dylanheyes",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/3b130f0ba4304966a101c82be2429cc7",
+   "title": "Retro Fridge"
+  }
+ ],
+ "def": {
+  "label": "Fridge, retro cream",
+  "file": "fridge-retro-cream.glb",
+  "sets": [
+   "diner",
+   "cafe",
+   "backyard"
+  ],
+  "type": "decor",
+  "style": "retro",
+  "mount": "floor",
+  "size": [
+   0.895,
+   1.5,
+   0.865
+  ],
+  "credit": "dylanheyes - Sketchfab (CC BY 4.0, modified)",
+  "licence": "CC-BY-4.0"
+ }
+}

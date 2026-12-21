@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.camping-tent-canvas",
+ "key": "hazebox-library.camping-tent-canvas",
+ "order": 84,
+ "name": "Camping tent, canvas",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "tent",
+  "camping"
+ ],
+ "size": [
+  4.047,
+  2.2,
+  2.745
+ ],
+ "assets": [
+  {
+   "file": "camping-tent-canvas.glb",
+   "creator": "Musaev H.N.",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/fa46028e8d3849399ba5271df07ed99c",
+   "title": "Tent"
+  }
+ ],
+ "def": {
+  "label": "Camping tent, canvas",
+  "file": "camping-tent-canvas.glb",
+  "sets": [
+   "campsite",
+   "festival",
+   "western"
+  ],
+  "type": "structure",
+  "style": "outdoor",
+  "mount": "floor",
+  "size": [
+   4.047,
+   2.2,
+   2.745
+  ],
+  "credit": "Musaev H.N. - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

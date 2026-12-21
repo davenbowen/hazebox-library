@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.coffee-cart",
+ "key": "hazebox-library.coffee-cart",
+ "order": 13,
+ "name": "Coffee cart on wheels",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "coffee",
+  "cart"
+ ],
+ "size": [
+  2.168,
+  1.718,
+  1.073
+ ],
+ "assets": [
+  {
+   "file": "coffee-cart.glb",
+   "creator": "Joe Seabuhr",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/CoffeeCart_01"
+  }
+ ],
+ "def": {
+  "label": "Coffee cart on wheels",
+  "file": "coffee-cart.glb",
+  "sets": [
+   "garden-party",
+   "event",
+   "corporate",
+   "festival"
+  ],
+  "type": "bar",
+  "style": "event",
+  "mount": "floor",
+  "size": [
+   2.168,
+   1.718,
+   1.073
+  ],
+  "credit": "Joe Seabuhr - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

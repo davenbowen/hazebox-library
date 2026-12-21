@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.cushions-zigzag-pair",
+ "key": "hazebox-library.cushions-zigzag-pair",
+ "order": 24,
+ "name": "Cushions, zigzag pair",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "cushions"
+ ],
+ "size": [
+  0.94,
+  0.45,
+  0.452
+ ],
+ "assets": [
+  {
+   "file": "cushions-zigzag-pair.glb",
+   "creator": "Serhii Khromov",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/throw_pillows_01"
+  }
+ ],
+ "def": {
+  "label": "Cushions, zigzag pair",
+  "file": "cushions-zigzag-pair.glb",
+  "sets": [
+   "vip",
+   "lounge",
+   "beach"
+  ],
+  "type": "decor",
+  "style": "lounge",
+  "mount": "floor",
+  "size": [
+   0.94,
+   0.45,
+   0.452
+  ],
+  "credit": "Serhii Khromov - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

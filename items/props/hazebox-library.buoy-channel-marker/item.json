@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.buoy-channel-marker",
+ "key": "hazebox-library.buoy-channel-marker",
+ "order": 42,
+ "name": "Channel buoy, 2.7 m",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "buoy",
+  "nautical"
+ ],
+ "size": [
+  1.067,
+  2.656,
+  0.952
+ ],
+ "assets": [
+  {
+   "file": "buoy-channel-marker.glb",
+   "creator": "Mateusz Sadek",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/ocean_buoy"
+  }
+ ],
+ "def": {
+  "label": "Channel buoy, 2.7 m",
+  "file": "buoy-channel-marker.glb",
+  "sets": [
+   "ship",
+   "beach"
+  ],
+  "type": "decor",
+  "style": "nautical",
+  "mount": "floor",
+  "size": [
+   1.067,
+   2.656,
+   0.952
+  ],
+  "credit": "Mateusz Sadek - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

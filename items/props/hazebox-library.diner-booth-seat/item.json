@@ -1,0 +1,65 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.diner-booth-seat",
+ "key": "hazebox-library.diner-booth-seat",
+ "order": 57,
+ "name": "Diner booth seat",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "booth",
+  "diner"
+ ],
+ "size": [
+  0.746,
+  1.1,
+  1.768
+ ],
+ "assets": [
+  {
+   "file": "diner-booth-seat.glb",
+   "creator": "Mick Chambers",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/5c66f61e9e5d45f6b0fc2a71b5c9dbcf",
+   "title": "Diner Booth Seat"
+  }
+ ],
+ "def": {
+  "label": "Diner booth seat",
+  "file": "diner-booth-seat.glb",
+  "sets": [
+   "diner",
+   "pub"
+  ],
+  "type": "seating",
+  "style": "retro",
+  "mount": "floor",
+  "size": [
+   0.746,
+   1.1,
+   1.768
+  ],
+  "credit": "Mick Chambers - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0",
+  "slots": [
+   {
+    "x": -0.08,
+    "z": -0.4,
+    "rotY": 270,
+    "kind": "seat",
+    "h": 0.57,
+    "sink": 0.03
+   },
+   {
+    "x": -0.08,
+    "z": 0.4,
+    "rotY": 270,
+    "kind": "seat",
+    "h": 0.57,
+    "sink": 0.03
+   }
+  ]
+ }
+}

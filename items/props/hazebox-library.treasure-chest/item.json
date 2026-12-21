@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.treasure-chest",
+ "key": "hazebox-library.treasure-chest",
+ "order": 43,
+ "name": "Treasure chest",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "treasure",
+  "chest",
+  "pirate"
+ ],
+ "size": [
+  0.959,
+  0.619,
+  0.523
+ ],
+ "assets": [
+  {
+   "file": "treasure-chest.glb",
+   "creator": "Rico Cilliers",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/treasure_chest"
+  }
+ ],
+ "def": {
+  "label": "Treasure chest",
+  "file": "treasure-chest.glb",
+  "sets": [
+   "ship",
+   "beach",
+   "halloween"
+  ],
+  "type": "decor",
+  "style": "nautical",
+  "mount": "floor",
+  "size": [
+   0.959,
+   0.619,
+   0.523
+  ],
+  "credit": "Rico Cilliers - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.bucket-timber-rope",
+ "key": "hazebox-library.bucket-timber-rope",
+ "order": 5,
+ "name": "Bucket, timber with rope handle",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "bucket",
+  "western"
+ ],
+ "size": [
+  0.367,
+  0.55,
+  0.342
+ ],
+ "assets": [
+  {
+   "file": "bucket-timber-rope.glb",
+   "creator": "James Ray Cock",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/wooden_bucket_01"
+  }
+ ],
+ "def": {
+  "label": "Bucket, timber with rope handle",
+  "file": "bucket-timber-rope.glb",
+  "sets": [
+   "western",
+   "barn"
+  ],
+  "type": "decor",
+  "style": "rustic",
+  "mount": "floor",
+  "size": [
+   0.367,
+   0.55,
+   0.342
+  ],
+  "credit": "James Ray Cock - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

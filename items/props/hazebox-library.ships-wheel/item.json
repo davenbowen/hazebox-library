@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.ships-wheel",
+ "key": "hazebox-library.ships-wheel",
+ "order": 91,
+ "name": "Ship's wheel",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "ship wheel",
+  "nautical"
+ ],
+ "size": [
+  1.2,
+  1.2,
+  0.094
+ ],
+ "assets": [
+  {
+   "file": "ships-wheel.glb",
+   "creator": "galaxxxy",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/7db785e378c848ba9c14f90f60d0c356",
+   "title": "Ship's wheel"
+  }
+ ],
+ "def": {
+  "label": "Ship's wheel",
+  "file": "ships-wheel.glb",
+  "sets": [
+   "ship",
+   "beach"
+  ],
+  "type": "decor",
+  "style": "nautical",
+  "mount": "floor",
+  "size": [
+   1.2,
+   1.2,
+   0.094
+  ],
+  "credit": "galaxxxy - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

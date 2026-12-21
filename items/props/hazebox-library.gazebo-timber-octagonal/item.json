@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.gazebo-timber-octagonal",
+ "key": "hazebox-library.gazebo-timber-octagonal",
+ "order": 71,
+ "name": "Gazebo, timber octagonal",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "gazebo",
+  "pavilion"
+ ],
+ "size": [
+  4.201,
+  3.183,
+  4.201
+ ],
+ "assets": [
+  {
+   "file": "gazebo-timber-octagonal.glb",
+   "creator": "ZareShadows",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/ab95dfb3816e4160989f26972c4c7c39",
+   "title": "Gazebo"
+  }
+ ],
+ "def": {
+  "label": "Gazebo, timber octagonal",
+  "file": "gazebo-timber-octagonal.glb",
+  "sets": [
+   "garden-party",
+   "wedding",
+   "backyard"
+  ],
+  "type": "structure",
+  "style": "garden",
+  "mount": "floor",
+  "size": [
+   4.201,
+   3.183,
+   4.201
+  ],
+  "credit": "ZareShadows - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

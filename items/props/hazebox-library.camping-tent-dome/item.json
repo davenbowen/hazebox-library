@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.camping-tent-dome",
+ "key": "hazebox-library.camping-tent-dome",
+ "order": 83,
+ "name": "Camping tent, dome",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "tent",
+  "camping"
+ ],
+ "size": [
+  1.925,
+  1.3,
+  1.925
+ ],
+ "assets": [
+  {
+   "file": "camping-tent-dome.glb",
+   "creator": "Guy in a Poncho",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/3f624d58d582430595179bdf9a156be3",
+   "title": "Modern Camping Tent"
+  }
+ ],
+ "def": {
+  "label": "Camping tent, dome",
+  "file": "camping-tent-dome.glb",
+  "sets": [
+   "campsite",
+   "festival"
+  ],
+  "type": "structure",
+  "style": "outdoor",
+  "mount": "floor",
+  "size": [
+   1.925,
+   1.3,
+   1.925
+  ],
+  "credit": "Guy in a Poncho - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.boombox",
+ "key": "hazebox-library.boombox",
+ "order": 2,
+ "name": "Boombox",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "boombox",
+  "music"
+ ],
+ "size": [
+  0.724,
+  0.47,
+  0.186
+ ],
+ "assets": [
+  {
+   "file": "boombox.glb",
+   "creator": "Thomas Paul Mouilleron",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/boombox"
+  }
+ ],
+ "def": {
+  "label": "Boombox",
+  "file": "boombox.glb",
+  "sets": [
+   "diner",
+   "backyard",
+   "beach",
+   "campsite"
+  ],
+  "type": "decor",
+  "style": "retro",
+  "mount": "table-top",
+  "size": [
+   0.724,
+   0.47,
+   0.186
+  ],
+  "credit": "Thomas Paul Mouilleron - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

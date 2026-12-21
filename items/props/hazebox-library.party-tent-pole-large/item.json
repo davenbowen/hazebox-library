@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.party-tent-pole-large",
+ "key": "hazebox-library.party-tent-pole-large",
+ "order": 47,
+ "name": "Party tent, pole marquee, large",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "marquee",
+  "tent"
+ ],
+ "size": [
+  5.207,
+  3.8,
+  9.334
+ ],
+ "assets": [
+  {
+   "file": "party-tent-pole-large.glb",
+   "creator": "shirlanne",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/5c0eabd6f1fb4b28b093823be82e350d",
+   "title": "Large Party Tent"
+  }
+ ],
+ "def": {
+  "label": "Party tent, pole marquee, large",
+  "file": "party-tent-pole-large.glb",
+  "sets": [
+   "marquee",
+   "wedding",
+   "event",
+   "festival",
+   "garden-party"
+  ],
+  "type": "structure",
+  "style": "event",
+  "mount": "floor",
+  "size": [
+   5.207,
+   3.8,
+   9.334
+  ],
+  "credit": "shirlanne - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

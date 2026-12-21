@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.megaphone",
+ "key": "hazebox-library.megaphone",
+ "order": 29,
+ "name": "Megaphone",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "megaphone"
+ ],
+ "size": [
+  0.371,
+  0.3,
+  0.228
+ ],
+ "assets": [
+  {
+   "file": "megaphone.glb",
+   "creator": "Ethan Simon-Law",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/Megaphone_01"
+  }
+ ],
+ "def": {
+  "label": "Megaphone",
+  "file": "megaphone.glb",
+  "sets": [
+   "sports-club",
+   "festival",
+   "school-hall"
+  ],
+  "type": "decor",
+  "style": "sport",
+  "mount": "table-top",
+  "size": [
+   0.371,
+   0.3,
+   0.228
+  ],
+  "credit": "Ethan Simon-Law - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

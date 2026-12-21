@@ -1,0 +1,82 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.diner-booth-with-table",
+ "key": "hazebox-library.diner-booth-with-table",
+ "order": 58,
+ "name": "Diner booth with table",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "booth",
+  "diner"
+ ],
+ "size": [
+  1.287,
+  1.1,
+  2.935
+ ],
+ "assets": [
+  {
+   "file": "diner-booth-with-table.glb",
+   "creator": "Kimbell Whatley",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/59ee2b398dbd49a98b2a136e730a4182",
+   "title": "Diner Booth w/ Table"
+  }
+ ],
+ "def": {
+  "label": "Diner booth with table",
+  "file": "diner-booth-with-table.glb",
+  "sets": [
+   "diner",
+   "pub",
+   "cafe"
+  ],
+  "type": "seating",
+  "style": "retro",
+  "mount": "floor",
+  "size": [
+   1.287,
+   1.1,
+   2.935
+  ],
+  "credit": "Kimbell Whatley - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0",
+  "slots": [
+   {
+    "x": -0.3,
+    "z": -0.92,
+    "rotY": 0,
+    "kind": "seat",
+    "h": 0.45,
+    "sink": 0.03
+   },
+   {
+    "x": 0.3,
+    "z": -0.92,
+    "rotY": 0,
+    "kind": "seat",
+    "h": 0.45,
+    "sink": 0.03
+   },
+   {
+    "x": -0.3,
+    "z": 0.92,
+    "rotY": 180,
+    "kind": "seat",
+    "h": 0.45,
+    "sink": 0.03
+   },
+   {
+    "x": 0.3,
+    "z": 0.92,
+    "rotY": 180,
+    "kind": "seat",
+    "h": 0.45,
+    "sink": 0.03
+   }
+  ]
+ }
+}

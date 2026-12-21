@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.tray-basket-wicker",
+ "key": "hazebox-library.tray-basket-wicker",
+ "order": 17,
+ "name": "Tray basket, wicker (table)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "basket",
+  "wicker"
+ ],
+ "size": [
+  0.383,
+  0.117,
+  0.295
+ ],
+ "assets": [
+  {
+   "file": "tray-basket-wicker.glb",
+   "creator": "Kuutti Siitonen",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/wicker_basket_01"
+  }
+ ],
+ "def": {
+  "label": "Tray basket, wicker (table)",
+  "file": "tray-basket-wicker.glb",
+  "sets": [
+   "garden-party",
+   "beach",
+   "backyard"
+  ],
+  "type": "decor",
+  "style": "rustic",
+  "mount": "table-top",
+  "size": [
+   0.383,
+   0.117,
+   0.295
+  ],
+  "credit": "Kuutti Siitonen - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

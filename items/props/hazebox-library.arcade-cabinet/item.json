@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.arcade-cabinet",
+ "key": "hazebox-library.arcade-cabinet",
+ "order": 82,
+ "name": "Arcade cabinet",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "arcade",
+  "game"
+ ],
+ "size": [
+  0.945,
+  1.905,
+  0.941
+ ],
+ "assets": [
+  {
+   "file": "arcade-cabinet.glb",
+   "creator": "Logotyp",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/a914bf3651e3496ea708dc0782eca212",
+   "title": "arcade machine"
+  }
+ ],
+ "def": {
+  "label": "Arcade cabinet",
+  "file": "arcade-cabinet.glb",
+  "sets": [
+   "sports-club",
+   "nightclub",
+   "diner"
+  ],
+  "type": "sport",
+  "style": "arcade",
+  "mount": "floor",
+  "size": [
+   0.945,
+   1.905,
+   0.941
+  ],
+  "credit": "Logotyp - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

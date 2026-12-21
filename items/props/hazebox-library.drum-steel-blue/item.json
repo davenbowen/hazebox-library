@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.drum-steel-blue",
+ "key": "hazebox-library.drum-steel-blue",
+ "order": 31,
+ "name": "Steel drum, blue, 0.9 m",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "drum",
+  "barrel"
+ ],
+ "size": [
+  0.634,
+  0.93,
+  0.639
+ ],
+ "assets": [
+  {
+   "file": "drum-steel-blue.glb",
+   "creator": "Serhii Khromov",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/barrel_03"
+  }
+ ],
+ "def": {
+  "label": "Steel drum, blue, 0.9 m",
+  "file": "drum-steel-blue.glb",
+  "sets": [
+   "campsite",
+   "festival",
+   "rooftop"
+  ],
+  "type": "decor",
+  "style": "industrial",
+  "mount": "floor",
+  "size": [
+   0.634,
+   0.93,
+   0.639
+  ],
+  "credit": "Serhii Khromov - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

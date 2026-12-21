@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.life-ring-red-white",
+ "key": "hazebox-library.life-ring-red-white",
+ "order": 87,
+ "name": "Life ring, red and white (wall)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "life ring",
+  "nautical"
+ ],
+ "size": [
+  0.8,
+  0.691,
+  0.5
+ ],
+ "assets": [
+  {
+   "file": "life-ring-red-white.glb",
+   "creator": "Rotten Design",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/7b5aeb40dbee45d4b41b7fbff76c10c2",
+   "title": "Life Buoy"
+  }
+ ],
+ "def": {
+  "label": "Life ring, red and white (wall)",
+  "file": "life-ring-red-white.glb",
+  "sets": [
+   "ship",
+   "beach"
+  ],
+  "type": "decor",
+  "style": "nautical",
+  "mount": "wall",
+  "size": [
+   0.8,
+   0.691,
+   0.5
+  ],
+  "credit": "Rotten Design - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

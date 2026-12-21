@@ -1,0 +1,59 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.deck-lounger-timber",
+ "key": "hazebox-library.deck-lounger-timber",
+ "order": 88,
+ "name": "Deck lounger, timber slats",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "deck chair",
+  "lounger"
+ ],
+ "size": [
+  0.651,
+  0.85,
+  2.057
+ ],
+ "assets": [
+  {
+   "file": "deck-lounger-timber.glb",
+   "creator": "kirill",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/f7b31f2190ae425682a873e28bd3244c",
+   "title": "Deck chair"
+  }
+ ],
+ "def": {
+  "label": "Deck lounger, timber slats",
+  "file": "deck-lounger-timber.glb",
+  "sets": [
+   "ship",
+   "beach",
+   "rooftop"
+  ],
+  "type": "seating",
+  "style": "nautical",
+  "mount": "floor",
+  "size": [
+   0.651,
+   0.85,
+   2.057
+  ],
+  "credit": "kirill - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0",
+  "slots": [
+   {
+    "x": 0,
+    "z": -0.35,
+    "rotY": 0,
+    "kind": "seat",
+    "h": 0.3,
+    "sink": 0.03,
+    "recline": true
+   }
+  ]
+ }
+}

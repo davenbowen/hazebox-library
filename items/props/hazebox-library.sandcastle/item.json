@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.sandcastle",
+ "key": "hazebox-library.sandcastle",
+ "order": 95,
+ "name": "Sandcastle",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "sandcastle",
+  "beach"
+ ],
+ "size": [
+  0.773,
+  0.675,
+  0.549
+ ],
+ "assets": [
+  {
+   "file": "sandcastle.glb",
+   "creator": "Styro",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/dc012035359441c7b33f39f791f89d95",
+   "title": "Big Sand Castle"
+  }
+ ],
+ "def": {
+  "label": "Sandcastle",
+  "file": "sandcastle.glb",
+  "sets": [
+   "beach"
+  ],
+  "type": "decor",
+  "style": "tropical",
+  "mount": "floor",
+  "size": [
+   0.773,
+   0.675,
+   0.549
+  ],
+  "credit": "Styro - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

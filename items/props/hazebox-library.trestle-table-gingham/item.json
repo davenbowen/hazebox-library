@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.trestle-table-gingham",
+ "key": "hazebox-library.trestle-table-gingham",
+ "order": 12,
+ "name": "Long table with gingham cloth, 2.3 m",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "table",
+  "tablecloth"
+ ],
+ "size": [
+  2.256,
+  0.877,
+  1.39
+ ],
+ "assets": [
+  {
+   "file": "trestle-table-gingham.glb",
+   "creator": "Aron \u0141yczek",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/dining_table"
+  }
+ ],
+ "def": {
+  "label": "Long table with gingham cloth, 2.3 m",
+  "file": "trestle-table-gingham.glb",
+  "sets": [
+   "garden-party",
+   "backyard",
+   "barn",
+   "western"
+  ],
+  "type": "furniture",
+  "style": "rustic",
+  "mount": "floor",
+  "size": [
+   2.256,
+   0.877,
+   1.39
+  ],
+  "credit": "Aron \u0141yczek - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}
