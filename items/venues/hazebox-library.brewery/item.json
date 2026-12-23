@@ -1,0 +1,152 @@
+{
+ "schema": 1,
+ "type": "venue",
+ "role": "layout",
+ "id": "hazebox-library.brewery",
+ "name": "Brewery taproom",
+ "version": 1,
+ "author": "Hazebox Library",
+ "description": "A working brewery with a stage in it: steel tanks behind a rail down one side, big timber trusses and steel windows, copper lamps over long shared tables, and the bar opposite.",
+ "tags": [
+  "brewery",
+  "bar",
+  "pub"
+ ],
+ "size": [
+  14,
+  5.8,
+  20
+ ],
+ "assets": [],
+ "requires": [],
+ "def": {
+  "label": "Brewery taproom",
+  "base": "brewery",
+  "notes": "A working brewery with a stage in it: steel tanks behind a rail down one side, big timber trusses and steel windows, copper lamps over long shared tables, and the bar opposite.",
+  "room": {
+   "w": 14,
+   "d": 20,
+   "h": 5.8
+  },
+  "min_room": {
+   "w": 4,
+   "d": 4
+  },
+  "stage": {
+   "w": 6,
+   "d": 3.6,
+   "h": 0.45
+  },
+  "sets": [
+   "library"
+  ],
+  "snapshot": {
+   "room": {
+    "width": 14,
+    "depth": 20,
+    "height": 5.8,
+    "curtain": {
+     "on": false,
+     "overlap": 0.5,
+     "pipe": 4,
+     "fabric": "black"
+    },
+    "walls": {
+     "side": "redBrick",
+     "front": "redBrick"
+    },
+    "sideDrapes": {
+     "on": false,
+     "fabric": "black",
+     "length": 5
+    },
+    "windows": {
+     "on": false,
+     "wall": "front"
+    },
+    "ceiling": {
+     "finish": "paintedBlack",
+     "overStage": "same",
+     "fitting": "none",
+     "fade": true,
+     "beams": false,
+     "ducts": false,
+     "tray": false,
+     "fans": false,
+     "cornice": false,
+     "borders": false,
+     "trusses": false,
+     "servicesOverStage": false
+    },
+    "shape": {
+     "kind": "rect"
+    },
+    "roof": {
+     "kind": "flat",
+     "pitch": 22.5
+    },
+    "outside": {
+     "scene": "industrial",
+     "time": "dusk"
+    }
+   },
+   "stage": {
+    "width": 6,
+    "depth": 3.6,
+    "riser": 0.45,
+    "fromBackWall": 0,
+    "surface": "plain",
+    "skirt": true,
+    "steps": {
+     "place": "auto",
+     "rails": "auto"
+    },
+    "shape": {
+     "kind": "rect"
+    }
+   },
+   "venue": {
+    "tpl": "brewery",
+    "edits": {
+     "removed": [],
+     "moved": {},
+     "added": []
+    },
+    "floor": {
+     "tex": "hangar_concrete_floor",
+     "tile": 2.2,
+     "tint": [
+      1.2,
+      1.16,
+      1.1
+     ]
+    },
+    "look": "textured",
+    "crowd": {
+     "fill": 0.7,
+     "density": 1,
+     "seed": 1,
+     "mix": {
+      "seat": 1,
+      "perch": 1,
+      "stand": 1,
+      "dance": 1
+     }
+    },
+    "uplights": {
+     "on": false,
+     "colour": "amber",
+     "spacing": 2.5,
+     "level": 1
+    },
+    "preset": "brewery",
+    "paFit": {
+     "sig": "14,20,5.8,6,3.6,0.45,0",
+     "snap": "[[[\"pa-jbl-srx-stack\",-3.55,3.22,0,8,1],[\"pa-jbl-srx-stack\",3.55,3.22,0,-8,1]],[]]"
+    },
+    "models": "textured",
+    "stageModels": "textured"
+   }
+  }
+ }
+}

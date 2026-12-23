@@ -1,0 +1,148 @@
+{
+ "schema": 1,
+ "type": "venue",
+ "role": "layout",
+ "id": "hazebox-library.70s-disco",
+ "name": "70s disco",
+ "version": 1,
+ "author": "Hazebox Library",
+ "description": "A 1970s disco: a dance floor of coloured panels lit from below with a mirror ball turning over the middle of it, horseshoe booths round white pedestal tables, stripes that run along the walls and turn up to the ceiling, a gold slit curtain behind the band and a bar down one side.",
+ "tags": [
+  "disco",
+  "retro",
+  "dance"
+ ],
+ "size": [
+  14,
+  4.2,
+  18
+ ],
+ "assets": [],
+ "requires": [],
+ "def": {
+  "label": "70s disco",
+  "base": "retro-disco",
+  "notes": "A 1970s disco: a dance floor of coloured panels lit from below with a mirror ball turning over the middle of it, horseshoe booths round white pedestal tables, stripes that run along the walls and turn up to the ceiling, a gold slit curtain behind the band and a bar down one side.",
+  "room": {
+   "w": 14,
+   "d": 18,
+   "h": 4.2
+  },
+  "min_room": {
+   "w": 4,
+   "d": 4
+  },
+  "stage": {
+   "w": 5.4,
+   "d": 3.2,
+   "h": 0.6
+  },
+  "sets": [
+   "library"
+  ],
+  "snapshot": {
+   "room": {
+    "width": 14,
+    "depth": 18,
+    "height": 4.2,
+    "curtain": {
+     "on": false,
+     "overlap": 0.5,
+     "pipe": 4,
+     "fabric": "black"
+    },
+    "walls": {
+     "side": "plaster",
+     "front": "plaster"
+    },
+    "sideDrapes": {
+     "on": false,
+     "fabric": "black",
+     "length": 5
+    },
+    "windows": {
+     "on": false,
+     "wall": "front"
+    },
+    "ceiling": {
+     "finish": "paintedBlack",
+     "overStage": "same",
+     "fitting": "none",
+     "fade": true,
+     "beams": false,
+     "ducts": false,
+     "tray": false,
+     "fans": false,
+     "cornice": false,
+     "borders": false,
+     "trusses": false,
+     "servicesOverStage": false
+    },
+    "shape": {
+     "kind": "rect"
+    },
+    "roof": {
+     "kind": "flat",
+     "pitch": 22.5
+    }
+   },
+   "stage": {
+    "width": 5.4,
+    "depth": 3.2,
+    "riser": 0.6,
+    "fromBackWall": 0,
+    "surface": "plain",
+    "skirt": true,
+    "steps": {
+     "place": "auto",
+     "rails": "auto"
+    },
+    "shape": {
+     "kind": "rect"
+    }
+   },
+   "venue": {
+    "tpl": "retro-disco",
+    "edits": {
+     "removed": [],
+     "moved": {},
+     "added": []
+    },
+    "floor": {
+     "tex": "dirty_carpet",
+     "tile": 0.6,
+     "tint": [
+      0.4,
+      0.2,
+      0.15
+     ]
+    },
+    "look": "textured",
+    "crowd": {
+     "fill": 0.7,
+     "density": 1,
+     "seed": 1,
+     "mix": {
+      "seat": 1,
+      "perch": 1,
+      "stand": 1,
+      "dance": 1
+     }
+    },
+    "uplights": {
+     "on": false,
+     "colour": "amber",
+     "spacing": 2.5,
+     "level": 1
+    },
+    "preset": "retro-disco",
+    "paFit": {
+     "sig": "14,18,4.2,5.4,3.2,0.6,0",
+     "snap": "[[[\"pa-jbl-srx-stack\",-3.25,2.82,0,8,1],[\"pa-jbl-srx-stack\",3.25,2.82,0,-8,1]],[]]"
+    },
+    "models": "textured",
+    "stageModels": "textured"
+   }
+  }
+ }
+}

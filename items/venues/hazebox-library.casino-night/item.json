@@ -4,57 +4,53 @@
  "role": "layout",
  "id": "hazebox-library.casino-night",
  "name": "Casino night",
- "version": 1,
+ "version": 2,
  "author": "Hazebox Library",
- "description": "Function room set up as a casino for the night: oval and round poker tables with chips and cards, blackjack tables, a roulette wheel, banks of slot machines down both walls, a champagne tower by the bar, a parquet dance floor in front of the stage and a cocktail area at the back.",
+ "description": "A casino dressed for a show: burgundy and gold panels between mirrored columns, lit ceiling trays with big ring lamps, an arch of marquee bulbs round the band, gaming tables, slot machines and a long bar.",
  "tags": [
   "casino",
-  "function room",
-  "poker",
-  "party"
+  "cards",
+  "function"
  ],
  "size": [
-  16,
-  4,
-  20.2
+  18,
+  5.4,
+  24
  ],
  "assets": [],
  "requires": [
-  "hazebox-library.poker-table-oval",
   "hazebox-library.blackjack-table",
-  "hazebox-library.poker-table-round",
-  "hazebox-library.roulette-wheel",
   "hazebox-library.casino-chips-cards",
-  "hazebox-library.champagne-tower"
+  "hazebox-library.poker-table-round"
  ],
  "def": {
   "label": "Casino night",
-  "base": "corporate-gala",
-  "notes": "Function room set up as a casino for the night: oval and round poker tables with chips and cards, blackjack tables, a roulette wheel, banks of slot machines down both walls, a champagne tower by the bar, a parquet dance floor in front of the stage and a cocktail area at the back.",
+  "base": "casino-floor",
+  "notes": "A casino dressed for a show: burgundy and gold panels between mirrored columns, lit ceiling trays with big ring lamps, an arch of marquee bulbs round the band, gaming tables, slot machines and a long bar.",
   "room": {
-   "w": 16,
-   "d": 20.2,
-   "h": 4
+   "w": 18,
+   "d": 24,
+   "h": 5.4
   },
   "min_room": {
    "w": 4,
    "d": 4
   },
   "stage": {
-   "w": 6,
-   "d": 3.8,
-   "h": 0.6
+   "w": 8,
+   "d": 4.5,
+   "h": 0.8
   },
   "sets": [
    "library"
   ],
   "snapshot": {
    "room": {
-    "width": 16,
-    "depth": 20.2,
-    "height": 4,
+    "width": 18,
+    "depth": 24,
+    "height": 5.4,
     "curtain": {
-     "on": true,
+     "on": false,
      "overlap": 0.5,
      "pipe": 4,
      "fabric": "black"
@@ -64,18 +60,18 @@
      "front": "plaster"
     },
     "sideDrapes": {
-     "on": true,
+     "on": false,
      "fabric": "black",
-     "length": 4.8
+     "length": 5
     },
     "windows": {
      "on": false,
-     "wall": "right"
+     "wall": "front"
     },
     "ceiling": {
-     "finish": "grid",
+     "finish": "paintedBlack",
      "overStage": "same",
-     "fitting": "troffer",
+     "fitting": "none",
      "fade": true,
      "beams": false,
      "ducts": false,
@@ -85,331 +81,44 @@
      "borders": false,
      "trusses": false,
      "servicesOverStage": false
+    },
+    "shape": {
+     "kind": "rect"
+    },
+    "roof": {
+     "kind": "flat",
+     "pitch": 22.5
     }
    },
    "stage": {
-    "width": 6,
-    "depth": 3.8,
-    "riser": 0.6,
+    "width": 8,
+    "depth": 4.5,
+    "riser": 0.8,
     "fromBackWall": 0,
-    "surface": "blackCarpet",
-    "skirt": true
+    "surface": "plain",
+    "skirt": true,
+    "steps": {
+     "place": "auto",
+     "rails": "auto"
+    },
+    "shape": {
+     "kind": "rect"
+    }
    },
    "venue": {
-    "tpl": "corporate-gala",
+    "tpl": "casino-floor",
     "edits": {
-     "removed": [
-      "i0",
-      "i3",
-      "i4",
-      "i11",
-      "i12",
-      "f0r0c0p0",
-      "f0r0c0p1",
-      "f0r0c0p2",
-      "f0r0c0p3",
-      "f0r0c0p4",
-      "f0r0c0p5",
-      "f0r0c0p6",
-      "f0r0c0p7",
-      "f0r0c0p8",
-      "f0r0c0p9",
-      "f0r0c0p10",
-      "f0r0c0p11",
-      "f0r0c0p12",
-      "f0r0c0p13",
-      "f0r0c0p14",
-      "f0r0c0p15",
-      "f0r0c0p16",
-      "f0r0c0p17",
-      "f0r0c0p18",
-      "f0r0c0p19",
-      "f0r0c0p20",
-      "f0r0c0p21",
-      "f0r0c1p0",
-      "f0r0c1p1",
-      "f0r0c1p2",
-      "f0r0c1p3",
-      "f0r0c1p4",
-      "f0r0c1p5",
-      "f0r0c1p6",
-      "f0r0c1p7",
-      "f0r0c1p8",
-      "f0r0c1p9",
-      "f0r0c1p10",
-      "f0r0c1p11",
-      "f0r0c1p12",
-      "f0r0c1p13",
-      "f0r0c1p14",
-      "f0r0c1p15",
-      "f0r0c1p16",
-      "f0r0c1p17",
-      "f0r0c1p18",
-      "f0r0c1p19",
-      "f0r0c1p20",
-      "f0r0c1p21",
-      "f0r0c2p0",
-      "f0r0c2p1",
-      "f0r0c2p2",
-      "f0r0c2p3",
-      "f0r0c2p4",
-      "f0r0c2p5",
-      "f0r0c2p6",
-      "f0r0c2p7",
-      "f0r0c2p8",
-      "f0r0c2p9",
-      "f0r0c2p10",
-      "f0r0c2p11",
-      "f0r0c2p12",
-      "f0r0c2p13",
-      "f0r0c2p14",
-      "f0r0c2p15",
-      "f0r0c2p16",
-      "f0r0c2p17",
-      "f0r0c2p18",
-      "f0r0c2p19",
-      "f0r0c2p20",
-      "f0r0c2p21",
-      "f0r1c0p0",
-      "f0r1c0p1",
-      "f0r1c0p2",
-      "f0r1c0p3",
-      "f0r1c0p4",
-      "f0r1c0p5",
-      "f0r1c0p6",
-      "f0r1c0p7",
-      "f0r1c0p8",
-      "f0r1c0p9",
-      "f0r1c0p10",
-      "f0r1c0p11",
-      "f0r1c0p12",
-      "f0r1c0p13",
-      "f0r1c0p14",
-      "f0r1c0p15",
-      "f0r1c0p16",
-      "f0r1c0p17",
-      "f0r1c0p18",
-      "f0r1c0p19",
-      "f0r1c0p20",
-      "f0r1c0p21",
-      "f0r1c1p0",
-      "f0r1c1p1",
-      "f0r1c1p2",
-      "f0r1c1p3",
-      "f0r1c1p4",
-      "f0r1c1p5",
-      "f0r1c1p6",
-      "f0r1c1p7",
-      "f0r1c1p8",
-      "f0r1c1p9",
-      "f0r1c1p10",
-      "f0r1c1p11",
-      "f0r1c1p12",
-      "f0r1c1p13",
-      "f0r1c1p14",
-      "f0r1c1p15",
-      "f0r1c1p16",
-      "f0r1c1p17",
-      "f0r1c1p18",
-      "f0r1c1p19",
-      "f0r1c1p20",
-      "f0r1c1p21",
-      "f0r1c2p0",
-      "f0r1c2p1",
-      "f0r1c2p2",
-      "f0r1c2p3",
-      "f0r1c2p4",
-      "f0r1c2p5",
-      "f0r1c2p6",
-      "f0r1c2p7",
-      "f0r1c2p8",
-      "f0r1c2p9",
-      "f0r1c2p10",
-      "f0r1c2p11",
-      "f0r1c2p12",
-      "f0r1c2p13",
-      "f0r1c2p14",
-      "f0r1c2p15",
-      "f0r1c2p16",
-      "f0r1c2p17",
-      "f0r1c2p18",
-      "f0r1c2p19",
-      "f0r1c2p20",
-      "f0r1c2p21"
-     ],
+     "removed": [],
      "moved": {},
-     "added": [
-      {
-       "id": "hazebox-library.poker-table-oval",
-       "ax": "C",
-       "az": "F",
-       "x": -4.3,
-       "z": 4.2,
-       "y": 0,
-       "rotY": 0
-      },
-      {
-       "id": "hazebox-library.blackjack-table",
-       "ax": "C",
-       "az": "F",
-       "x": 0,
-       "z": 3.8,
-       "y": 0,
-       "rotY": 180
-      },
-      {
-       "id": "hazebox-library.poker-table-oval",
-       "ax": "C",
-       "az": "F",
-       "x": 4.3,
-       "z": 4.2,
-       "y": 0,
-       "rotY": 0
-      },
-      {
-       "id": "hazebox-library.poker-table-round",
-       "ax": "C",
-       "az": "F",
-       "x": -4.6,
-       "z": 8,
-       "y": 0,
-       "rotY": 0
-      },
-      {
-       "id": "rest-table-sq90-white",
-       "ax": "C",
-       "az": "F",
-       "x": 0,
-       "z": 7.8,
-       "y": 0,
-       "rotY": 0
-      },
-      {
-       "id": "hazebox-library.roulette-wheel",
-       "ax": "C",
-       "az": "F",
-       "x": 0,
-       "z": 7.8,
-       "y": 0.75,
-       "rotY": 0
-      },
-      {
-       "id": "hazebox-library.poker-table-round",
-       "ax": "C",
-       "az": "F",
-       "x": 4.6,
-       "z": 8,
-       "y": 0,
-       "rotY": 0
-      },
-      {
-       "id": "hazebox-library.blackjack-table",
-       "ax": "C",
-       "az": "F",
-       "x": 3.6,
-       "z": 11.2,
-       "y": 0,
-       "rotY": 180
-      },
-      {
-       "id": "hazebox-library.casino-chips-cards",
-       "ax": "C",
-       "az": "F",
-       "x": -4.3,
-       "z": 4.2,
-       "y": 0.78,
-       "rotY": 0
-      },
-      {
-       "id": "hazebox-library.casino-chips-cards",
-       "ax": "C",
-       "az": "F",
-       "x": 4.3,
-       "z": 4.2,
-       "y": 0.78,
-       "rotY": 180
-      },
-      {
-       "id": "hazebox-library.casino-chips-cards",
-       "ax": "C",
-       "az": "F",
-       "x": -4.6,
-       "z": 8,
-       "y": 0.78,
-       "rotY": 90
-      },
-      {
-       "id": "hazebox-library.casino-chips-cards",
-       "ax": "C",
-       "az": "F",
-       "x": 4.6,
-       "z": 8,
-       "y": 0.78,
-       "rotY": 270
-      },
-      {
-       "id": "game-slot-machines-pair",
-       "ax": "L",
-       "az": "F",
-       "x": 0.6,
-       "z": 5.7,
-       "y": 0,
-       "rotY": 90
-      },
-      {
-       "id": "game-slot-machines-pair",
-       "ax": "L",
-       "az": "F",
-       "x": 0.6,
-       "z": 8.7,
-       "y": 0,
-       "rotY": 90
-      },
-      {
-       "id": "game-slot-machines-pair",
-       "ax": "R",
-       "az": "F",
-       "x": -0.6,
-       "z": 5.7,
-       "y": 0,
-       "rotY": 270
-      },
-      {
-       "id": "game-slot-machines-pair",
-       "ax": "R",
-       "az": "F",
-       "x": -0.6,
-       "z": 8.7,
-       "y": 0,
-       "rotY": 270
-      },
-      {
-       "id": "rest-table-sq80",
-       "ax": "C",
-       "az": "F",
-       "x": 0.5,
-       "z": 12.4,
-       "y": 0,
-       "rotY": 0
-      },
-      {
-       "id": "hazebox-library.champagne-tower",
-       "ax": "C",
-       "az": "F",
-       "x": 0.5,
-       "z": 12.4,
-       "y": 0.75,
-       "rotY": 0
-      }
-     ]
+     "added": []
     },
     "floor": {
      "tex": "dirty_carpet",
      "tile": 0.6,
      "tint": [
-      0.45,
-      0.25,
-      0.3
+      0.35,
+      0.12,
+      0.1
      ]
     },
     "look": "textured",
@@ -425,15 +134,15 @@
      }
     },
     "uplights": {
-     "on": true,
-     "colour": "purple",
+     "on": false,
+     "colour": "amber",
      "spacing": 2.5,
      "level": 1
     },
-    "preset": "function-centre",
+    "preset": "casino-floor",
     "paFit": {
-     "sig": "16,20.2,4,6,3.8,0.6,0",
-     "snap": "[[[\"pa-jbl-srx718s\",-4,4.23,0,0,1],[\"pa-rcf-hdl30a-4-hang\",-4,3.45,2,0,1],[\"pa-jbl-srx718s\",4,4.23,0,0,1],[\"pa-rcf-hdl30a-4-hang\",4,3.45,2,0,1]],[[-4,2.65,0,3.65],[4,2.65,0,3.65]]]"
+     "sig": "18,24,5.4,8,4.5,0.8,0",
+     "snap": "[[[\"pa-jbl-srx718s\",-4.55,4.12,0,8,1],[\"pa-line-array-6-hang\",-4.2,5.21,3.03,8,1],[\"pa-jbl-srx718s\",4.55,4.12,0,-8,1],[\"pa-line-array-6-hang\",4.2,5.21,3.03,-8,1]],[]]"
     },
     "models": "textured",
     "stageModels": "textured"

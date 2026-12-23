@@ -1,0 +1,147 @@
+{
+ "schema": 1,
+ "type": "venue",
+ "role": "layout",
+ "id": "hazebox-library.small-club",
+ "name": "Small club",
+ "version": 1,
+ "author": "Hazebox Library",
+ "description": "An intimate listening club: a black cloth full of small coloured lights behind the band, rugs on the stage, dark green walls crowded with portraits, small tables close in and a bar at the side.",
+ "tags": [
+  "club",
+  "band room"
+ ],
+ "size": [
+  9,
+  3.4,
+  12.5
+ ],
+ "assets": [],
+ "requires": [],
+ "def": {
+  "label": "Small club",
+  "base": "small-club",
+  "notes": "An intimate listening club: a black cloth full of small coloured lights behind the band, rugs on the stage, dark green walls crowded with portraits, small tables close in and a bar at the side.",
+  "room": {
+   "w": 9,
+   "d": 12.5,
+   "h": 3.4
+  },
+  "min_room": {
+   "w": 4,
+   "d": 4
+  },
+  "stage": {
+   "w": 5,
+   "d": 3,
+   "h": 0.35
+  },
+  "sets": [
+   "library"
+  ],
+  "snapshot": {
+   "room": {
+    "width": 9,
+    "depth": 12.5,
+    "height": 3.4,
+    "curtain": {
+     "on": false,
+     "overlap": 0.5,
+     "pipe": 4,
+     "fabric": "black"
+    },
+    "walls": {
+     "side": "plaster",
+     "front": "plaster"
+    },
+    "sideDrapes": {
+     "on": false,
+     "fabric": "black",
+     "length": 5
+    },
+    "windows": {
+     "on": false,
+     "wall": "front"
+    },
+    "ceiling": {
+     "finish": "paintedBlack",
+     "overStage": "same",
+     "fitting": "none",
+     "fade": true,
+     "beams": false,
+     "ducts": false,
+     "tray": false,
+     "fans": false,
+     "cornice": false,
+     "borders": false,
+     "trusses": false,
+     "servicesOverStage": false
+    },
+    "shape": {
+     "kind": "rect"
+    },
+    "roof": {
+     "kind": "flat",
+     "pitch": 22.5
+    }
+   },
+   "stage": {
+    "width": 5,
+    "depth": 3,
+    "riser": 0.35,
+    "fromBackWall": 0,
+    "surface": "plain",
+    "skirt": true,
+    "steps": {
+     "place": "auto",
+     "rails": "auto"
+    },
+    "shape": {
+     "kind": "rect"
+    }
+   },
+   "venue": {
+    "tpl": "small-club",
+    "edits": {
+     "removed": [],
+     "moved": {},
+     "added": []
+    },
+    "floor": {
+     "tex": "old_wood_floor",
+     "tile": 2.4,
+     "tint": [
+      0.7,
+      0.52,
+      0.4
+     ]
+    },
+    "look": "textured",
+    "crowd": {
+     "fill": 0.7,
+     "density": 1,
+     "seed": 1,
+     "mix": {
+      "seat": 1,
+      "perch": 1,
+      "stand": 1,
+      "dance": 1
+     }
+    },
+    "uplights": {
+     "on": false,
+     "colour": "amber",
+     "spacing": 2.5,
+     "level": 1
+    },
+    "preset": "small-club",
+    "paFit": {
+     "sig": "9,12.5,3.4,5,3,0.35,0",
+     "snap": "[[[\"pa-jbl-srx-stack\",-3.05,2.62,0,8,1],[\"pa-jbl-srx-stack\",3.05,2.62,0,-8,1]],[]]"
+    },
+    "models": "textured",
+    "stageModels": "textured"
+   }
+  }
+ }
+}

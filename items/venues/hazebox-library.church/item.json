@@ -4,44 +4,39 @@
  "role": "layout",
  "id": "hazebox-library.church",
  "name": "Church",
- "version": 1,
+ "version": 2,
  "author": "Hazebox Library",
- "description": "A 14 x 26 m nave with a steep raked ceiling: carved timber pews in two blocks either side of the aisle, darker panelled pews at the back, iron lantern chandeliers down the nave, a low altar platform for the band with a lectern and a carved side table with candlesticks, benches along the back walls.",
+ "description": "An old stone church: a pointed vault on stone ribs, stained glass down both sides and over the altar, organ pipes, hanging lanterns, carved pews either side of a red aisle. The band plays on the altar platform.",
  "tags": [
   "church",
-  "chapel",
-  "pews"
+  "hall",
+  "seated"
  ],
  "size": [
-  14,
-  7,
-  26
+  13,
+  10,
+  24
  ],
  "assets": [],
  "requires": [
   "hazebox-library.church-pew-carved",
-  "hazebox-library.church-pew-panelled",
-  "hazebox-library.lectern-turned-timber",
-  "hazebox-library.console-table-carved",
-  "hazebox-library.candlestick-timber",
-  "hazebox-library.bench-painted-timber",
-  "hazebox-library.lantern-chandelier-iron"
+  "hazebox-library.lectern-turned-timber"
  ],
  "def": {
   "label": "Church",
-  "base": "blank",
-  "notes": "A 14 x 26 m nave with a steep raked ceiling: carved timber pews in two blocks either side of the aisle, darker panelled pews at the back, iron lantern chandeliers down the nave, a low altar platform for the band with a lectern and a carved side table with candlesticks, benches along the back walls.",
+  "base": "stone-church",
+  "notes": "An old stone church: a pointed vault on stone ribs, stained glass down both sides and over the altar, organ pipes, hanging lanterns, carved pews either side of a red aisle. The band plays on the altar platform.",
   "room": {
-   "w": 14,
-   "d": 26,
-   "h": 7
+   "w": 13,
+   "d": 24,
+   "h": 10
   },
   "min_room": {
    "w": 4,
    "d": 4
   },
   "stage": {
-   "w": 9,
+   "w": 7,
    "d": 4,
    "h": 0.45
   },
@@ -50,14 +45,14 @@
   ],
   "snapshot": {
    "room": {
-    "width": 14,
-    "depth": 26,
-    "height": 7,
+    "width": 13,
+    "depth": 24,
+    "height": 10,
     "curtain": {
-     "on": true,
+     "on": false,
      "overlap": 0.5,
      "pipe": 4,
-     "fabric": "redVelvet"
+     "fabric": "black"
     },
     "walls": {
      "side": "plaster",
@@ -66,18 +61,18 @@
     "sideDrapes": {
      "on": false,
      "fabric": "black",
-     "length": 4.8
+     "length": 5
     },
     "windows": {
-     "on": true,
-     "wall": "left"
+     "on": false,
+     "wall": "front"
     },
     "ceiling": {
-     "finish": "timber",
+     "finish": "paintedBlack",
      "overStage": "same",
-     "fitting": "pendant",
+     "fitting": "none",
      "fade": true,
-     "beams": true,
+     "beams": false,
      "ducts": false,
      "tray": false,
      "fans": false,
@@ -86,376 +81,47 @@
      "trusses": false,
      "servicesOverStage": false
     },
+    "shape": {
+     "kind": "rect"
+    },
     "roof": {
-     "kind": "gable",
-     "pitch": 35
+     "kind": "flat",
+     "pitch": 22.5
+    },
+    "outside": {
+     "scene": "garden",
+     "time": "dusk"
     }
    },
    "stage": {
-    "width": 9,
+    "width": 7,
     "depth": 4,
     "riser": 0.45,
     "fromBackWall": 0,
-    "surface": "boards",
-    "skirt": true
+    "surface": "plain",
+    "skirt": true,
+    "steps": {
+     "place": "auto",
+     "rails": "auto"
+    },
+    "shape": {
+     "kind": "rect"
+    }
    },
    "venue": {
-    "tpl": "blank",
+    "tpl": "stone-church",
     "edits": {
      "removed": [],
      "moved": {},
-     "added": [
-      {
-       "id": "hazebox-library.church-pew-carved",
-       "ax": "C",
-       "az": "F",
-       "x": -2.56,
-       "z": 3,
-       "y": 0,
-       "rotY": 180
-      },
-      {
-       "id": "hazebox-library.church-pew-carved",
-       "ax": "C",
-       "az": "F",
-       "x": 2.56,
-       "z": 3,
-       "y": 0,
-       "rotY": 180
-      },
-      {
-       "id": "hazebox-library.church-pew-carved",
-       "ax": "C",
-       "az": "F",
-       "x": -2.56,
-       "z": 4,
-       "y": 0,
-       "rotY": 180
-      },
-      {
-       "id": "hazebox-library.church-pew-carved",
-       "ax": "C",
-       "az": "F",
-       "x": 2.56,
-       "z": 4,
-       "y": 0,
-       "rotY": 180
-      },
-      {
-       "id": "hazebox-library.church-pew-carved",
-       "ax": "C",
-       "az": "F",
-       "x": -2.56,
-       "z": 5,
-       "y": 0,
-       "rotY": 180
-      },
-      {
-       "id": "hazebox-library.church-pew-carved",
-       "ax": "C",
-       "az": "F",
-       "x": 2.56,
-       "z": 5,
-       "y": 0,
-       "rotY": 180
-      },
-      {
-       "id": "hazebox-library.church-pew-carved",
-       "ax": "C",
-       "az": "F",
-       "x": -2.56,
-       "z": 6,
-       "y": 0,
-       "rotY": 180
-      },
-      {
-       "id": "hazebox-library.church-pew-carved",
-       "ax": "C",
-       "az": "F",
-       "x": 2.56,
-       "z": 6,
-       "y": 0,
-       "rotY": 180
-      },
-      {
-       "id": "hazebox-library.church-pew-carved",
-       "ax": "C",
-       "az": "F",
-       "x": -2.56,
-       "z": 7,
-       "y": 0,
-       "rotY": 180
-      },
-      {
-       "id": "hazebox-library.church-pew-carved",
-       "ax": "C",
-       "az": "F",
-       "x": 2.56,
-       "z": 7,
-       "y": 0,
-       "rotY": 180
-      },
-      {
-       "id": "hazebox-library.church-pew-carved",
-       "ax": "C",
-       "az": "F",
-       "x": -2.56,
-       "z": 8,
-       "y": 0,
-       "rotY": 180
-      },
-      {
-       "id": "hazebox-library.church-pew-carved",
-       "ax": "C",
-       "az": "F",
-       "x": 2.56,
-       "z": 8,
-       "y": 0,
-       "rotY": 180
-      },
-      {
-       "id": "hazebox-library.church-pew-carved",
-       "ax": "C",
-       "az": "F",
-       "x": -2.56,
-       "z": 9,
-       "y": 0,
-       "rotY": 180
-      },
-      {
-       "id": "hazebox-library.church-pew-carved",
-       "ax": "C",
-       "az": "F",
-       "x": 2.56,
-       "z": 9,
-       "y": 0,
-       "rotY": 180
-      },
-      {
-       "id": "hazebox-library.church-pew-carved",
-       "ax": "C",
-       "az": "F",
-       "x": -2.56,
-       "z": 10,
-       "y": 0,
-       "rotY": 180
-      },
-      {
-       "id": "hazebox-library.church-pew-carved",
-       "ax": "C",
-       "az": "F",
-       "x": 2.56,
-       "z": 10,
-       "y": 0,
-       "rotY": 180
-      },
-      {
-       "id": "hazebox-library.church-pew-panelled",
-       "ax": "C",
-       "az": "F",
-       "x": -2.25,
-       "z": 11,
-       "y": 0,
-       "rotY": 180
-      },
-      {
-       "id": "hazebox-library.church-pew-panelled",
-       "ax": "C",
-       "az": "F",
-       "x": 2.25,
-       "z": 11,
-       "y": 0,
-       "rotY": 180
-      },
-      {
-       "id": "hazebox-library.church-pew-panelled",
-       "ax": "C",
-       "az": "F",
-       "x": -2.25,
-       "z": 12,
-       "y": 0,
-       "rotY": 180
-      },
-      {
-       "id": "hazebox-library.church-pew-panelled",
-       "ax": "C",
-       "az": "F",
-       "x": 2.25,
-       "z": 12,
-       "y": 0,
-       "rotY": 180
-      },
-      {
-       "id": "hazebox-library.church-pew-panelled",
-       "ax": "C",
-       "az": "F",
-       "x": -2.25,
-       "z": 13,
-       "y": 0,
-       "rotY": 180
-      },
-      {
-       "id": "hazebox-library.church-pew-panelled",
-       "ax": "C",
-       "az": "F",
-       "x": 2.25,
-       "z": 13,
-       "y": 0,
-       "rotY": 180
-      },
-      {
-       "id": "hazebox-library.lectern-turned-timber",
-       "ax": "C",
-       "az": "F",
-       "x": -3.6,
-       "z": -0.6,
-       "y": 0.45,
-       "rotY": 20
-      },
-      {
-       "id": "hazebox-library.console-table-carved",
-       "ax": "C",
-       "az": "F",
-       "x": 3.6,
-       "z": -0.5,
-       "y": 0.45,
-       "rotY": 0
-      },
-      {
-       "id": "hazebox-library.candlestick-timber",
-       "ax": "C",
-       "az": "F",
-       "x": 3.25,
-       "z": -0.5,
-       "y": 1.399,
-       "rotY": 0
-      },
-      {
-       "id": "hazebox-library.candlestick-timber",
-       "ax": "C",
-       "az": "F",
-       "x": 3.95,
-       "z": -0.5,
-       "y": 1.399,
-       "rotY": 0
-      },
-      {
-       "id": "hazebox-library.bench-painted-timber",
-       "ax": "L",
-       "az": "F",
-       "x": 0.3,
-       "z": 15.5,
-       "y": 0,
-       "rotY": 90
-      },
-      {
-       "id": "hazebox-library.bench-painted-timber",
-       "ax": "L",
-       "az": "F",
-       "x": 0.3,
-       "z": 17.5,
-       "y": 0,
-       "rotY": 90
-      },
-      {
-       "id": "hazebox-library.bench-painted-timber",
-       "ax": "R",
-       "az": "F",
-       "x": -0.3,
-       "z": 15.5,
-       "y": 0,
-       "rotY": 270
-      },
-      {
-       "id": "hazebox-library.bench-painted-timber",
-       "ax": "R",
-       "az": "F",
-       "x": -0.3,
-       "z": 17.5,
-       "y": 0,
-       "rotY": 270
-      },
-      {
-       "id": "hazebox-library.lantern-chandelier-iron",
-       "ax": "C",
-       "az": "F",
-       "x": -3.2,
-       "z": 4,
-       "y": 4.4,
-       "rotY": 0
-      },
-      {
-       "id": "hazebox-library.lantern-chandelier-iron",
-       "ax": "C",
-       "az": "F",
-       "x": 3.2,
-       "z": 4,
-       "y": 4.4,
-       "rotY": 0
-      },
-      {
-       "id": "hazebox-library.lantern-chandelier-iron",
-       "ax": "C",
-       "az": "F",
-       "x": -3.2,
-       "z": 8.5,
-       "y": 4.4,
-       "rotY": 0
-      },
-      {
-       "id": "hazebox-library.lantern-chandelier-iron",
-       "ax": "C",
-       "az": "F",
-       "x": 3.2,
-       "z": 8.5,
-       "y": 4.4,
-       "rotY": 0
-      },
-      {
-       "id": "hazebox-library.lantern-chandelier-iron",
-       "ax": "C",
-       "az": "F",
-       "x": -3.2,
-       "z": 13,
-       "y": 4.4,
-       "rotY": 0
-      },
-      {
-       "id": "hazebox-library.lantern-chandelier-iron",
-       "ax": "C",
-       "az": "F",
-       "x": 3.2,
-       "z": 13,
-       "y": 4.4,
-       "rotY": 0
-      },
-      {
-       "id": "hazebox-library.lantern-chandelier-iron",
-       "ax": "C",
-       "az": "F",
-       "x": -3.2,
-       "z": 17.5,
-       "y": 4.4,
-       "rotY": 0
-      },
-      {
-       "id": "hazebox-library.lantern-chandelier-iron",
-       "ax": "C",
-       "az": "F",
-       "x": 3.2,
-       "z": 17.5,
-       "y": 4.4,
-       "rotY": 0
-      }
-     ]
+     "added": []
     },
     "floor": {
-     "tex": "dirty_carpet",
-     "tile": 0.6,
+     "tex": "concrete_floor_painted",
+     "tile": 2.6,
      "tint": [
-      0.45,
-      0.25,
-      0.3
+      0.62,
+      0.58,
+      0.53
      ]
     },
     "look": "textured",
@@ -476,10 +142,10 @@
      "spacing": 2.5,
      "level": 1
     },
-    "preset": "function-centre",
+    "preset": "stone-church",
     "paFit": {
-     "sig": "14,26,7,9,4,0.45,0",
-     "snap": "[[[\"pa-jbl-srx-stack\",-5.05,3.62,0,8,1],[\"pa-jbl-srx-stack\",5.05,3.62,0,-8,1]],[]]"
+     "sig": "13,24,10,7,4,0.45,0",
+     "snap": "[[[\"pa-jbl-srx-stack\",-4.05,3.62,0,8,1],[\"pa-jbl-srx-stack\",4.05,3.62,0,-8,1]],[]]"
     },
     "models": "textured",
     "stageModels": "textured"

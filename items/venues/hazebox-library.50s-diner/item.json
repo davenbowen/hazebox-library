@@ -4,76 +4,72 @@
  "role": "layout",
  "id": "hazebox-library.50s-diner",
  "name": "50s diner",
- "version": 1,
+ "version": 2,
  "author": "Hazebox Library",
- "description": "Small 1950s-style diner with a small stage: an L-shaped diner counter with chrome stools and a vintage cash register, red booths with tables down one wall, caf\u00e9 tables with milkshakes, a retro cream fridge, a jukebox, globe pendants and brick walls.",
+ "description": "A 1950s diner: checkerboard floor, chrome and red vinyl, two lines of neon round the room, booths under the windows, a long counter with stools, and a jukebox arch of neon behind the band.",
  "tags": [
   "diner",
   "retro",
-  "cafe",
-  "fifties"
+  "cafe"
  ],
  "size": [
-  9,
-  3.2,
-  13.8
+  10,
+  3.4,
+  14.5
  ],
  "assets": [],
  "requires": [
   "hazebox-library.diner-booth-with-table",
-  "hazebox-library.diner-counter",
   "hazebox-library.diner-stool-chrome",
-  "hazebox-library.fridge-retro-cream",
-  "hazebox-library.cash-register-vintage-cream",
-  "hazebox-library.milkshake"
+  "hazebox-library.diner-table-set-red"
  ],
  "def": {
   "label": "50s diner",
-  "base": "cafe-acoustic",
-  "notes": "Small 1950s-style diner with a small stage: an L-shaped diner counter with chrome stools and a vintage cash register, red booths with tables down one wall, caf\u00e9 tables with milkshakes, a retro cream fridge, a jukebox, globe pendants and brick walls.",
+  "base": "chrome-diner",
+  "notes": "A 1950s diner: checkerboard floor, chrome and red vinyl, two lines of neon round the room, booths under the windows, a long counter with stools, and a jukebox arch of neon behind the band.",
   "room": {
-   "w": 9,
-   "d": 13.8,
-   "h": 3.2
+   "w": 10,
+   "d": 14.5,
+   "h": 3.4
   },
   "min_room": {
    "w": 4,
    "d": 4
   },
   "stage": {
-   "w": 6,
-   "d": 3.8,
-   "h": 0.6
+   "w": 4.4,
+   "d": 2.6,
+   "h": 0.2
   },
   "sets": [
    "library"
   ],
   "snapshot": {
    "room": {
-    "width": 9,
-    "depth": 13.8,
-    "height": 3.2,
+    "width": 10,
+    "depth": 14.5,
+    "height": 3.4,
     "curtain": {
-     "on": true,
+     "on": false,
      "overlap": 0.5,
      "pipe": 4,
      "fabric": "black"
     },
     "walls": {
-     "side": "redBrick",
+     "side": "plaster",
      "front": "plaster"
     },
     "sideDrapes": {
-     "on": true,
+     "on": false,
      "fabric": "black",
-     "length": 4.8
+     "length": 5
     },
     "windows": {
      "on": false,
-     "wall": "right"
+     "wall": "front"
     },
     "ceiling": {
-     "finish": "paintedWhite",
+     "finish": "paintedBlack",
      "overStage": "same",
      "fitting": "none",
      "fade": true,
@@ -85,159 +81,49 @@
      "borders": false,
      "trusses": false,
      "servicesOverStage": false
+    },
+    "shape": {
+     "kind": "rect"
+    },
+    "roof": {
+     "kind": "flat",
+     "pitch": 22.5
+    },
+    "outside": {
+     "scene": "street",
+     "time": "dusk"
     }
    },
    "stage": {
-    "width": 6,
-    "depth": 3.8,
-    "riser": 0.6,
+    "width": 4.4,
+    "depth": 2.6,
+    "riser": 0.2,
     "fromBackWall": 0,
-    "surface": "blackCarpet",
-    "skirt": true
+    "surface": "plain",
+    "skirt": true,
+    "steps": {
+     "place": "auto",
+     "rails": "auto"
+    },
+    "shape": {
+     "kind": "rect"
+    }
    },
    "venue": {
-    "tpl": "cafe-acoustic",
+    "tpl": "chrome-diner",
     "edits": {
-     "removed": [
-      "i2",
-      "i0",
-      "i1",
-      "i13",
-      "f0r0c0p0",
-      "f0r0c0p1",
-      "f0r0c0p2",
-      "f0r1c0p0",
-      "f0r1c0p1",
-      "f0r1c0p2",
-      "f0r2c0p0",
-      "f0r2c0p1",
-      "f0r2c0p2"
-     ],
+     "removed": [],
      "moved": {},
-     "added": [
-      {
-       "id": "hazebox-library.diner-booth-with-table",
-       "ax": "L",
-       "az": "F",
-       "x": 0.7,
-       "z": 2.9,
-       "y": 0,
-       "rotY": 0
-      },
-      {
-       "id": "hazebox-library.diner-booth-with-table",
-       "ax": "L",
-       "az": "F",
-       "x": 0.7,
-       "z": 6.1,
-       "y": 0,
-       "rotY": 0
-      },
-      {
-       "id": "hazebox-library.diner-counter",
-       "ax": "R",
-       "az": "F",
-       "x": -1.4,
-       "z": 5.2,
-       "y": 0,
-       "rotY": 90
-      },
-      {
-       "id": "hazebox-library.diner-stool-chrome",
-       "ax": "C",
-       "az": "F",
-       "x": 1.7,
-       "z": 3.8,
-       "y": 0,
-       "rotY": 0
-      },
-      {
-       "id": "hazebox-library.diner-stool-chrome",
-       "ax": "C",
-       "az": "F",
-       "x": 1.7,
-       "z": 4.6,
-       "y": 0,
-       "rotY": 0
-      },
-      {
-       "id": "hazebox-library.diner-stool-chrome",
-       "ax": "C",
-       "az": "F",
-       "x": 1.7,
-       "z": 5.4,
-       "y": 0,
-       "rotY": 0
-      },
-      {
-       "id": "hazebox-library.diner-stool-chrome",
-       "ax": "C",
-       "az": "F",
-       "x": 1.7,
-       "z": 6.2,
-       "y": 0,
-       "rotY": 0
-      },
-      {
-       "id": "hazebox-library.fridge-retro-cream",
-       "ax": "R",
-       "az": "B",
-       "x": -0.5,
-       "z": -1.6,
-       "y": 0,
-       "rotY": 270
-      },
-      {
-       "id": "hazebox-library.cash-register-vintage-cream",
-       "ax": "R",
-       "az": "B",
-       "x": -1.95,
-       "z": -3.5,
-       "y": 1.08,
-       "rotY": 270
-      },
-      {
-       "id": "hazebox-library.milkshake",
-       "ax": "C",
-       "az": "F",
-       "x": -1.15,
-       "z": 2.35,
-       "y": 0.74,
-       "rotY": 0
-      },
-      {
-       "id": "hazebox-library.milkshake",
-       "ax": "C",
-       "az": "F",
-       "x": 0.55,
-       "z": 4.15,
-       "y": 0.74,
-       "rotY": 0
-      },
-      {
-       "id": "hazebox-library.milkshake",
-       "ax": "C",
-       "az": "F",
-       "x": -1.15,
-       "z": 5.95,
-       "y": 0.74,
-       "rotY": 0
-      },
-      {
-       "id": "club-jukebox",
-       "ax": "L",
-       "az": "B",
-       "x": 0.4,
-       "z": -1.4,
-       "y": 0,
-       "rotY": 90
-      }
-     ]
+     "added": []
     },
     "floor": {
      "tex": "terrazzo_tiles",
-     "tile": 2,
-     "tint": null
+     "tile": 1.6,
+     "tint": [
+      0.8,
+      0.8,
+      0.78
+     ]
     },
     "look": "textured",
     "crowd": {
@@ -257,10 +143,10 @@
      "spacing": 2.5,
      "level": 1
     },
-    "preset": "cafe",
+    "preset": "chrome-diner",
     "paFit": {
-     "sig": "9,13.8,3.2,6,3.8,0.6,0",
-     "snap": "[[[\"pa-top-212\",-2.63,3.39,0,8,1],[\"pa-top-212\",2.63,3.39,0,-8,1]],[]]"
+     "sig": "10,14.5,3.4,4.4,2.6,0.2,0",
+     "snap": "[[[\"pa-top-12-compact\",-2.85,2.45,0,8,1],[\"pa-top-12-compact\",2.85,2.45,0,-8,1]],[]]"
     },
     "models": "textured",
     "stageModels": "textured"

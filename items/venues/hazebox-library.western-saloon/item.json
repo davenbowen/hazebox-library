@@ -4,37 +4,34 @@
  "role": "layout",
  "id": "hazebox-library.western-saloon",
  "name": "Western saloon",
- "version": 1,
+ "version": 2,
  "author": "Hazebox Library",
- "description": "Country hall turned Western saloon: long timber tables with oil lamps, a carved bar with a back bar of bottles, saloon swing doors on the back wall, barrels and a bronze horse head by the stage, a bull head over the stage, hay bales and a dance floor down the middle.",
+ "description": "A western saloon: board walls, a timber stage in red drapes with footlights, a balcony on turned rails along one side, wagon-wheel lamps, and a carved bar with an arched mirror.",
  "tags": [
-  "western",
   "saloon",
-  "country",
-  "hall"
+  "western",
+  "bar",
+  "country"
  ],
  "size": [
-  10,
-  4.2,
-  18.3
+  11.5,
+  5.2,
+  17
  ],
  "assets": [],
  "requires": [
-  "hazebox-library.saloon-swing-doors",
-  "hazebox-library.oil-lamp-glass-chimney",
-  "hazebox-library.cowboy-hat",
   "hazebox-library.barrel-timber-lidded",
-  "hazebox-library.horse-head-bust-bronze",
-  "hazebox-library.bull-head-bronze"
+  "hazebox-library.oil-lamp-glass-chimney",
+  "hazebox-library.saloon-swing-doors"
  ],
  "def": {
   "label": "Western saloon",
-  "base": "country-hall-dance",
-  "notes": "Country hall turned Western saloon: long timber tables with oil lamps, a carved bar with a back bar of bottles, saloon swing doors on the back wall, barrels and a bronze horse head by the stage, a bull head over the stage, hay bales and a dance floor down the middle.",
+  "base": "timber-saloon",
+  "notes": "A western saloon: board walls, a timber stage in red drapes with footlights, a balcony on turned rails along one side, wagon-wheel lamps, and a carved bar with an arched mirror.",
   "room": {
-   "w": 10,
-   "d": 18.3,
-   "h": 4.2
+   "w": 11.5,
+   "d": 17,
+   "h": 5.2
   },
   "min_room": {
    "w": 4,
@@ -42,7 +39,7 @@
   },
   "stage": {
    "w": 6,
-   "d": 3.8,
+   "d": 3.6,
    "h": 0.6
   },
   "sets": [
@@ -50,202 +47,83 @@
   ],
   "snapshot": {
    "room": {
-    "width": 10,
-    "depth": 18.3,
-    "height": 4.2,
+    "width": 11.5,
+    "depth": 17,
+    "height": 5.2,
     "curtain": {
-     "on": true,
+     "on": false,
      "overlap": 0.5,
      "pipe": 4,
-     "fabric": "redVelvet"
+     "fabric": "black"
     },
     "walls": {
-     "side": "timber",
-     "front": "timber"
+     "side": "plaster",
+     "front": "plaster"
     },
     "sideDrapes": {
-     "on": true,
+     "on": false,
      "fabric": "black",
-     "length": 4.8
+     "length": 5
     },
     "windows": {
      "on": false,
-     "wall": "right"
+     "wall": "front"
     },
     "ceiling": {
-     "finish": "timber",
+     "finish": "paintedBlack",
      "overStage": "same",
-     "fitting": "pendant",
+     "fitting": "none",
      "fade": true,
      "beams": false,
      "ducts": false,
      "tray": false,
-     "fans": true,
+     "fans": false,
      "cornice": false,
      "borders": false,
      "trusses": false,
      "servicesOverStage": false
     },
+    "shape": {
+     "kind": "rect"
+    },
     "roof": {
-     "kind": "gable",
+     "kind": "flat",
      "pitch": 22.5
+    },
+    "outside": {
+     "scene": "country",
+     "time": "dusk"
     }
    },
    "stage": {
     "width": 6,
-    "depth": 3.8,
+    "depth": 3.6,
     "riser": 0.6,
     "fromBackWall": 0,
-    "surface": "boards",
-    "skirt": true
+    "surface": "plain",
+    "skirt": true,
+    "steps": {
+     "place": "auto",
+     "rails": "auto"
+    },
+    "shape": {
+     "kind": "rect"
+    }
    },
    "venue": {
-    "tpl": "country-hall-dance",
+    "tpl": "timber-saloon",
     "edits": {
-     "removed": [
-      "i1",
-      "i3",
-      "i2",
-      "i4",
-      "i11"
-     ],
+     "removed": [],
      "moved": {},
-     "added": [
-      {
-       "id": "pub-bar-counter-carved",
-       "ax": "R",
-       "az": "B",
-       "x": -2.4,
-       "z": -1.9,
-       "y": 0,
-       "rotY": 180
-      },
-      {
-       "id": "pub-back-bar-bottles-glass",
-       "ax": "R",
-       "az": "B",
-       "x": -2.4,
-       "z": -0.35,
-       "y": 0,
-       "rotY": 180
-      },
-      {
-       "id": "hazebox-library.saloon-swing-doors",
-       "ax": "L",
-       "az": "B",
-       "x": 2.05,
-       "z": -0.15,
-       "y": 0,
-       "rotY": 0
-      },
-      {
-       "id": "hazebox-library.oil-lamp-glass-chimney",
-       "ax": "L",
-       "az": "F",
-       "x": 1.4,
-       "z": 3.4,
-       "y": 0.76,
-       "rotY": 0
-      },
-      {
-       "id": "hazebox-library.oil-lamp-glass-chimney",
-       "ax": "L",
-       "az": "F",
-       "x": 1.4,
-       "z": 6.4,
-       "y": 0.76,
-       "rotY": 0
-      },
-      {
-       "id": "hazebox-library.oil-lamp-glass-chimney",
-       "ax": "L",
-       "az": "F",
-       "x": 1.4,
-       "z": 9.3,
-       "y": 0.76,
-       "rotY": 0
-      },
-      {
-       "id": "hazebox-library.oil-lamp-glass-chimney",
-       "ax": "R",
-       "az": "F",
-       "x": -1.4,
-       "z": 3.4,
-       "y": 0.76,
-       "rotY": 0
-      },
-      {
-       "id": "hazebox-library.oil-lamp-glass-chimney",
-       "ax": "R",
-       "az": "F",
-       "x": -1.4,
-       "z": 6.4,
-       "y": 0.76,
-       "rotY": 0
-      },
-      {
-       "id": "hazebox-library.oil-lamp-glass-chimney",
-       "ax": "R",
-       "az": "F",
-       "x": -1.4,
-       "z": 9.3,
-       "y": 0.76,
-       "rotY": 0
-      },
-      {
-       "id": "hazebox-library.cowboy-hat",
-       "ax": "L",
-       "az": "F",
-       "x": 1.4,
-       "z": 9.9,
-       "y": 0.76,
-       "rotY": 30
-      },
-      {
-       "id": "hazebox-library.barrel-timber-lidded",
-       "ax": "L",
-       "az": "F",
-       "x": 1.5,
-       "z": 0.5,
-       "y": 0,
-       "rotY": 0
-      },
-      {
-       "id": "hazebox-library.barrel-timber-lidded",
-       "ax": "R",
-       "az": "F",
-       "x": -1.5,
-       "z": 0.5,
-       "y": 0,
-       "rotY": 0
-      },
-      {
-       "id": "hazebox-library.horse-head-bust-bronze",
-       "ax": "R",
-       "az": "F",
-       "x": -1.5,
-       "z": 0.5,
-       "y": 0.9,
-       "rotY": 200
-      },
-      {
-       "id": "hazebox-library.bull-head-bronze",
-       "ax": "C",
-       "az": "F",
-       "x": 0,
-       "z": 0.2,
-       "y": 3.2,
-       "rotY": 180
-      }
-     ]
+     "added": []
     },
     "floor": {
      "tex": "old_wood_floor",
-     "tile": 3,
+     "tile": 2.4,
      "tint": [
-      1,
-      0.85,
-      0.7
+      0.8,
+      0.6,
+      0.44
      ]
     },
     "look": "textured",
@@ -266,10 +144,10 @@
      "spacing": 2.5,
      "level": 1
     },
-    "preset": "country-hall",
+    "preset": "timber-saloon",
     "paFit": {
-     "sig": "10,18.3,4.2,6,3.8,0.6,0",
-     "snap": "[[[\"pa-jbl-srx718s\",-4,4.23,0,0,1],[\"pa-rcf-hdl30a-4-hang\",-4,3.45,2.21,0,1],[\"pa-jbl-srx718s\",4,4.23,0,0,1],[\"pa-rcf-hdl30a-4-hang\",4,3.45,2.21,0,1]],[[-4,2.65,0,3.85],[4,2.65,0,3.85]]]"
+     "sig": "11.5,17,5.2,6,3.6,0.6,0",
+     "snap": "[[[\"pa-jbl-srx-stack\",-3.55,3.22,0,8,1],[\"pa-jbl-srx-stack\",3.55,3.22,0,-8,1]],[]]"
     },
     "models": "textured",
     "stageModels": "textured"
