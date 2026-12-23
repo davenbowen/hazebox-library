@@ -5,8 +5,8 @@
  "id": "hazebox-library.garden-arbour-white-bench",
  "key": "hazebox-library.garden-arbour-white-bench",
  "order": 50,
- "name": "Garden arbour, white lattice with bench",
- "version": 1,
+ "name": "Garden arbour, timber lattice with bench",
+ "version": 2,
  "author": "Hazebox Library",
  "tags": [
   "arbour",
@@ -28,7 +28,7 @@
   }
  ],
  "def": {
-  "label": "Garden arbour, white lattice with bench",
+  "label": "Garden arbour, timber lattice with bench",
   "file": "garden-arbour-white-bench.glb",
   "sets": [
    "wedding",
