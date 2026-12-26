@@ -1,0 +1,1364 @@
+{
+ "type": "fixture",
+ "family": "gigbar",
+ "name": "ADJ Stinger II",
+ "description": "For the 9-channel mode. Built from the maker's manual; brightness is an estimate.",
+ "tags": [
+  "9 channel",
+  "gigbar",
+  "made"
+ ],
+ "def": {
+  "label": "ADJ Stinger II",
+  "kind": "gigbar",
+  "standH": 0,
+  "tripod": 0,
+  "body": "box",
+  "width": 0.253,
+  "height": 0.24,
+  "depth": 0.155,
+  "shape": {
+   "v": 1,
+   "parts": [
+    {
+     "kind": "plate",
+     "on": "base",
+     "thick": 0.032,
+     "round": 0.006,
+     "outline": [
+      [
+       -0.1455,
+       0.117
+      ],
+      [
+       -0.1415,
+       0.117
+      ],
+      [
+       -0.1415,
+       0.28700000000000003
+      ],
+      [
+       0.1415,
+       0.28700000000000003
+      ],
+      [
+       0.1415,
+       0.117
+      ],
+      [
+       0.1455,
+       0.117
+      ],
+      [
+       0.1455,
+       0.29100000000000004
+      ],
+      [
+       -0.1455,
+       0.29100000000000004
+      ]
+     ],
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "color": "#1d1e20",
+     "finish": "satin",
+     "name": "bracket"
+    },
+    {
+     "kind": "cylinder",
+     "on": "base",
+     "d": 0.036,
+     "h": 0.012,
+     "sides": 24,
+     "at": [
+      0.146,
+      0.137,
+      0
+     ],
+     "turn": [
+      0,
+      0,
+      90
+     ],
+     "color": "#0e0e10",
+     "finish": "rubber",
+     "mirror": "x",
+     "name": "knobs"
+    },
+    {
+     "kind": "plate",
+     "on": "head",
+     "thick": 0.146,
+     "round": 0.003,
+     "outline": [
+      [
+       -0.08399999999999999,
+       -0.1165
+      ],
+      [
+       0.08399999999999999,
+       -0.1165
+      ],
+      [
+       0.123,
+       -0.07750000000000001
+      ],
+      [
+       0.123,
+       0.07750000000000001
+      ],
+      [
+       0.08399999999999999,
+       0.1165
+      ],
+      [
+       -0.08399999999999999,
+       0.1165
+      ],
+      [
+       -0.123,
+       0.07750000000000001
+      ],
+      [
+       -0.123,
+       -0.07750000000000001
+      ]
+     ],
+     "at": [
+      0,
+      0.134,
+      0
+     ],
+     "turn": [
+      -90,
+      0,
+      0
+     ],
+     "color": "#1e1f22",
+     "finish": "satin",
+     "name": "case"
+    },
+    {
+     "kind": "plate",
+     "on": "head",
+     "thick": 0.008,
+     "round": 0.004,
+     "outline": [
+      [
+       -0.08449999999999999,
+       -0.12
+      ],
+      [
+       0.08449999999999999,
+       -0.12
+      ],
+      [
+       0.1265,
+       -0.07799999999999999
+      ],
+      [
+       0.1265,
+       0.07799999999999999
+      ],
+      [
+       0.08449999999999999,
+       0.12
+      ],
+      [
+       -0.08449999999999999,
+       0.12
+      ],
+      [
+       -0.1265,
+       0.07799999999999999
+      ],
+      [
+       -0.1265,
+       -0.07799999999999999
+      ]
+     ],
+     "at": [
+      0,
+      0.21,
+      0
+     ],
+     "turn": [
+      -90,
+      0,
+      0
+     ],
+     "color": "#17181a",
+     "finish": "satin",
+     "name": "front"
+    },
+    {
+     "kind": "plate",
+     "on": "head",
+     "thick": 0.004,
+     "round": 0.003,
+     "outline": [
+      [
+       -0.08399999999999999,
+       -0.118
+      ],
+      [
+       0.08399999999999999,
+       -0.118
+      ],
+      [
+       0.1245,
+       -0.07749999999999999
+      ],
+      [
+       0.1245,
+       0.07749999999999999
+      ],
+      [
+       0.08399999999999999,
+       0.118
+      ],
+      [
+       -0.08399999999999999,
+       0.118
+      ],
+      [
+       -0.1245,
+       0.07749999999999999
+      ],
+      [
+       -0.1245,
+       -0.07749999999999999
+      ]
+     ],
+     "at": [
+      0,
+      0.061,
+      0
+     ],
+     "turn": [
+      -90,
+      0,
+      0
+     ],
+     "color": "#141517",
+     "name": "back panel"
+    },
+    {
+     "kind": "cylinder",
+     "on": "head",
+     "d": 0.098,
+     "h": 0.045,
+     "top": 0.096,
+     "sides": 48,
+     "at": [
+      0,
+      0.2365,
+      0
+     ],
+     "color": "#151618",
+     "finish": "satin",
+     "name": "hub"
+    },
+    {
+     "kind": "cylinder",
+     "on": "head",
+     "lit": "laser1",
+     "d": 0.009,
+     "h": 0.002,
+     "at": [
+      0,
+      0.2595,
+      0
+     ],
+     "color": "#8d9298",
+     "finish": "gloss",
+     "name": "laser window"
+    },
+    {
+     "kind": "plate",
+     "on": "head",
+     "thick": 0.0006,
+     "round": 0.001,
+     "outline": [
+      [
+       -0.014,
+       -0.008
+      ],
+      [
+       0.014,
+       -0.008
+      ],
+      [
+       0,
+       0.012
+      ]
+     ],
+     "at": [
+      0,
+      0.2595,
+      0.026
+     ],
+     "turn": [
+      -90,
+      0,
+      0
+     ],
+     "color": "#c9c22a",
+     "name": "laser label"
+    },
+    {
+     "kind": "box",
+     "on": "head",
+     "size": [
+      0.048,
+      0.006,
+      0.056
+     ],
+     "round": 0.002,
+     "at": [
+      0,
+      0.216,
+      -0.078
+     ],
+     "turn": [
+      0,
+      0,
+      0
+     ],
+     "color": "#0b0b0d",
+     "name": "lens frame 1"
+    },
+    {
+     "kind": "box",
+     "on": "head",
+     "lit": "derby1",
+     "size": [
+      0.037,
+      0.004,
+      0.045
+     ],
+     "round": 0.001,
+     "at": [
+      0,
+      0.2185,
+      -0.078
+     ],
+     "turn": [
+      0,
+      0,
+      0
+     ],
+     "color": "#54476c",
+     "finish": "gloss",
+     "name": "lens 1"
+    },
+    {
+     "kind": "box",
+     "on": "head",
+     "size": [
+      0.048,
+      0.006,
+      0.056
+     ],
+     "round": 0.002,
+     "at": [
+      0.066,
+      0.216,
+      -0.057
+     ],
+     "turn": [
+      0,
+      -45,
+      0
+     ],
+     "color": "#0b0b0d",
+     "name": "lens frame 2"
+    },
+    {
+     "kind": "box",
+     "on": "head",
+     "lit": "derby1",
+     "size": [
+      0.037,
+      0.004,
+      0.045
+     ],
+     "round": 0.001,
+     "at": [
+      0.066,
+      0.2185,
+      -0.057
+     ],
+     "turn": [
+      0,
+      -45,
+      0
+     ],
+     "color": "#435579",
+     "finish": "gloss",
+     "name": "lens 2"
+    },
+    {
+     "kind": "box",
+     "on": "head",
+     "size": [
+      0.048,
+      0.006,
+      0.056
+     ],
+     "round": 0.002,
+     "at": [
+      0.086,
+      0.216,
+      0
+     ],
+     "turn": [
+      0,
+      -90,
+      0
+     ],
+     "color": "#0b0b0d",
+     "name": "lens frame 3"
+    },
+    {
+     "kind": "box",
+     "on": "head",
+     "lit": "derby1",
+     "size": [
+      0.037,
+      0.004,
+      0.045
+     ],
+     "round": 0.001,
+     "at": [
+      0.086,
+      0.2185,
+      0
+     ],
+     "turn": [
+      0,
+      -90,
+      0
+     ],
+     "color": "#604668",
+     "finish": "gloss",
+     "name": "lens 3"
+    },
+    {
+     "kind": "box",
+     "on": "head",
+     "size": [
+      0.048,
+      0.006,
+      0.056
+     ],
+     "round": 0.002,
+     "at": [
+      0.066,
+      0.216,
+      0.057
+     ],
+     "turn": [
+      0,
+      -135,
+      0
+     ],
+     "color": "#0b0b0d",
+     "name": "lens frame 4"
+    },
+    {
+     "kind": "box",
+     "on": "head",
+     "lit": "derby1",
+     "size": [
+      0.037,
+      0.004,
+      0.045
+     ],
+     "round": 0.001,
+     "at": [
+      0.066,
+      0.2185,
+      0.057
+     ],
+     "turn": [
+      0,
+      -135,
+      0
+     ],
+     "color": "#466672",
+     "finish": "gloss",
+     "name": "lens 4"
+    },
+    {
+     "kind": "box",
+     "on": "head",
+     "size": [
+      0.048,
+      0.006,
+      0.056
+     ],
+     "round": 0.002,
+     "at": [
+      0,
+      0.216,
+      0.078
+     ],
+     "turn": [
+      0,
+      -180,
+      0
+     ],
+     "color": "#0b0b0d",
+     "name": "lens frame 5"
+    },
+    {
+     "kind": "box",
+     "on": "head",
+     "lit": "derby1",
+     "size": [
+      0.037,
+      0.004,
+      0.045
+     ],
+     "round": 0.001,
+     "at": [
+      0,
+      0.2185,
+      0.078
+     ],
+     "turn": [
+      0,
+      -180,
+      0
+     ],
+     "color": "#54476c",
+     "finish": "gloss",
+     "name": "lens 5"
+    },
+    {
+     "kind": "box",
+     "on": "head",
+     "size": [
+      0.048,
+      0.006,
+      0.056
+     ],
+     "round": 0.002,
+     "at": [
+      -0.066,
+      0.216,
+      0.057
+     ],
+     "turn": [
+      0,
+      -225,
+      0
+     ],
+     "color": "#0b0b0d",
+     "name": "lens frame 6"
+    },
+    {
+     "kind": "box",
+     "on": "head",
+     "lit": "derby1",
+     "size": [
+      0.037,
+      0.004,
+      0.045
+     ],
+     "round": 0.001,
+     "at": [
+      -0.066,
+      0.2185,
+      0.057
+     ],
+     "turn": [
+      0,
+      -225,
+      0
+     ],
+     "color": "#435579",
+     "finish": "gloss",
+     "name": "lens 6"
+    },
+    {
+     "kind": "box",
+     "on": "head",
+     "size": [
+      0.048,
+      0.006,
+      0.056
+     ],
+     "round": 0.002,
+     "at": [
+      -0.086,
+      0.216,
+      0
+     ],
+     "turn": [
+      0,
+      -270,
+      0
+     ],
+     "color": "#0b0b0d",
+     "name": "lens frame 7"
+    },
+    {
+     "kind": "box",
+     "on": "head",
+     "lit": "derby1",
+     "size": [
+      0.037,
+      0.004,
+      0.045
+     ],
+     "round": 0.001,
+     "at": [
+      -0.086,
+      0.2185,
+      0
+     ],
+     "turn": [
+      0,
+      -270,
+      0
+     ],
+     "color": "#604668",
+     "finish": "gloss",
+     "name": "lens 7"
+    },
+    {
+     "kind": "box",
+     "on": "head",
+     "size": [
+      0.048,
+      0.006,
+      0.056
+     ],
+     "round": 0.002,
+     "at": [
+      -0.066,
+      0.216,
+      -0.057
+     ],
+     "turn": [
+      0,
+      -315,
+      0
+     ],
+     "color": "#0b0b0d",
+     "name": "lens frame 8"
+    },
+    {
+     "kind": "box",
+     "on": "head",
+     "lit": "derby1",
+     "size": [
+      0.037,
+      0.004,
+      0.045
+     ],
+     "round": 0.001,
+     "at": [
+      -0.066,
+      0.2185,
+      -0.057
+     ],
+     "turn": [
+      0,
+      -315,
+      0
+     ],
+     "color": "#466672",
+     "finish": "gloss",
+     "name": "lens 8"
+    },
+    {
+     "kind": "cylinder",
+     "on": "head",
+     "d": 0.031,
+     "h": 0.006,
+     "at": [
+      0.044,
+      0.216,
+      -0.096
+     ],
+     "color": "#0b0b0d",
+     "mirror": "x",
+     "name": "UV rim 1"
+    },
+    {
+     "kind": "ball",
+     "on": "head",
+     "lit": "strobe1",
+     "size": [
+      0.026,
+      0.01,
+      0.026
+     ],
+     "at": [
+      0.044,
+      0.219,
+      -0.096
+     ],
+     "color": "#c4c8ce",
+     "finish": "gloss",
+     "mirror": "x",
+     "name": "UV LED 1"
+    },
+    {
+     "kind": "cylinder",
+     "on": "head",
+     "d": 0.031,
+     "h": 0.006,
+     "at": [
+      0.107,
+      0.216,
+      -0.04
+     ],
+     "color": "#0b0b0d",
+     "mirror": "x",
+     "name": "UV rim 2"
+    },
+    {
+     "kind": "ball",
+     "on": "head",
+     "lit": "strobe2",
+     "size": [
+      0.026,
+      0.01,
+      0.026
+     ],
+     "at": [
+      0.107,
+      0.219,
+      -0.04
+     ],
+     "color": "#c4c8ce",
+     "finish": "gloss",
+     "mirror": "x",
+     "name": "UV LED 2"
+    },
+    {
+     "kind": "cylinder",
+     "on": "head",
+     "d": 0.031,
+     "h": 0.006,
+     "at": [
+      0.107,
+      0.216,
+      0.04
+     ],
+     "color": "#0b0b0d",
+     "mirror": "x",
+     "name": "UV rim 3"
+    },
+    {
+     "kind": "ball",
+     "on": "head",
+     "lit": "strobe3",
+     "size": [
+      0.026,
+      0.01,
+      0.026
+     ],
+     "at": [
+      0.107,
+      0.219,
+      0.04
+     ],
+     "color": "#c4c8ce",
+     "finish": "gloss",
+     "mirror": "x",
+     "name": "UV LED 3"
+    },
+    {
+     "kind": "cylinder",
+     "on": "head",
+     "d": 0.031,
+     "h": 0.006,
+     "at": [
+      0.044,
+      0.216,
+      0.096
+     ],
+     "color": "#0b0b0d",
+     "mirror": "x",
+     "name": "UV rim 4"
+    },
+    {
+     "kind": "ball",
+     "on": "head",
+     "lit": "strobe4",
+     "size": [
+      0.026,
+      0.01,
+      0.026
+     ],
+     "at": [
+      0.044,
+      0.219,
+      0.096
+     ],
+     "color": "#c4c8ce",
+     "finish": "gloss",
+     "mirror": "x",
+     "name": "UV LED 4"
+    },
+    {
+     "kind": "cylinder",
+     "on": "head",
+     "d": 0.006,
+     "h": 0.002,
+     "at": [
+      0.115,
+      0.215,
+      0.066
+     ],
+     "color": "#55585c",
+     "finish": "metal",
+     "mirror": "xz",
+     "name": "screws"
+    },
+    {
+     "kind": "sockets",
+     "on": "head",
+     "h": 0.14,
+     "w": 0.2,
+     "face": "down",
+     "at": [
+      0,
+      0.058499999999999996,
+      0
+     ],
+     "name": "sockets"
+    }
+   ],
+   "pivot": 0.137,
+   "lens": {
+    "y": 0.214
+   }
+  },
+  "drawn": 1,
+  "maker": {
+   "v": 1,
+   "body": "combo",
+   "over": {
+    "w": 0.253,
+    "h": 0.24,
+    "d": 0.155
+   },
+   "mode": "9 channel",
+   "channels": [
+    {
+     "name": "Show Mode",
+     "fn": "program"
+    },
+    {
+     "name": "Color Macro",
+     "fn": "colours",
+     "ranges": [
+      {
+       "lo": 0,
+       "hi": 9,
+       "do": "closed"
+      },
+      {
+       "lo": 10,
+       "hi": 198,
+       "do": "spin",
+       "a": 0.1,
+       "b": 1
+      },
+      {
+       "lo": 199,
+       "hi": 225,
+       "do": "spin",
+       "a": 0.1,
+       "b": 1
+      },
+      {
+       "lo": 226,
+       "hi": 255,
+       "do": "spin",
+       "a": 0.1,
+       "b": 1
+      }
+     ],
+     "part": [
+      "derby1"
+     ]
+    },
+    {
+     "name": "LED Strobe",
+     "fn": "strobe",
+     "ranges": [
+      {
+       "lo": 0,
+       "hi": 9,
+       "do": "none"
+      },
+      {
+       "lo": 10,
+       "hi": 244,
+       "do": "strobe",
+       "a": 1.14,
+       "b": 15
+      },
+      {
+       "lo": 245,
+       "hi": 255,
+       "do": "none"
+      }
+     ],
+     "part": [
+      "derby1"
+     ]
+    },
+    {
+     "name": "UV",
+     "fn": "mixed",
+     "part": [
+      "strobe1",
+      "strobe2",
+      "strobe3",
+      "strobe4"
+     ],
+     "ranges": [
+      {
+       "lo": 0,
+       "hi": 134,
+       "do": "none"
+      },
+      {
+       "lo": 135,
+       "hi": 255,
+       "do": "level",
+       "a": 1,
+       "b": 1,
+       "fn": "uv"
+      }
+     ]
+    },
+    {
+     "name": "UV strobe",
+     "fn": "strobe",
+     "part": [
+      "strobe1",
+      "strobe2",
+      "strobe3",
+      "strobe4"
+     ],
+     "ranges": [
+      {
+       "lo": 0,
+       "hi": 9,
+       "do": "none"
+      },
+      {
+       "lo": 10,
+       "hi": 255,
+       "do": "strobe",
+       "a": 1,
+       "b": 15
+      }
+     ]
+    },
+    {
+     "name": "Lasers",
+     "fn": "colours",
+     "ranges": [
+      {
+       "lo": 0,
+       "hi": 9,
+       "do": "closed"
+      },
+      {
+       "lo": 10,
+       "hi": 49,
+       "do": "colour",
+       "rgb": [
+        1,
+        0,
+        0
+       ],
+       "name": "Red"
+      },
+      {
+       "lo": 50,
+       "hi": 89,
+       "do": "colour",
+       "rgb": [
+        0,
+        1,
+        0
+       ],
+       "name": "Green"
+      },
+      {
+       "lo": 90,
+       "hi": 129,
+       "do": "colour",
+       "rgb": [
+        1,
+        1,
+        0
+       ],
+       "name": "Red + green"
+      },
+      {
+       "lo": 130,
+       "hi": 169,
+       "do": "colour",
+       "rgb": [
+        1,
+        1,
+        0
+       ],
+       "name": "Red + green flicker"
+      },
+      {
+       "lo": 170,
+       "hi": 209,
+       "do": "colour",
+       "rgb": [
+        1,
+        1,
+        0
+       ],
+       "name": "Green + red flicker"
+      },
+      {
+       "lo": 210,
+       "hi": 249,
+       "do": "colour",
+       "rgb": [
+        1,
+        1,
+        0
+       ],
+       "name": "Red + green flicker sync"
+      },
+      {
+       "lo": 250,
+       "hi": 255,
+       "do": "colour",
+       "rgb": [
+        1,
+        1,
+        0
+       ],
+       "name": "Red + green flicker alternate"
+      }
+     ],
+     "part": [
+      "laser1"
+     ]
+    },
+    {
+     "name": "Laser Strobe",
+     "fn": "strobe",
+     "ranges": [
+      {
+       "lo": 0,
+       "hi": 9,
+       "do": "none"
+      },
+      {
+       "lo": 10,
+       "hi": 244,
+       "do": "strobe",
+       "a": 1.14,
+       "b": 15
+      },
+      {
+       "lo": 245,
+       "hi": 255,
+       "do": "none"
+      }
+     ],
+     "part": [
+      "laser1"
+     ]
+    },
+    {
+     "name": "LED Rotation",
+     "fn": "motor",
+     "ranges": [
+      {
+       "lo": 0,
+       "hi": 9,
+       "do": "turn",
+       "what": "motor",
+       "a": 0,
+       "b": 0
+      },
+      {
+       "lo": 10,
+       "hi": 127,
+       "do": "turn",
+       "what": "motor",
+       "a": 0.01,
+       "b": 1
+      },
+      {
+       "lo": 128,
+       "hi": 255,
+       "do": "turn",
+       "what": "motor",
+       "a": -0.01,
+       "b": -1
+      }
+     ],
+     "part": [
+      "derby1"
+     ]
+    },
+    {
+     "name": "Laser Rotation",
+     "fn": "program",
+     "part": [
+      "laser1"
+     ]
+    }
+   ],
+   "from": {
+    "lib": "ofl",
+    "key": "american-dj/stinger-ii",
+    "name": "American DJ Stinger II",
+    "mode": "9-channel"
+   }
+  },
+  "parts": [
+   {
+    "id": "derby1",
+    "kind": "derby",
+    "over": {
+     "w": 0.17,
+     "fan": 120,
+     "per": 6
+    },
+    "x": 0,
+    "y": 0,
+    "type": {
+     "kind": "derby",
+     "front": "facets",
+     "win": "rect",
+     "grille": 0,
+     "width": 0.17,
+     "height": 0.117,
+     "depth": 0.128,
+     "cols": 6,
+     "rows": 2,
+     "arcDeg": 150,
+     "sources": 1,
+     "eyes": 0,
+     "dies": "rgb",
+     "layers": 3,
+     "perLayer": 6,
+     "spreadH": 120,
+     "spreadV": 70,
+     "srcFan": 0,
+     "dieSplit": 4,
+     "beamAngle": 2.5,
+     "motor": 1,
+     "motorMap": "cwccw",
+     "rateMin": 8,
+     "rateMax": 120,
+     "period": 1.25,
+     "rowCounter": 1,
+     "output": 0.25,
+     "hazeK": 2,
+     "maxSpots": 24,
+     "white": [
+      1,
+      0.95,
+      0.9
+     ]
+    }
+   },
+   {
+    "id": "laser1",
+    "kind": "laser",
+    "over": {
+     "w": 0.05,
+     "fan": 100,
+     "n": 100
+    },
+    "x": 0,
+    "y": 0,
+    "type": {
+     "kind": "laser",
+     "style": "grating",
+     "width": 0.05,
+     "height": 0.047,
+     "depth": 0.133,
+     "beams": 100,
+     "spreadDeg": 100,
+     "dies": "rg",
+     "rotMap": "kinta",
+     "rotMin": 6,
+     "rotMax": 90,
+     "beamMrad": 0.6,
+     "output": 1,
+     "hazeK": 0.5,
+     "zeroK": 4,
+     "apertures": 1,
+     "apSpacing": 0.03,
+     "apSplay": 12,
+     "apTurn": 0,
+     "dotK": 2.6,
+     "dotSize": 0.007,
+     "dotGrow": 0.0015
+    }
+   },
+   {
+    "id": "strobe1",
+    "kind": "strobe",
+    "over": {
+     "w": 0.088,
+     "r": 0.026,
+     "n": 2
+    },
+    "x": 0,
+    "y": 0.096,
+    "type": {
+     "kind": "pixelbar",
+     "output": 1,
+     "white": [
+      1,
+      1,
+      1
+     ],
+     "leds": 2,
+     "span": 0.088,
+     "r": 0.013,
+     "w": 1.188,
+     "strobes": {
+      "n": 2,
+      "xs": [
+       -0.044,
+       0.044
+      ],
+      "y": 0.096,
+      "r": 0.013,
+      "w": 1.188
+     }
+    }
+   },
+   {
+    "id": "strobe2",
+    "kind": "strobe",
+    "over": {
+     "n": 2,
+     "w": 0.214,
+     "r": 0.026
+    },
+    "x": 0,
+    "y": 0.04,
+    "type": {
+     "kind": "pixelbar",
+     "output": 1,
+     "white": [
+      1,
+      1,
+      1
+     ],
+     "leds": 2,
+     "span": 0.214,
+     "r": 0.013,
+     "w": 1.188,
+     "strobes": {
+      "n": 2,
+      "xs": [
+       -0.107,
+       0.107
+      ],
+      "y": 0.04,
+      "r": 0.013,
+      "w": 1.188
+     }
+    }
+   },
+   {
+    "id": "strobe3",
+    "kind": "strobe",
+    "over": {
+     "n": 2,
+     "w": 0.214,
+     "r": 0.026
+    },
+    "x": 0,
+    "y": -0.04,
+    "type": {
+     "kind": "pixelbar",
+     "output": 1,
+     "white": [
+      1,
+      1,
+      1
+     ],
+     "leds": 2,
+     "span": 0.214,
+     "r": 0.013,
+     "w": 1.188,
+     "strobes": {
+      "n": 2,
+      "xs": [
+       -0.107,
+       0.107
+      ],
+      "y": -0.04,
+      "r": 0.013,
+      "w": 1.188
+     }
+    }
+   },
+   {
+    "id": "strobe4",
+    "kind": "strobe",
+    "over": {
+     "n": 2,
+     "w": 0.088,
+     "r": 0.026
+    },
+    "x": 0,
+    "y": -0.096,
+    "type": {
+     "kind": "pixelbar",
+     "output": 1,
+     "white": [
+      1,
+      1,
+      1
+     ],
+     "leds": 2,
+     "span": 0.088,
+     "r": 0.013,
+     "w": 1.188,
+     "strobes": {
+      "n": 2,
+      "xs": [
+       -0.044,
+       0.044
+      ],
+      "y": -0.096,
+      "r": 0.013,
+      "w": 1.188
+     }
+    }
+   }
+  ]
+ },
+ "assets": [],
+ "schema": 1,
+ "id": "hazebox-library.adj-stinger-ii",
+ "key": "hazebox-library.adj-stinger-ii",
+ "version": 1,
+ "author": "Hazebox Library"
+}

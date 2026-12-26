@@ -1,0 +1,256 @@
+{
+ "type": "fixture",
+ "family": "multitilt",
+ "name": "Chauvet DJ COLORband PiX-M ILS",
+ "description": "For the 36-channel mode. Built from the maker's manual; brightness is an estimate.",
+ "tags": [
+  "36 channel",
+  "made",
+  "multitilt"
+ ],
+ "def": {
+  "label": "Chauvet DJ COLORband PiX-M ILS",
+  "kind": "multitilt",
+  "width": 0.785,
+  "depth": 0.11,
+  "height": 0.13,
+  "baseH": 0,
+  "groups": 1,
+  "perGroup": 10,
+  "barFill": 0.98,
+  "barH": 0.04,
+  "barD": 0.06,
+  "ends": "caps",
+  "capW": 0.04,
+  "bodyBox": 1,
+  "barZ": 0.02,
+  "lensRing": 1,
+  "fanDeg": 0,
+  "splayDeg": 0,
+  "tiltRange": 270,
+  "tiltSpeed": 220,
+  "pan": 0,
+  "panRange": 540,
+  "panSpeed": 270,
+  "beamAngle": 15,
+  "zoomMin": 0,
+  "zoomMax": 0,
+  "lensR": 0.017,
+  "output": 0.7,
+  "hazeK": 2.2,
+  "maxSpots": 10,
+  "white": [
+   1,
+   0.95,
+   0.92
+  ],
+  "maker": {
+   "v": 1,
+   "body": "tiltbar",
+   "over": {
+    "len": 0.785,
+    "per": 10,
+    "beam": 15,
+    "tilt": 270,
+    "output": 0.7
+   },
+   "mode": "36 channel",
+   "channels": [
+    {
+     "name": "Red 1",
+     "fn": "red",
+     "cell": 1
+    },
+    {
+     "name": "Green 1",
+     "fn": "green",
+     "cell": 1
+    },
+    {
+     "name": "Blue 1",
+     "fn": "blue",
+     "cell": 1
+    },
+    {
+     "name": "Red 2",
+     "fn": "red",
+     "cell": 2
+    },
+    {
+     "name": "Green 2",
+     "fn": "green",
+     "cell": 2
+    },
+    {
+     "name": "Blue 2",
+     "fn": "blue",
+     "cell": 2
+    },
+    {
+     "name": "Red 3",
+     "fn": "red",
+     "cell": 3
+    },
+    {
+     "name": "Green 3",
+     "fn": "green",
+     "cell": 3
+    },
+    {
+     "name": "Blue 3",
+     "fn": "blue",
+     "cell": 3
+    },
+    {
+     "name": "Red 4",
+     "fn": "red",
+     "cell": 4
+    },
+    {
+     "name": "Green 4",
+     "fn": "green",
+     "cell": 4
+    },
+    {
+     "name": "Blue 4",
+     "fn": "blue",
+     "cell": 4
+    },
+    {
+     "name": "Red 5",
+     "fn": "red",
+     "cell": 5
+    },
+    {
+     "name": "Green 5",
+     "fn": "green",
+     "cell": 5
+    },
+    {
+     "name": "Blue 5",
+     "fn": "blue",
+     "cell": 5
+    },
+    {
+     "name": "Red 6",
+     "fn": "red",
+     "cell": 6
+    },
+    {
+     "name": "Green 6",
+     "fn": "green",
+     "cell": 6
+    },
+    {
+     "name": "Blue 6",
+     "fn": "blue",
+     "cell": 6
+    },
+    {
+     "name": "Red 7",
+     "fn": "red",
+     "cell": 7
+    },
+    {
+     "name": "Green 7",
+     "fn": "green",
+     "cell": 7
+    },
+    {
+     "name": "Blue 7",
+     "fn": "blue",
+     "cell": 7
+    },
+    {
+     "name": "Red 8",
+     "fn": "red",
+     "cell": 8
+    },
+    {
+     "name": "Green 8",
+     "fn": "green",
+     "cell": 8
+    },
+    {
+     "name": "Blue 8",
+     "fn": "blue",
+     "cell": 8
+    },
+    {
+     "name": "Red 9",
+     "fn": "red",
+     "cell": 9
+    },
+    {
+     "name": "Green 9",
+     "fn": "green",
+     "cell": 9
+    },
+    {
+     "name": "Blue 9",
+     "fn": "blue",
+     "cell": 9
+    },
+    {
+     "name": "Red 10",
+     "fn": "red",
+     "cell": 10
+    },
+    {
+     "name": "Green 10",
+     "fn": "green",
+     "cell": 10
+    },
+    {
+     "name": "Blue 10",
+     "fn": "blue",
+     "cell": 10
+    },
+    {
+     "name": "Strobe / program speed",
+     "fn": "strobe",
+     "ranges": [
+      {
+       "lo": 0,
+       "hi": 15,
+       "do": "none"
+      },
+      {
+       "lo": 16,
+       "hi": 255,
+       "do": "strobe",
+       "a": 1,
+       "b": 20
+      }
+     ]
+    },
+    {
+     "name": "Programs",
+     "fn": "program"
+    },
+    {
+     "name": "Dimmer",
+     "fn": "dimmer"
+    },
+    {
+     "name": "Tilt",
+     "fn": "tilt"
+    },
+    {
+     "name": "Tilt speed",
+     "fn": "speed"
+    },
+    {
+     "name": "Dimmer speed",
+     "fn": "none"
+    }
+   ]
+  }
+ },
+ "assets": [],
+ "schema": 1,
+ "id": "hazebox-library.chauvet-dj-colorband-pix-m-ils",
+ "key": "hazebox-library.chauvet-dj-colorband-pix-m-ils",
+ "version": 1,
+ "author": "Hazebox Library"
+}

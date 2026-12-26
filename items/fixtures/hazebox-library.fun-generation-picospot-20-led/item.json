@@ -1,0 +1,855 @@
+{
+ "type": "fixture",
+ "family": "spot",
+ "name": "Fun Generation PicoSpot 20 LED",
+ "description": "For the 11-channel mode. Built from the maker's manual; brightness is an estimate, gobos are the closest stock patterns.",
+ "tags": [
+  "11 channel",
+  "made",
+  "mover"
+ ],
+ "def": {
+  "label": "Fun Generation PicoSpot 20 LED",
+  "kind": "mover",
+  "panRange": 540,
+  "tiltRange": 200,
+  "beamAngle": 13,
+  "reducerAngle": 13,
+  "goboAngle": 13,
+  "prismAngle": 27.857,
+  "prismFacets": 0,
+  "panSpeed": 270,
+  "tiltSpeed": 180,
+  "wheelTime": {
+   "colour": 0.2,
+   "gobo": 0.25
+  },
+  "baseW": 0.15,
+  "baseH": 0.08,
+  "yokeH": 0.17,
+  "headL": 0.16,
+  "headD": 0.12,
+  "lens": 0.075,
+  "output": 0.3,
+  "goboShapes": [
+   "open",
+   "burst",
+   "swirl",
+   "dotring",
+   "triangle",
+   "flower8",
+   "squares",
+   "star5r",
+   "burst",
+   "swirl",
+   "dotring",
+   "triangle",
+   "flower8",
+   "squares",
+   "star5r"
+  ],
+  "frostAngle": 24.143,
+  "shape": {
+   "v": 1,
+   "parts": [
+    {
+     "kind": "box",
+     "on": "base",
+     "size": [
+      0.162,
+      0.058,
+      0.15
+     ],
+     "round": 0.01,
+     "at": [
+      0,
+      0.041,
+      0
+     ],
+     "color": "#1c1d20",
+     "name": "base"
+    },
+    {
+     "kind": "box",
+     "on": "base",
+     "size": [
+      0.15714,
+      0.006,
+      0.144
+     ],
+     "round": 0.003,
+     "at": [
+      0,
+      0.07200000000000001,
+      0
+     ],
+     "color": "#232428",
+     "name": "base lid"
+    },
+    {
+     "kind": "cylinder",
+     "on": "base",
+     "d": 0.018,
+     "h": 0.012,
+     "at": [
+      0.056,
+      0.006,
+      0.053
+     ],
+     "color": "#0c0c0e",
+     "finish": "rubber",
+     "mirror": "xz",
+     "name": "feet"
+    },
+    {
+     "kind": "box",
+     "on": "base",
+     "size": [
+      0.038,
+      0.020999999999999998,
+      0.002
+     ],
+     "at": [
+      -0.002,
+      0.041,
+      0.07579999999999999
+     ],
+     "turn": [
+      0,
+      0,
+      0
+     ],
+     "color": "#08090a",
+     "finish": "gloss",
+     "name": "display frame"
+    },
+    {
+     "kind": "box",
+     "on": "base",
+     "size": [
+      0.028,
+      0.011,
+      0.002
+     ],
+     "at": [
+      -0.002,
+      0.041,
+      0.0766
+     ],
+     "turn": [
+      0,
+      0,
+      0
+     ],
+     "color": "#b8d4ff",
+     "finish": "screen",
+     "name": "display"
+    },
+    {
+     "kind": "cylinder",
+     "on": "base",
+     "d": 0.007,
+     "h": 0.003,
+     "at": [
+      -0.018,
+      0.022,
+      0.0757
+     ],
+     "turn": [
+      90,
+      0,
+      0
+     ],
+     "color": "#6b6e74",
+     "repeat": {
+      "n": 4,
+      "step": [
+       0.01,
+       0,
+       0
+      ]
+     },
+     "name": "buttons"
+    },
+    {
+     "kind": "sockets",
+     "on": "base",
+     "h": 0.043500000000000004,
+     "w": 0.12960000000000002,
+     "face": "back",
+     "display": false,
+     "at": [
+      0,
+      0.041,
+      -0.0755
+     ],
+     "turn": [
+      0,
+      0,
+      0
+     ],
+     "name": "sockets"
+    },
+    {
+     "kind": "cylinder",
+     "on": "yoke",
+     "d": 0.0825,
+     "h": 0.015999999999999997,
+     "at": [
+      0,
+      0.072,
+      0
+     ],
+     "color": "#141517",
+     "finish": "matt",
+     "name": "turntable"
+    },
+    {
+     "kind": "plate",
+     "on": "yoke",
+     "thick": 0.06659999999999999,
+     "round": 0.004,
+     "outline": [
+      [
+       -0.065,
+       0.074
+      ],
+      [
+       0.065,
+       0.074
+      ],
+      [
+       0.078,
+       0.088
+      ],
+      [
+       0.078,
+       0.114
+      ],
+      [
+       0.053000000000000005,
+       0.114
+      ],
+      [
+       0.03900000000000001,
+       0.096
+      ],
+      [
+       -0.03900000000000001,
+       0.096
+      ],
+      [
+       -0.053000000000000005,
+       0.114
+      ],
+      [
+       -0.078,
+       0.114
+      ],
+      [
+       -0.078,
+       0.088
+      ]
+     ],
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "color": "#1c1d20",
+     "name": "yoke"
+    },
+    {
+     "kind": "plate",
+     "on": "yoke",
+     "thick": 0.026,
+     "round": 0.02,
+     "outline": [
+      [
+       -0.037,
+       0.0866
+      ],
+      [
+       0.037,
+       0.0866
+      ],
+      [
+       0.037,
+       0.176
+      ],
+      [
+       0.006999999999999999,
+       0.206
+      ],
+      [
+       -0.006999999999999999,
+       0.206
+      ],
+      [
+       -0.037,
+       0.176
+      ]
+     ],
+     "at": [
+      0.066,
+      0,
+      0
+     ],
+     "turn": [
+      0,
+      90,
+      0
+     ],
+     "color": "#1c1d20",
+     "mirror": "x",
+     "name": "arms"
+    },
+    {
+     "kind": "cylinder",
+     "on": "yoke",
+     "d": 0.008,
+     "h": 0.002,
+     "at": [
+      0.04100000000000001,
+      0.096,
+      0.0343
+     ],
+     "turn": [
+      90,
+      0,
+      0
+     ],
+     "color": "#4b4d52",
+     "finish": "metal",
+     "mirror": "xz",
+     "name": "screws"
+    },
+    {
+     "kind": "cylinder",
+     "on": "yoke",
+     "d": 0.045,
+     "h": 0.002,
+     "at": [
+      0.08,
+      0.165,
+      0
+     ],
+     "turn": [
+      0,
+      0,
+      90
+     ],
+     "color": "#0a0a0b",
+     "finish": "gloss",
+     "mirror": "x",
+     "name": "badges"
+    },
+    {
+     "kind": "lathe",
+     "on": "head",
+     "points": [
+      [
+       0,
+       0.12
+      ],
+      [
+       0.03,
+       0.12
+      ],
+      [
+       0.044,
+       0.13
+      ],
+      [
+       0.05,
+       0.15
+      ],
+      [
+       0.051,
+       0.18
+      ],
+      [
+       0.046,
+       0.205
+      ],
+      [
+       0.04,
+       0.222
+      ],
+      [
+       0.039,
+       0.224
+      ]
+     ],
+     "color": "#1c1d20",
+     "name": "head"
+    },
+    {
+     "kind": "box",
+     "on": "head",
+     "size": [
+      0.052,
+      0.02,
+      0.0016
+     ],
+     "at": [
+      0,
+      0.117,
+      -0.022
+     ],
+     "color": "#17181a",
+     "finish": "metal",
+     "repeat": {
+      "n": 14,
+      "step": [
+       0,
+       0,
+       0.0034
+      ]
+     },
+     "name": "heat sink"
+    },
+    {
+     "kind": "lathe",
+     "on": "head",
+     "points": [
+      [
+       0.039,
+       0.22
+      ],
+      [
+       0.039,
+       0.24
+      ],
+      [
+       0.036,
+       0.242
+      ],
+      [
+       0.031,
+       0.242
+      ],
+      [
+       0.028,
+       0.236
+      ]
+     ],
+     "color": "#232428",
+     "name": "nose"
+    },
+    {
+     "kind": "box",
+     "on": "head",
+     "size": [
+      0.003,
+      0.014,
+      0.004
+     ],
+     "at": [
+      0.0398,
+      0.231,
+      0
+     ],
+     "color": "#131416",
+     "finish": "rubber",
+     "around": 40,
+     "name": "focus ring grips"
+    }
+   ],
+   "pivot": 0.172,
+   "lens": {
+    "y": 0.236,
+    "d": 0.054
+   }
+  },
+  "drawn": 1,
+  "optic": 0.054,
+  "maker": {
+   "v": 1,
+   "body": "spot",
+   "over": {
+    "zmin": 13,
+    "zmax": 13,
+    "facets": 0,
+    "pan": 540,
+    "tilt": 200,
+    "output": 0.3
+   },
+   "mode": "11 channel",
+   "channels": [
+    {
+     "name": "Pan",
+     "fn": "pan"
+    },
+    {
+     "name": "Tilt",
+     "fn": "tilt"
+    },
+    {
+     "name": "Pan fine",
+     "fn": "pan",
+     "fine": true
+    },
+    {
+     "name": "Tilt fine",
+     "fn": "tilt",
+     "fine": true
+    },
+    {
+     "name": "Pan / tilt speed",
+     "fn": "speed"
+    },
+    {
+     "name": "Color wheel",
+     "fn": "wheel",
+     "ranges": [
+      {
+       "lo": 0,
+       "hi": 10,
+       "do": "colour",
+       "rgb": [
+        1,
+        1,
+        1
+       ],
+       "name": "White"
+      },
+      {
+       "lo": 11,
+       "hi": 21,
+       "do": "colour",
+       "rgb": [
+        1,
+        0,
+        0
+       ],
+       "name": "Red"
+      },
+      {
+       "lo": 22,
+       "hi": 32,
+       "do": "colour",
+       "rgb": [
+        1,
+        0.45,
+        0
+       ],
+       "name": "Orange"
+      },
+      {
+       "lo": 33,
+       "hi": 43,
+       "do": "colour",
+       "rgb": [
+        1,
+        0.9,
+        0
+       ],
+       "name": "Yellow"
+      },
+      {
+       "lo": 44,
+       "hi": 54,
+       "do": "colour",
+       "rgb": [
+        0,
+        1,
+        0.1
+       ],
+       "name": "Green"
+      },
+      {
+       "lo": 55,
+       "hi": 65,
+       "do": "colour",
+       "rgb": [
+        0,
+        0.1,
+        1
+       ],
+       "name": "Blue"
+      },
+      {
+       "lo": 66,
+       "hi": 76,
+       "do": "colour",
+       "rgb": [
+        0,
+        0.9,
+        1
+       ],
+       "name": "Cyan"
+      },
+      {
+       "lo": 77,
+       "hi": 87,
+       "do": "colour",
+       "rgb": [
+        0.55,
+        0,
+        1
+       ],
+       "name": "Purple"
+      },
+      {
+       "lo": 88,
+       "hi": 98,
+       "do": "colour",
+       "rgb": [
+        1,
+        0.5,
+        0.5
+       ],
+       "name": "White / red"
+      },
+      {
+       "lo": 99,
+       "hi": 109,
+       "do": "colour",
+       "rgb": [
+        1,
+        0.23,
+        0
+       ],
+       "name": "Red / orange"
+      },
+      {
+       "lo": 110,
+       "hi": 120,
+       "do": "colour",
+       "rgb": [
+        1,
+        0.68,
+        0
+       ],
+       "name": "Orange / yellow"
+      },
+      {
+       "lo": 121,
+       "hi": 131,
+       "do": "colour",
+       "rgb": [
+        0.5,
+        0.95,
+        0.05
+       ],
+       "name": "Yellow / green"
+      },
+      {
+       "lo": 132,
+       "hi": 142,
+       "do": "colour",
+       "rgb": [
+        0,
+        0.55,
+        0.55
+       ],
+       "name": "Green / blue"
+      },
+      {
+       "lo": 143,
+       "hi": 153,
+       "do": "colour",
+       "rgb": [
+        0,
+        0.5,
+        1
+       ],
+       "name": "Blue / cyan"
+      },
+      {
+       "lo": 154,
+       "hi": 164,
+       "do": "colour",
+       "rgb": [
+        0.28,
+        0.45,
+        1
+       ],
+       "name": "Cyan / purple"
+      },
+      {
+       "lo": 165,
+       "hi": 175,
+       "do": "colour",
+       "rgb": [
+        0.78,
+        0.5,
+        1
+       ],
+       "name": "Purple / white"
+      },
+      {
+       "lo": 176,
+       "hi": 255,
+       "do": "spin",
+       "a": 0.1,
+       "b": 1
+      }
+     ]
+    },
+    {
+     "name": "Gobo wheel",
+     "fn": "gobo",
+     "ranges": [
+      {
+       "lo": 0,
+       "hi": 15,
+       "do": "gobo",
+       "shape": "open",
+       "name": "Open"
+      },
+      {
+       "lo": 16,
+       "hi": 31,
+       "do": "gobo",
+       "shape": "burst",
+       "name": "Gobo 1"
+      },
+      {
+       "lo": 32,
+       "hi": 46,
+       "do": "gobo",
+       "shape": "swirl",
+       "name": "Gobo 2"
+      },
+      {
+       "lo": 47,
+       "hi": 62,
+       "do": "gobo",
+       "shape": "dotring",
+       "name": "Gobo 3"
+      },
+      {
+       "lo": 63,
+       "hi": 78,
+       "do": "gobo",
+       "shape": "triangle",
+       "name": "Gobo 4"
+      },
+      {
+       "lo": 79,
+       "hi": 93,
+       "do": "gobo",
+       "shape": "flower8",
+       "name": "Gobo 5"
+      },
+      {
+       "lo": 94,
+       "hi": 109,
+       "do": "gobo",
+       "shape": "squares",
+       "name": "Gobo 6"
+      },
+      {
+       "lo": 110,
+       "hi": 124,
+       "do": "gobo",
+       "shape": "star5r",
+       "name": "Gobo 7"
+      },
+      {
+       "lo": 125,
+       "hi": 140,
+       "do": "gobo",
+       "shape": "burst",
+       "name": "Gobo 1 shake",
+       "shake": 1
+      },
+      {
+       "lo": 141,
+       "hi": 156,
+       "do": "gobo",
+       "shape": "swirl",
+       "name": "Gobo 2 shake",
+       "shake": 1
+      },
+      {
+       "lo": 157,
+       "hi": 171,
+       "do": "gobo",
+       "shape": "dotring",
+       "name": "Gobo 3 shake",
+       "shake": 1
+      },
+      {
+       "lo": 172,
+       "hi": 187,
+       "do": "gobo",
+       "shape": "triangle",
+       "name": "Gobo 4 shake",
+       "shake": 1
+      },
+      {
+       "lo": 188,
+       "hi": 203,
+       "do": "gobo",
+       "shape": "flower8",
+       "name": "Gobo 5 shake",
+       "shake": 1
+      },
+      {
+       "lo": 204,
+       "hi": 218,
+       "do": "gobo",
+       "shape": "squares",
+       "name": "Gobo 6 shake",
+       "shake": 1
+      },
+      {
+       "lo": 219,
+       "hi": 249,
+       "do": "gobo",
+       "shape": "star5r",
+       "name": "Gobo 7 shake",
+       "shake": 1
+      },
+      {
+       "lo": 250,
+       "hi": 255,
+       "do": "spin",
+       "a": 0.3,
+       "b": 0.3
+      }
+     ]
+    },
+    {
+     "name": "Dimmer",
+     "fn": "dimmer"
+    },
+    {
+     "name": "Strobe",
+     "fn": "strobe",
+     "ranges": [
+      {
+       "lo": 0,
+       "hi": 9,
+       "do": "open"
+      },
+      {
+       "lo": 10,
+       "hi": 255,
+       "do": "strobe",
+       "a": 1,
+       "b": 25
+      }
+     ]
+    },
+    {
+     "name": "Programs",
+     "fn": "program"
+    },
+    {
+     "name": "Program speed",
+     "fn": "program"
+    }
+   ]
+  }
+ },
+ "assets": [],
+ "schema": 1,
+ "id": "hazebox-library.fun-generation-picospot-20-led",
+ "key": "hazebox-library.fun-generation-picospot-20-led",
+ "version": 1,
+ "author": "Hazebox Library"
+}

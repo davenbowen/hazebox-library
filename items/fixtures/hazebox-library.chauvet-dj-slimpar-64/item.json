@@ -1,0 +1,584 @@
+{
+ "type": "fixture",
+ "family": "par",
+ "name": "Chauvet DJ SlimPAR 64",
+ "description": "For the 7-channel mode. Built from the maker's manual; brightness is an estimate.",
+ "tags": [
+  "7 channel",
+  "made",
+  "par"
+ ],
+ "def": {
+  "label": "Chauvet DJ SlimPAR 64",
+  "kind": "par",
+  "beamAngle": 14,
+  "fieldAngle": 28.824,
+  "bodyD": 0.22,
+  "bodyL": 0.08,
+  "leds": 60,
+  "drawn": 1,
+  "square": true,
+  "white": [
+   1,
+   0.8,
+   0.55
+  ],
+  "output": 0.8,
+  "shape": {
+   "v": 1,
+   "parts": [
+    {
+     "kind": "bracket",
+     "on": "yoke",
+     "h": 0.1665,
+     "thick": 0.003,
+     "gap": 0.224,
+     "depth": 0.028,
+     "at": [
+      0,
+      0,
+      -0.012893796958227722
+     ],
+     "turn": [
+      4.441444664774411,
+      0,
+      0
+     ],
+     "color": "#1c1d20",
+     "name": "hanging bracket"
+    },
+    {
+     "kind": "bracket",
+     "on": "yoke",
+     "h": 0.1665,
+     "thick": 0.003,
+     "gap": 0.23120000000000002,
+     "depth": 0.028,
+     "at": [
+      0,
+      0,
+      0.012893796958227722
+     ],
+     "turn": [
+      -4.441444664774411,
+      0,
+      0
+     ],
+     "color": "#1c1d20",
+     "name": "floor bracket"
+    },
+    {
+     "kind": "lathe",
+     "on": "head",
+     "points": [
+      [
+       0,
+       0.133
+      ],
+      [
+       0.097,
+       0.133
+      ],
+      [
+       0.104,
+       0.138
+      ],
+      [
+       0.109,
+       0.15
+      ],
+      [
+       0.109,
+       0.186
+      ],
+      [
+       0.107,
+       0.191
+      ],
+      [
+       0.092,
+       0.191
+      ],
+      [
+       0.0905,
+       0.186
+      ]
+     ],
+     "color": "#1c1d20",
+     "name": "housing"
+    },
+    {
+     "kind": "cylinder",
+     "on": "head",
+     "d": 0.006,
+     "h": 0.002,
+     "at": [
+      0.102,
+      0.1918,
+      0
+     ],
+     "color": "#5a5c61",
+     "finish": "metal",
+     "around": 4,
+     "name": "front screws"
+    },
+    {
+     "kind": "cylinder",
+     "on": "yoke",
+     "d": 0.03,
+     "h": 0.018,
+     "sides": 10,
+     "at": [
+      0.128,
+      0.165,
+      0
+     ],
+     "turn": [
+      0,
+      0,
+      90
+     ],
+     "color": "#0c0c0e",
+     "finish": "rubber",
+     "mirror": "x",
+     "name": "knobs"
+    },
+    {
+     "kind": "sockets",
+     "on": "head",
+     "h": 0.075,
+     "w": 0.13,
+     "face": "down",
+     "at": [
+      0,
+      0.1325,
+      0
+     ],
+     "name": "sockets"
+    },
+    {
+     "kind": "cylinder",
+     "on": "head",
+     "d": 0.0072,
+     "h": 0.003,
+     "sides": 6,
+     "at": [
+      0.0118,
+      0.1905,
+      0
+     ],
+     "color": "#c04a44",
+     "finish": "gloss",
+     "around": 2,
+     "name": "LED ring 1"
+    },
+    {
+     "kind": "cylinder",
+     "on": "head",
+     "d": 0.0072,
+     "h": 0.003,
+     "sides": 6,
+     "at": [
+      0.0059,
+      0.1905,
+      0.0102
+     ],
+     "color": "#4fae55",
+     "finish": "gloss",
+     "around": 2,
+     "name": "LED ring 1"
+    },
+    {
+     "kind": "cylinder",
+     "on": "head",
+     "d": 0.0072,
+     "h": 0.003,
+     "sides": 6,
+     "at": [
+      -0.0059,
+      0.1905,
+      0.0102
+     ],
+     "color": "#4a63c8",
+     "finish": "gloss",
+     "around": 2,
+     "name": "LED ring 1"
+    },
+    {
+     "kind": "cylinder",
+     "on": "head",
+     "d": 0.0072,
+     "h": 0.003,
+     "sides": 6,
+     "at": [
+      0.0236,
+      0.1905,
+      0
+     ],
+     "color": "#c04a44",
+     "finish": "gloss",
+     "around": 4,
+     "name": "LED ring 2"
+    },
+    {
+     "kind": "cylinder",
+     "on": "head",
+     "d": 0.0072,
+     "h": 0.003,
+     "sides": 6,
+     "at": [
+      0.0204,
+      0.1905,
+      0.0118
+     ],
+     "color": "#4fae55",
+     "finish": "gloss",
+     "around": 4,
+     "name": "LED ring 2"
+    },
+    {
+     "kind": "cylinder",
+     "on": "head",
+     "d": 0.0072,
+     "h": 0.003,
+     "sides": 6,
+     "at": [
+      0.0118,
+      0.1905,
+      0.0204
+     ],
+     "color": "#4a63c8",
+     "finish": "gloss",
+     "around": 4,
+     "name": "LED ring 2"
+    },
+    {
+     "kind": "cylinder",
+     "on": "head",
+     "d": 0.0072,
+     "h": 0.003,
+     "sides": 6,
+     "at": [
+      0.0354,
+      0.1905,
+      0
+     ],
+     "color": "#c04a44",
+     "finish": "gloss",
+     "around": 6,
+     "name": "LED ring 3"
+    },
+    {
+     "kind": "cylinder",
+     "on": "head",
+     "d": 0.0072,
+     "h": 0.003,
+     "sides": 6,
+     "at": [
+      0.0333,
+      0.1905,
+      0.0121
+     ],
+     "color": "#4fae55",
+     "finish": "gloss",
+     "around": 6,
+     "name": "LED ring 3"
+    },
+    {
+     "kind": "cylinder",
+     "on": "head",
+     "d": 0.0072,
+     "h": 0.003,
+     "sides": 6,
+     "at": [
+      0.0271,
+      0.1905,
+      0.0228
+     ],
+     "color": "#4a63c8",
+     "finish": "gloss",
+     "around": 6,
+     "name": "LED ring 3"
+    },
+    {
+     "kind": "cylinder",
+     "on": "head",
+     "d": 0.0072,
+     "h": 0.003,
+     "sides": 6,
+     "at": [
+      0.0472,
+      0.1905,
+      0
+     ],
+     "color": "#c04a44",
+     "finish": "gloss",
+     "around": 8,
+     "name": "LED ring 4"
+    },
+    {
+     "kind": "cylinder",
+     "on": "head",
+     "d": 0.0072,
+     "h": 0.003,
+     "sides": 6,
+     "at": [
+      0.0456,
+      0.1905,
+      0.0122
+     ],
+     "color": "#4fae55",
+     "finish": "gloss",
+     "around": 8,
+     "name": "LED ring 4"
+    },
+    {
+     "kind": "cylinder",
+     "on": "head",
+     "d": 0.0072,
+     "h": 0.003,
+     "sides": 6,
+     "at": [
+      0.0409,
+      0.1905,
+      0.0236
+     ],
+     "color": "#4a63c8",
+     "finish": "gloss",
+     "around": 8,
+     "name": "LED ring 4"
+    },
+    {
+     "kind": "cylinder",
+     "on": "head",
+     "d": 0.0072,
+     "h": 0.003,
+     "sides": 6,
+     "at": [
+      0.059,
+      0.1905,
+      0
+     ],
+     "color": "#c04a44",
+     "finish": "gloss",
+     "around": 10,
+     "name": "LED ring 5"
+    },
+    {
+     "kind": "cylinder",
+     "on": "head",
+     "d": 0.0072,
+     "h": 0.003,
+     "sides": 6,
+     "at": [
+      0.0577,
+      0.1905,
+      0.0123
+     ],
+     "color": "#4fae55",
+     "finish": "gloss",
+     "around": 10,
+     "name": "LED ring 5"
+    },
+    {
+     "kind": "cylinder",
+     "on": "head",
+     "d": 0.0072,
+     "h": 0.003,
+     "sides": 6,
+     "at": [
+      0.0539,
+      0.1905,
+      0.024
+     ],
+     "color": "#4a63c8",
+     "finish": "gloss",
+     "around": 10,
+     "name": "LED ring 5"
+    },
+    {
+     "kind": "cylinder",
+     "on": "head",
+     "d": 0.0072,
+     "h": 0.003,
+     "sides": 6,
+     "at": [
+      0.0708,
+      0.1905,
+      0
+     ],
+     "color": "#c04a44",
+     "finish": "gloss",
+     "around": 12,
+     "name": "LED ring 6"
+    },
+    {
+     "kind": "cylinder",
+     "on": "head",
+     "d": 0.0072,
+     "h": 0.003,
+     "sides": 6,
+     "at": [
+      0.0697,
+      0.1905,
+      0.0123
+     ],
+     "color": "#4fae55",
+     "finish": "gloss",
+     "around": 12,
+     "name": "LED ring 6"
+    },
+    {
+     "kind": "cylinder",
+     "on": "head",
+     "d": 0.0072,
+     "h": 0.003,
+     "sides": 6,
+     "at": [
+      0.0665,
+      0.1905,
+      0.0242
+     ],
+     "color": "#4a63c8",
+     "finish": "gloss",
+     "around": 12,
+     "name": "LED ring 6"
+    },
+    {
+     "kind": "cylinder",
+     "on": "head",
+     "d": 0.0072,
+     "h": 0.003,
+     "sides": 6,
+     "at": [
+      0.0826,
+      0.1905,
+      0
+     ],
+     "color": "#c04a44",
+     "finish": "gloss",
+     "around": 14,
+     "name": "LED ring 7"
+    },
+    {
+     "kind": "cylinder",
+     "on": "head",
+     "d": 0.0072,
+     "h": 0.003,
+     "sides": 6,
+     "at": [
+      0.0817,
+      0.1905,
+      0.0123
+     ],
+     "color": "#4fae55",
+     "finish": "gloss",
+     "around": 14,
+     "name": "LED ring 7"
+    },
+    {
+     "kind": "cylinder",
+     "on": "head",
+     "d": 0.0072,
+     "h": 0.003,
+     "sides": 6,
+     "at": [
+      0.0789,
+      0.1905,
+      0.0243
+     ],
+     "color": "#4a63c8",
+     "finish": "gloss",
+     "around": 14,
+     "name": "LED ring 7"
+    }
+   ],
+   "pivot": 0.165,
+   "lens": {
+    "y": 0.189,
+    "d": 0.182
+   }
+  },
+  "optic": 0.182,
+  "maker": {
+   "v": 1,
+   "body": "flat",
+   "over": {
+    "leds": 60,
+    "beam": 14,
+    "output": 0.8
+   },
+   "mode": "7 channel",
+   "channels": [
+    {
+     "name": "Red",
+     "fn": "red"
+    },
+    {
+     "name": "Green",
+     "fn": "green"
+    },
+    {
+     "name": "Blue",
+     "fn": "blue"
+    },
+    {
+     "name": "Color macros",
+     "fn": "none"
+    },
+    {
+     "name": "Strobe / speed",
+     "fn": "strobe",
+     "ranges": [
+      {
+       "lo": 0,
+       "hi": 15,
+       "do": "none"
+      },
+      {
+       "lo": 16,
+       "hi": 255,
+       "do": "strobe",
+       "a": 1,
+       "b": 15
+      }
+     ]
+    },
+    {
+     "name": "Mode",
+     "fn": "mixed",
+     "ranges": [
+      {
+       "lo": 0,
+       "hi": 31,
+       "do": "none"
+      },
+      {
+       "lo": 32,
+       "hi": 127,
+       "do": "strobe",
+       "a": 1,
+       "b": 10,
+       "style": "pulse"
+      },
+      {
+       "lo": 128,
+       "hi": 255,
+       "do": "none"
+      }
+     ]
+    },
+    {
+     "name": "Dimmer",
+     "fn": "dimmer"
+    }
+   ]
+  }
+ },
+ "assets": [],
+ "schema": 1,
+ "id": "hazebox-library.chauvet-dj-slimpar-64",
+ "key": "hazebox-library.chauvet-dj-slimpar-64",
+ "version": 1,
+ "author": "Hazebox Library"
+}

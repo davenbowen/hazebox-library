@@ -1,0 +1,661 @@
+{
+ "type": "fixture",
+ "family": "wash",
+ "name": "Varytec Hero Wash 300 FC",
+ "description": "For the 26-channel mode. Built from the maker's manual; brightness is an estimate.",
+ "tags": [
+  "26 channel",
+  "made",
+  "mover"
+ ],
+ "def": {
+  "label": "Varytec Hero Wash 300 FC",
+  "kind": "mover",
+  "wash": true,
+  "layout": "hex",
+  "lenses": 19,
+  "lensD": 0.03220338983050848,
+  "pitch": 0.035423728813559326,
+  "domeH": 0.45,
+  "zoomMin": 6,
+  "zoomMax": 50,
+  "zoomSpeed": 110,
+  "strobeFrom": 255,
+  "strobeMax": 25,
+  "panRange": 540,
+  "tiltRange": 220,
+  "panSpeed": 270,
+  "tiltSpeed": 180,
+  "baseW": 0.31,
+  "baseD": 0.215,
+  "baseH": 0.1,
+  "pivotH": 0.275,
+  "armT": 0.036,
+  "armD": 0.115,
+  "headD": 0.252,
+  "headL": 0.17,
+  "faceD": 0.19,
+  "fins": 0,
+  "white": [
+   0.93,
+   0.95,
+   1
+  ],
+  "output": 1,
+  "maxI": 420,
+  "shape": {
+   "v": 1,
+   "parts": [
+    {
+     "kind": "box",
+     "on": "base",
+     "size": [
+      0.29,
+      0.082,
+      0.2
+     ],
+     "top": [
+      0.27,
+      0.17
+     ],
+     "at": [
+      0,
+      0.059,
+      0
+     ],
+     "color": "#1c1d20",
+     "name": "base"
+    },
+    {
+     "kind": "box",
+     "on": "base",
+     "size": [
+      0.2619,
+      0.006,
+      0.1632
+     ],
+     "round": 0.003,
+     "at": [
+      0,
+      0.10200000000000001,
+      0
+     ],
+     "color": "#232428",
+     "name": "base lid"
+    },
+    {
+     "kind": "cylinder",
+     "on": "base",
+     "d": 0.028,
+     "h": 0.018,
+     "at": [
+      0.12,
+      0.009,
+      0.07800000000000001
+     ],
+     "color": "#0c0c0e",
+     "finish": "rubber",
+     "mirror": "xz",
+     "name": "feet"
+    },
+    {
+     "kind": "box",
+     "on": "base",
+     "size": [
+      0.054,
+      0.042,
+      0.002
+     ],
+     "at": [
+      -0.012,
+      0.059,
+      0.0933
+     ],
+     "turn": [
+      -10.366322603450492,
+      0,
+      0
+     ],
+     "color": "#08090a",
+     "finish": "gloss",
+     "name": "display frame"
+    },
+    {
+     "kind": "box",
+     "on": "base",
+     "size": [
+      0.044,
+      0.032,
+      0.002
+     ],
+     "at": [
+      -0.012,
+      0.059,
+      0.0941
+     ],
+     "turn": [
+      -10.366322603450492,
+      0,
+      0
+     ],
+     "color": "#a9c4e8",
+     "finish": "screen",
+     "name": "display"
+    },
+    {
+     "kind": "sockets",
+     "on": "base",
+     "h": 0.0615,
+     "w": 0.23199999999999998,
+     "face": "back",
+     "display": false,
+     "at": [
+      0,
+      0.059,
+      -0.093
+     ],
+     "turn": [
+      -10.366322603450492,
+      0,
+      0
+     ],
+     "name": "sockets"
+    },
+    {
+     "kind": "cylinder",
+     "on": "yoke",
+     "d": 0.11000000000000001,
+     "h": 0.03199999999999999,
+     "at": [
+      0,
+      0.10999999999999999,
+      0
+     ],
+     "color": "#141517",
+     "finish": "matt",
+     "name": "turntable"
+    },
+    {
+     "kind": "plate",
+     "on": "yoke",
+     "thick": 0.10350000000000001,
+     "round": 0.004,
+     "outline": [
+      [
+       -0.143,
+       0.12
+      ],
+      [
+       0.143,
+       0.12
+      ],
+      [
+       0.154,
+       0.132
+      ],
+      [
+       0.154,
+       0.201
+      ],
+      [
+       0.11499999999999999,
+       0.201
+      ],
+      [
+       0.06999999999999999,
+       0.152
+      ],
+      [
+       -0.06999999999999999,
+       0.152
+      ],
+      [
+       -0.11499999999999999,
+       0.201
+      ],
+      [
+       -0.154,
+       0.201
+      ],
+      [
+       -0.154,
+       0.132
+      ]
+     ],
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "color": "#1c1d20",
+     "name": "yoke"
+    },
+    {
+     "kind": "plate",
+     "on": "yoke",
+     "thick": 0.04,
+     "round": 0.012,
+     "outline": [
+      [
+       -0.0575,
+       0.1308
+      ],
+      [
+       0.0575,
+       0.1308
+      ],
+      [
+       0.05,
+       0.314
+      ],
+      [
+       0.022000000000000002,
+       0.342
+      ],
+      [
+       -0.022000000000000002,
+       0.342
+      ],
+      [
+       -0.05,
+       0.314
+      ]
+     ],
+     "at": [
+      0.135,
+      0,
+      0
+     ],
+     "turn": [
+      0,
+      90,
+      0
+     ],
+     "color": "#1c1d20",
+     "mirror": "x",
+     "name": "arms"
+    },
+    {
+     "kind": "plate",
+     "on": "yoke",
+     "thick": 0.004,
+     "round": 0.008,
+     "outline": [
+      [
+       -0.0414,
+       0.16999999999999998
+      ],
+      [
+       0.0414,
+       0.16999999999999998
+      ],
+      [
+       0.036,
+       0.30700000000000005
+      ],
+      [
+       -0.036,
+       0.30700000000000005
+      ]
+     ],
+     "at": [
+      0.1565,
+      0,
+      0
+     ],
+     "turn": [
+      0,
+      90,
+      0
+     ],
+     "color": "#232428",
+     "finish": "satin",
+     "mirror": "x",
+     "name": "arm covers"
+    },
+    {
+     "kind": "cylinder",
+     "on": "yoke",
+     "d": 0.008,
+     "h": 0.002,
+     "at": [
+      0.103,
+      0.142,
+      0.052750000000000005
+     ],
+     "turn": [
+      90,
+      0,
+      0
+     ],
+     "color": "#4b4d52",
+     "finish": "metal",
+     "mirror": "xz",
+     "name": "screws"
+    },
+    {
+     "kind": "lathe",
+     "on": "head",
+     "points": [
+      [
+       0.1,
+       0.262
+      ],
+      [
+       0.107,
+       0.27
+      ],
+      [
+       0.108,
+       0.385
+      ],
+      [
+       0.106,
+       0.39
+      ],
+      [
+       0.0985,
+       0.39
+      ],
+      [
+       0.0965,
+       0.38
+      ]
+     ],
+     "color": "#1c1d20",
+     "name": "drum"
+    },
+    {
+     "kind": "box",
+     "on": "head",
+     "size": [
+      0.003,
+      0.1,
+      0.012
+     ],
+     "at": [
+      0.1075,
+      0.325,
+      0
+     ],
+     "color": "#232428",
+     "around": 18,
+     "name": "drum ribs"
+    },
+    {
+     "kind": "cylinder",
+     "on": "head",
+     "d": 0.13,
+     "h": 0.068,
+     "top": 0.17,
+     "at": [
+      0,
+      0.232,
+      0
+     ],
+     "color": "#141517",
+     "name": "heat sink core"
+    },
+    {
+     "kind": "box",
+     "on": "head",
+     "size": [
+      0.036,
+      0.07,
+      0.0035
+     ],
+     "at": [
+      0.083,
+      0.235,
+      0
+     ],
+     "color": "#17181b",
+     "around": 36,
+     "name": "heat sink fins"
+    },
+    {
+     "kind": "cylinder",
+     "on": "head",
+     "d": 0.135,
+     "h": 0.014,
+     "top": 0.15,
+     "at": [
+      0,
+      0.197,
+      0
+     ],
+     "color": "#1c1d20",
+     "name": "back cap"
+    },
+    {
+     "kind": "fan",
+     "on": "head",
+     "d": 0.068,
+     "face": "down",
+     "at": [
+      0,
+      0.1895,
+      0
+     ],
+     "name": "back fan"
+    },
+    {
+     "kind": "cylinder",
+     "on": "head",
+     "d": 0.05,
+     "h": 0.03,
+     "at": [
+      0.108,
+      0.287,
+      0
+     ],
+     "turn": [
+      0,
+      0,
+      90
+     ],
+     "color": "#141517",
+     "mirror": "x",
+     "name": "pivot arms"
+    },
+    {
+     "kind": "box",
+     "on": "head",
+     "size": [
+      0.008,
+      0.006,
+      0.016
+     ],
+     "at": [
+      0.104,
+      0.391,
+      0
+     ],
+     "color": "#0c0c0e",
+     "around": 6,
+     "name": "rim clips"
+    }
+   ],
+   "pivot": 0.287,
+   "lens": {
+    "y": 0.383,
+    "d": 0.19
+   }
+  },
+  "drawn": 1,
+  "maker": {
+   "v": 1,
+   "body": "wash",
+   "over": {
+    "lenses": 19,
+    "zmin": 6,
+    "zmax": 50,
+    "pan": 540,
+    "tilt": 220,
+    "output": 1
+   },
+   "mode": "26 channel",
+   "channels": [
+    {
+     "name": "Pan",
+     "fn": "pan"
+    },
+    {
+     "name": "Pan fine",
+     "fn": "pan",
+     "fine": true
+    },
+    {
+     "name": "Tilt",
+     "fn": "tilt"
+    },
+    {
+     "name": "Tilt fine",
+     "fn": "tilt",
+     "fine": true
+    },
+    {
+     "name": "Pan / tilt speed",
+     "fn": "speed"
+    },
+    {
+     "name": "Zoom",
+     "fn": "zoom"
+    },
+    {
+     "name": "Dimmer",
+     "fn": "dimmer"
+    },
+    {
+     "name": "Shutter / strobe",
+     "fn": "strobe",
+     "ranges": [
+      {
+       "lo": 0,
+       "hi": 10,
+       "do": "closed"
+      },
+      {
+       "lo": 11,
+       "hi": 140,
+       "do": "strobe",
+       "a": 1,
+       "b": 10,
+       "style": "pulse"
+      },
+      {
+       "lo": 141,
+       "hi": 200,
+       "do": "strobe",
+       "a": 1,
+       "b": 10,
+       "style": "pulse"
+      },
+      {
+       "lo": 201,
+       "hi": 250,
+       "do": "strobe",
+       "a": 0.5,
+       "b": 20
+      },
+      {
+       "lo": 251,
+       "hi": 255,
+       "do": "open"
+      }
+     ]
+    },
+    {
+     "name": "Red 1",
+     "fn": "red",
+     "cell": 1
+    },
+    {
+     "name": "Green 1",
+     "fn": "green",
+     "cell": 1
+    },
+    {
+     "name": "Blue 1",
+     "fn": "blue",
+     "cell": 1
+    },
+    {
+     "name": "White 1",
+     "fn": "white",
+     "cell": 1
+    },
+    {
+     "name": "Red 2",
+     "fn": "red",
+     "cell": 2
+    },
+    {
+     "name": "Green 2",
+     "fn": "green",
+     "cell": 2
+    },
+    {
+     "name": "Blue 2",
+     "fn": "blue",
+     "cell": 2
+    },
+    {
+     "name": "White 2",
+     "fn": "white",
+     "cell": 2
+    },
+    {
+     "name": "Red 3",
+     "fn": "red",
+     "cell": 3
+    },
+    {
+     "name": "Green 3",
+     "fn": "green",
+     "cell": 3
+    },
+    {
+     "name": "Blue 3",
+     "fn": "blue",
+     "cell": 3
+    },
+    {
+     "name": "White 3",
+     "fn": "white",
+     "cell": 3
+    },
+    {
+     "name": "White temperature",
+     "fn": "none"
+    },
+    {
+     "name": "Color macros",
+     "fn": "none"
+    },
+    {
+     "name": "Segment patterns",
+     "fn": "program"
+    },
+    {
+     "name": "Pattern fade",
+     "fn": "program"
+    },
+    {
+     "name": "Zoom programs",
+     "fn": "program"
+    },
+    {
+     "name": "Movement programs / reset",
+     "fn": "program"
+    }
+   ]
+  }
+ },
+ "assets": [],
+ "schema": 1,
+ "id": "hazebox-library.varytec-hero-wash-300-fc",
+ "key": "hazebox-library.varytec-hero-wash-300-fc",
+ "version": 1,
+ "author": "Hazebox Library"
+}

@@ -1,0 +1,1009 @@
+{
+ "type": "fixture",
+ "family": "spot",
+ "name": "Varytec Hero Spot 90",
+ "description": "For the 16-channel mode. Built from the maker's manual; brightness is an estimate, gobos are the closest stock patterns.",
+ "tags": [
+  "16 channel",
+  "made",
+  "mover"
+ ],
+ "def": {
+  "label": "Varytec Hero Spot 90",
+  "kind": "mover",
+  "panRange": 540,
+  "tiltRange": 230,
+  "beamAngle": 15,
+  "reducerAngle": 15,
+  "goboAngle": 15,
+  "prismAngle": 32.143,
+  "prismFacets": 3,
+  "panSpeed": 270,
+  "tiltSpeed": 180,
+  "wheelTime": {
+   "colour": 0.2,
+   "gobo": 0.25
+  },
+  "baseW": 0.15,
+  "baseH": 0.08,
+  "yokeH": 0.17,
+  "headL": 0.16,
+  "headD": 0.12,
+  "lens": 0.075,
+  "output": 0.75,
+  "goboShapes": [
+   "open",
+   "swirl6",
+   "triangle",
+   "dotring",
+   "flower8",
+   "burst",
+   "star5r",
+   "blobs",
+   "pinwheel"
+  ],
+  "frostAngle": 27.857,
+  "shape": {
+   "v": 1,
+   "parts": [
+    {
+     "kind": "box",
+     "on": "base",
+     "size": [
+      0.255,
+      0.072,
+      0.187
+     ],
+     "top": [
+      0.232,
+      0.168
+     ],
+     "at": [
+      0,
+      0.05399999999999999,
+      0
+     ],
+     "color": "#1c1d20",
+     "name": "base"
+    },
+    {
+     "kind": "box",
+     "on": "base",
+     "size": [
+      0.22504000000000002,
+      0.006,
+      0.16128
+     ],
+     "round": 0.003,
+     "at": [
+      0,
+      0.092,
+      0
+     ],
+     "color": "#232428",
+     "name": "base lid"
+    },
+    {
+     "kind": "cylinder",
+     "on": "base",
+     "d": 0.024,
+     "h": 0.018,
+     "at": [
+      0.10250000000000001,
+      0.009,
+      0.07150000000000001
+     ],
+     "color": "#0c0c0e",
+     "finish": "rubber",
+     "mirror": "xz",
+     "name": "feet"
+    },
+    {
+     "kind": "box",
+     "on": "base",
+     "size": [
+      0.038,
+      0.027999999999999997,
+      0.002
+     ],
+     "at": [
+      0,
+      0.05399999999999999,
+      0.08954999999999999
+     ],
+     "turn": [
+      -7.51644171626949,
+      0,
+      0
+     ],
+     "color": "#08090a",
+     "finish": "gloss",
+     "name": "display frame"
+    },
+    {
+     "kind": "box",
+     "on": "base",
+     "size": [
+      0.028,
+      0.018,
+      0.002
+     ],
+     "at": [
+      0,
+      0.05399999999999999,
+      0.09035
+     ],
+     "turn": [
+      -7.51644171626949,
+      0,
+      0
+     ],
+     "color": "#7f9aa8",
+     "finish": "screen",
+     "name": "display"
+    },
+    {
+     "kind": "sockets",
+     "on": "base",
+     "h": 0.05399999999999999,
+     "w": 0.20400000000000001,
+     "face": "back",
+     "display": false,
+     "at": [
+      0,
+      0.05399999999999999,
+      -0.08925
+     ],
+     "turn": [
+      -7.51644171626949,
+      0,
+      0
+     ],
+     "name": "sockets"
+    },
+    {
+     "kind": "cylinder",
+     "on": "yoke",
+     "d": 0.10285000000000001,
+     "h": 0.028,
+     "at": [
+      0,
+      0.098,
+      0
+     ],
+     "color": "#141517",
+     "finish": "matt",
+     "name": "turntable"
+    },
+    {
+     "kind": "plate",
+     "on": "yoke",
+     "thick": 0.1008,
+     "round": 0.004,
+     "outline": [
+      [
+       -0.1015,
+       0.106
+      ],
+      [
+       0.1015,
+       0.106
+      ],
+      [
+       0.1265,
+       0.132
+      ],
+      [
+       0.1265,
+       0.18
+      ],
+      [
+       0.0935,
+       0.18
+      ],
+      [
+       0.0595,
+       0.142
+      ],
+      [
+       -0.0595,
+       0.142
+      ],
+      [
+       -0.0935,
+       0.18
+      ],
+      [
+       -0.1265,
+       0.18
+      ],
+      [
+       -0.1265,
+       0.132
+      ]
+     ],
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "color": "#1c1d20",
+     "name": "yoke"
+    },
+    {
+     "kind": "plate",
+     "on": "yoke",
+     "thick": 0.034,
+     "round": 0.012,
+     "outline": [
+      [
+       -0.056,
+       0.1294
+      ],
+      [
+       0.056,
+       0.1294
+      ],
+      [
+       0.05,
+       0.294
+      ],
+      [
+       0.026000000000000002,
+       0.318
+      ],
+      [
+       -0.026000000000000002,
+       0.318
+      ],
+      [
+       -0.05,
+       0.294
+      ]
+     ],
+     "at": [
+      0.1105,
+      0,
+      0
+     ],
+     "turn": [
+      0,
+      90,
+      0
+     ],
+     "color": "#1c1d20",
+     "mirror": "x",
+     "name": "arms"
+    },
+    {
+     "kind": "plate",
+     "on": "yoke",
+     "thick": 0.004,
+     "round": 0.008,
+     "outline": [
+      [
+       -0.04032,
+       0.156
+      ],
+      [
+       0.04032,
+       0.156
+      ],
+      [
+       0.036,
+       0.28300000000000003
+      ],
+      [
+       -0.036,
+       0.28300000000000003
+      ]
+     ],
+     "at": [
+      0.129,
+      0,
+      0
+     ],
+     "turn": [
+      0,
+      90,
+      0
+     ],
+     "color": "#232428",
+     "finish": "satin",
+     "mirror": "x",
+     "name": "arm covers"
+    },
+    {
+     "kind": "cylinder",
+     "on": "yoke",
+     "d": 0.008,
+     "h": 0.002,
+     "at": [
+      0.0815,
+      0.128,
+      0.0514
+     ],
+     "turn": [
+      90,
+      0,
+      0
+     ],
+     "color": "#4b4d52",
+     "finish": "metal",
+     "mirror": "xz",
+     "name": "screws"
+    },
+    {
+     "kind": "box",
+     "on": "head",
+     "size": [
+      0.166,
+      0.1,
+      0.142
+     ],
+     "round": 0.016,
+     "at": [
+      0,
+      0.262,
+      0
+     ],
+     "color": "#1c1d20",
+     "name": "head mid"
+    },
+    {
+     "kind": "box",
+     "on": "head",
+     "size": [
+      0.12,
+      0.036,
+      0.1
+     ],
+     "top": [
+      0.158,
+      0.134
+     ],
+     "at": [
+      0,
+      0.197,
+      0
+     ],
+     "color": "#1c1d20",
+     "name": "head back"
+    },
+    {
+     "kind": "plate",
+     "on": "head",
+     "thick": 0.05,
+     "round": 0.004,
+     "outline": [
+      [
+       -0.082,
+       -0.03
+      ],
+      [
+       -0.055,
+       -0.066
+      ],
+      [
+       0.055,
+       -0.066
+      ],
+      [
+       0.082,
+       -0.03
+      ],
+      [
+       0.082,
+       0.03
+      ],
+      [
+       0.055,
+       0.066
+      ],
+      [
+       -0.055,
+       0.066
+      ],
+      [
+       -0.082,
+       0.03
+      ]
+     ],
+     "at": [
+      0,
+      0.328,
+      0
+     ],
+     "turn": [
+      90,
+      0,
+      0
+     ],
+     "color": "#1c1d20",
+     "name": "face block"
+    },
+    {
+     "kind": "box",
+     "on": "head",
+     "size": [
+      0.002,
+      0.003,
+      0.05
+     ],
+     "at": [
+      0.0835,
+      0.245,
+      0
+     ],
+     "color": "#08080a",
+     "mirror": "x",
+     "repeat": {
+      "n": 6,
+      "step": [
+       0,
+       0.009,
+       0
+      ]
+     },
+     "name": "side vents"
+    },
+    {
+     "kind": "lathe",
+     "on": "head",
+     "points": [
+      [
+       0.06,
+       0.35
+      ],
+      [
+       0.06,
+       0.366
+      ],
+      [
+       0.052,
+       0.372
+      ],
+      [
+       0.045,
+       0.372
+      ],
+      [
+       0.044,
+       0.382
+      ],
+      [
+       0.036,
+       0.382
+      ],
+      [
+       0.031,
+       0.372
+      ]
+     ],
+     "color": "#232428",
+     "name": "nose"
+    },
+    {
+     "kind": "cylinder",
+     "on": "head",
+     "d": 0.01,
+     "h": 0.003,
+     "at": [
+      0.064,
+      0.3545,
+      0.038
+     ],
+     "color": "#0c0c0e",
+     "mirror": "xz",
+     "name": "screws"
+    },
+    {
+     "kind": "fan",
+     "on": "head",
+     "d": 0.06,
+     "face": "down",
+     "at": [
+      0,
+      0.178,
+      0
+     ],
+     "name": "back fan"
+    }
+   ],
+   "pivot": 0.266,
+   "lens": {
+    "y": 0.374,
+    "d": 0.058
+   }
+  },
+  "drawn": 1,
+  "optic": 0.058,
+  "maker": {
+   "v": 1,
+   "body": "spot",
+   "over": {
+    "zmin": 15,
+    "zmax": 15,
+    "facets": 3,
+    "pan": 540,
+    "tilt": 230,
+    "output": 0.75
+   },
+   "mode": "16 channel",
+   "channels": [
+    {
+     "name": "Pan",
+     "fn": "pan"
+    },
+    {
+     "name": "Pan fine",
+     "fn": "pan",
+     "fine": true
+    },
+    {
+     "name": "Tilt",
+     "fn": "tilt"
+    },
+    {
+     "name": "Tilt fine",
+     "fn": "tilt",
+     "fine": true
+    },
+    {
+     "name": "Pan / tilt speed",
+     "fn": "speed"
+    },
+    {
+     "name": "Dimmer",
+     "fn": "dimmer"
+    },
+    {
+     "name": "Shutter / strobe",
+     "fn": "strobe",
+     "ranges": [
+      {
+       "lo": 0,
+       "hi": 4,
+       "do": "closed"
+      },
+      {
+       "lo": 5,
+       "hi": 250,
+       "do": "strobe",
+       "a": 0.5,
+       "b": 20
+      },
+      {
+       "lo": 251,
+       "hi": 255,
+       "do": "open"
+      }
+     ]
+    },
+    {
+     "name": "Color wheel",
+     "fn": "wheel",
+     "ranges": [
+      {
+       "lo": 0,
+       "hi": 4,
+       "do": "colour",
+       "rgb": [
+        1,
+        1,
+        1
+       ],
+       "name": "White"
+      },
+      {
+       "lo": 5,
+       "hi": 13,
+       "do": "colour",
+       "rgb": [
+        1,
+        0.5,
+        0.5
+       ],
+       "name": "White / red"
+      },
+      {
+       "lo": 14,
+       "hi": 22,
+       "do": "colour",
+       "rgb": [
+        1,
+        0,
+        0
+       ],
+       "name": "Red"
+      },
+      {
+       "lo": 23,
+       "hi": 31,
+       "do": "colour",
+       "rgb": [
+        1,
+        0.2,
+        0
+       ],
+       "name": "Red / orange"
+      },
+      {
+       "lo": 32,
+       "hi": 40,
+       "do": "colour",
+       "rgb": [
+        1,
+        0.45,
+        0
+       ],
+       "name": "Orange"
+      },
+      {
+       "lo": 41,
+       "hi": 49,
+       "do": "colour",
+       "rgb": [
+        0.55,
+        0.7,
+        0
+       ],
+       "name": "Orange / green"
+      },
+      {
+       "lo": 50,
+       "hi": 58,
+       "do": "colour",
+       "rgb": [
+        0,
+        1,
+        0.1
+       ],
+       "name": "Green"
+      },
+      {
+       "lo": 59,
+       "hi": 67,
+       "do": "colour",
+       "rgb": [
+        0,
+        0.6,
+        0.6
+       ],
+       "name": "Green / blue"
+      },
+      {
+       "lo": 68,
+       "hi": 76,
+       "do": "colour",
+       "rgb": [
+        0,
+        0.1,
+        1
+       ],
+       "name": "Blue"
+      },
+      {
+       "lo": 77,
+       "hi": 85,
+       "do": "colour",
+       "rgb": [
+        0.5,
+        0.5,
+        0.5
+       ],
+       "name": "Blue / yellow"
+      },
+      {
+       "lo": 86,
+       "hi": 94,
+       "do": "colour",
+       "rgb": [
+        1,
+        0.9,
+        0
+       ],
+       "name": "Yellow"
+      },
+      {
+       "lo": 95,
+       "hi": 103,
+       "do": "colour",
+       "rgb": [
+        0.7,
+        0.8,
+        0.5
+       ],
+       "name": "Yellow / light blue"
+      },
+      {
+       "lo": 104,
+       "hi": 112,
+       "do": "colour",
+       "rgb": [
+        0.35,
+        0.7,
+        1
+       ],
+       "name": "Light blue"
+      },
+      {
+       "lo": 113,
+       "hi": 121,
+       "do": "colour",
+       "rgb": [
+        0.45,
+        0.4,
+        1
+       ],
+       "name": "Light blue / purple"
+      },
+      {
+       "lo": 122,
+       "hi": 130,
+       "do": "colour",
+       "rgb": [
+        0.55,
+        0,
+        1
+       ],
+       "name": "Purple"
+      },
+      {
+       "lo": 131,
+       "hi": 139,
+       "do": "colour",
+       "rgb": [
+        1,
+        1,
+        1
+       ],
+       "name": "White"
+      },
+      {
+       "lo": 140,
+       "hi": 195,
+       "do": "spin",
+       "a": 1,
+       "b": 0.1
+      },
+      {
+       "lo": 196,
+       "hi": 199,
+       "do": "none"
+      },
+      {
+       "lo": 200,
+       "hi": 255,
+       "do": "spin",
+       "a": -0.1,
+       "b": -1
+      }
+     ]
+    },
+    {
+     "name": "Rotating gobos",
+     "fn": "gobo",
+     "ranges": [
+      {
+       "lo": 0,
+       "hi": 5,
+       "do": "gobo",
+       "shape": "open"
+      },
+      {
+       "lo": 6,
+       "hi": 21,
+       "do": "gobo",
+       "shape": "swirl6",
+       "name": "Gobo 1"
+      },
+      {
+       "lo": 22,
+       "hi": 37,
+       "do": "gobo",
+       "shape": "triangle",
+       "name": "Gobo 2"
+      },
+      {
+       "lo": 38,
+       "hi": 53,
+       "do": "gobo",
+       "shape": "dotring",
+       "name": "Gobo 3"
+      },
+      {
+       "lo": 54,
+       "hi": 69,
+       "do": "gobo",
+       "shape": "flower8",
+       "name": "Gobo 4"
+      },
+      {
+       "lo": 70,
+       "hi": 85,
+       "do": "gobo",
+       "shape": "burst",
+       "name": "Gobo 5"
+      },
+      {
+       "lo": 86,
+       "hi": 101,
+       "do": "gobo",
+       "shape": "star5r",
+       "name": "Gobo 6"
+      },
+      {
+       "lo": 102,
+       "hi": 117,
+       "do": "gobo",
+       "shape": "blobs",
+       "name": "Gobo 7"
+      },
+      {
+       "lo": 118,
+       "hi": 133,
+       "do": "gobo",
+       "shape": "pinwheel",
+       "name": "Gobo 8"
+      },
+      {
+       "lo": 134,
+       "hi": 194,
+       "do": "spin",
+       "a": 1,
+       "b": 0.1
+      },
+      {
+       "lo": 195,
+       "hi": 255,
+       "do": "spin",
+       "a": -0.1,
+       "b": -1
+      }
+     ]
+    },
+    {
+     "name": "Fixed gobos",
+     "fn": "gobo",
+     "ranges": [
+      {
+       "lo": 0,
+       "hi": 7,
+       "do": "gobo",
+       "shape": "open"
+      },
+      {
+       "lo": 8,
+       "hi": 28,
+       "do": "gobo",
+       "shape": "dotscatter",
+       "name": "Gobo 1"
+      },
+      {
+       "lo": 29,
+       "hi": 49,
+       "do": "gobo",
+       "shape": "rays20",
+       "name": "Gobo 2"
+      },
+      {
+       "lo": 50,
+       "hi": 70,
+       "do": "gobo",
+       "shape": "squares",
+       "name": "Gobo 3"
+      },
+      {
+       "lo": 71,
+       "hi": 91,
+       "do": "gobo",
+       "shape": "wavystripes",
+       "name": "Gobo 4"
+      },
+      {
+       "lo": 92,
+       "hi": 112,
+       "do": "gobo",
+       "shape": "hexcluster",
+       "name": "Gobo 5"
+      },
+      {
+       "lo": 113,
+       "hi": 133,
+       "do": "gobo",
+       "shape": "bars4",
+       "name": "Gobo 6"
+      },
+      {
+       "lo": 134,
+       "hi": 194,
+       "do": "spin",
+       "a": 1,
+       "b": 0.1
+      },
+      {
+       "lo": 195,
+       "hi": 255,
+       "do": "spin",
+       "a": -0.1,
+       "b": -1
+      }
+     ]
+    },
+    {
+     "name": "Gobo rotation",
+     "fn": "goboTurn",
+     "ranges": [
+      {
+       "lo": 0,
+       "hi": 9,
+       "do": "none"
+      },
+      {
+       "lo": 10,
+       "hi": 129,
+       "do": "turn",
+       "what": "gobo",
+       "a": 1,
+       "b": 0.05
+      },
+      {
+       "lo": 130,
+       "hi": 134,
+       "do": "none"
+      },
+      {
+       "lo": 135,
+       "hi": 255,
+       "do": "turn",
+       "what": "gobo",
+       "a": -0.05,
+       "b": -1
+      }
+     ]
+    },
+    {
+     "name": "Focus",
+     "fn": "focus"
+    },
+    {
+     "name": "Prism",
+     "fn": "prism",
+     "ranges": [
+      {
+       "lo": 0,
+       "hi": 7,
+       "do": "prism",
+       "on": 0
+      },
+      {
+       "lo": 8,
+       "hi": 255,
+       "do": "prism",
+       "on": 1
+      }
+     ]
+    },
+    {
+     "name": "Auto shows",
+     "fn": "program"
+    },
+    {
+     "name": "Movement shows",
+     "fn": "program"
+    },
+    {
+     "name": "Reset",
+     "fn": "none"
+    }
+   ]
+  }
+ },
+ "assets": [],
+ "schema": 1,
+ "id": "hazebox-library.varytec-hero-spot-90",
+ "key": "hazebox-library.varytec-hero-spot-90",
+ "version": 1,
+ "author": "Hazebox Library"
+}
