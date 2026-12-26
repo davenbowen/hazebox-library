@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.game-slot-machines-pair",
+ "key": "hazebox-library.game-slot-machines-pair",
+ "order": 87,
+ "name": "Slot machines, pair (poker machines)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "game",
+  "pub",
+  "social-club"
+ ],
+ "size": [
+  1.913,
+  1.75,
+  0.911
+ ],
+ "assets": [
+  {
+   "file": "game-slot-machines-pair.glb",
+   "creator": "nermin",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/slot-machine-b853ed93538a4405949800ab501606d8",
+   "title": "Slot-machine"
+  }
+ ],
+ "def": {
+  "label": "Slot machines, pair (poker machines)",
+  "file": "game-slot-machines-pair.glb",
+  "sets": [
+   "social-club",
+   "pub"
+  ],
+  "type": "game",
+  "style": "sketchfab",
+  "mount": "floor",
+  "size": [
+   1.913,
+   1.75,
+   0.911
+  ],
+  "credit": "nermin - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0",
+  "light": {
+   "kind": "glow",
+   "mapGlow": 0.3
+  }
+ }
+}

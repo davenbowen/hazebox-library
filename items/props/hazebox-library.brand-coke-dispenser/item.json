@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.brand-coke-dispenser",
+ "key": "hazebox-library.brand-coke-dispenser",
+ "order": 160,
+ "name": "Coke vending dispenser, retro",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "bar",
+  "cafe",
+  "festival",
+  "pub"
+ ],
+ "size": [
+  0.63,
+  1.5,
+  1.189
+ ],
+ "assets": [
+  {
+   "file": "brand-coke-dispenser.glb",
+   "creator": "kuckbert",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/81f69012d80f42639218760c3916c876",
+   "title": "Coke dispenser"
+  }
+ ],
+ "def": {
+  "label": "Coke vending dispenser, retro",
+  "file": "brand-coke-dispenser.glb",
+  "sets": [
+   "pub",
+   "cafe",
+   "festival"
+  ],
+  "type": "bar",
+  "style": "sketchfab",
+  "mount": "floor",
+  "size": [
+   0.63,
+   1.5,
+   1.189
+  ],
+  "credit": "kuckbert - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

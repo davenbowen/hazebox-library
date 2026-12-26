@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.pub-barrel-keg-tap",
+ "key": "hazebox-library.pub-barrel-keg-tap",
+ "order": 131,
+ "name": "Timber barrel keg on stand, with tap",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "bar",
+  "country-hall",
+  "festival",
+  "pub",
+  "wedding"
+ ],
+ "size": [
+  0.871,
+  0.8,
+  0.781
+ ],
+ "assets": [
+  {
+   "file": "pub-barrel-keg-tap.glb",
+   "creator": "apariciosilva3D",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/0c6adc0389d346d39bb38683da516e7a",
+   "title": "Wooden Barrel Keg"
+  }
+ ],
+ "def": {
+  "label": "Timber barrel keg on stand, with tap",
+  "file": "pub-barrel-keg-tap.glb",
+  "sets": [
+   "pub",
+   "country-hall",
+   "wedding",
+   "festival"
+  ],
+  "type": "bar",
+  "style": "sketchfab",
+  "mount": "floor",
+  "size": [
+   0.871,
+   0.8,
+   0.781
+  ],
+  "credit": "apariciosilva3D - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.brand-coke-fridge-glass",
+ "key": "hazebox-library.brand-coke-fridge-glass",
+ "order": 159,
+ "name": "Coca-Cola glass-door fridge",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "bar",
+  "cafe",
+  "festival",
+  "pub",
+  "social-club"
+ ],
+ "size": [
+  0.761,
+  2.0,
+  0.807
+ ],
+ "assets": [
+  {
+   "file": "brand-coke-fridge-glass.glb",
+   "creator": "tonielpro520",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/eb505434e36c4416b8bdc3d87e9a6cc3",
+   "title": "Coca-Cola glass-door fridge"
+  }
+ ],
+ "def": {
+  "label": "Coca-Cola glass-door fridge",
+  "file": "brand-coke-fridge-glass.glb",
+  "sets": [
+   "pub",
+   "cafe",
+   "festival",
+   "social-club"
+  ],
+  "type": "bar",
+  "style": "sketchfab",
+  "mount": "floor",
+  "size": [
+   0.761,
+   2.0,
+   0.807
+  ],
+  "credit": "tonielpro520 - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0",
+  "light": {
+   "kind": "glow",
+   "mats": [
+    "Geladeira_Vidros"
+   ],
+   "glow": 0.35,
+   "colour": [
+    0.85,
+    0.92,
+    1.0
+   ]
+  }
+ }
+}

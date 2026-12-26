@@ -1,0 +1,65 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.wed-chandelier-small",
+ "key": "hazebox-library.wed-chandelier-small",
+ "order": 31,
+ "name": "Chandelier, small brass 6-arm (ceiling)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "cabaret",
+  "lighting-prop",
+  "wedding"
+ ],
+ "size": [
+  0.679,
+  0.849,
+  0.62
+ ],
+ "assets": [
+  {
+   "file": "wed-chandelier-small.glb",
+   "creator": "Kirill Sannikov",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/Chandelier_02",
+   "title": "Chandelier 02"
+  }
+ ],
+ "def": {
+  "label": "Chandelier, small brass 6-arm (ceiling)",
+  "file": "wed-chandelier-small.glb",
+  "sets": [
+   "wedding",
+   "cabaret"
+  ],
+  "type": "lighting-prop",
+  "style": "classic",
+  "mount": "ceiling",
+  "size": [
+   0.679,
+   0.849,
+   0.62
+  ],
+  "credit": "Kirill Sannikov - Poly Haven (CC0)",
+  "licence": "CC0",
+  "light": {
+   "kind": "house",
+   "mats": [
+    "Chandelier_02_bulb"
+   ],
+   "k": 2700,
+   "glow": 1.6,
+   "cd": 80,
+   "bulbs": [
+    [
+     0,
+     0.26,
+     0
+    ]
+   ],
+   "sprite": 0.4
+  }
+ }
+}

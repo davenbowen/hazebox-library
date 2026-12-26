@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.by-fence-paling-run",
+ "key": "hazebox-library.by-fence-paling-run",
+ "order": 212,
+ "name": "Timber paling fence run 16 m x 1.8 m",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "backyard",
+  "structure"
+ ],
+ "size": [
+  16.0,
+  1.8,
+  0.178
+ ],
+ "assets": [
+  {
+   "file": "by-fence-paling-run.glb",
+   "creator": "DmitriyGDS",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/wooden-fence-43f8b3127fba4800bfc3f36078393e87",
+   "title": "Wooden Fence"
+  }
+ ],
+ "def": {
+  "label": "Timber paling fence run 16 m x 1.8 m",
+  "file": "by-fence-paling-run.glb",
+  "sets": [
+   "backyard"
+  ],
+  "type": "structure",
+  "style": "sketchfab",
+  "mount": "floor",
+  "size": [
+   16.0,
+   1.8,
+   0.178
+  ],
+  "credit": "DmitriyGDS - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.fest-portaloo-lowpoly",
+ "key": "hazebox-library.fest-portaloo-lowpoly",
+ "order": 98,
+ "name": "Portable toilet, low poly",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "festival",
+  "structure"
+ ],
+ "size": [
+  1.219,
+  2.3,
+  1.267
+ ],
+ "assets": [
+  {
+   "file": "fest-portaloo-lowpoly.glb",
+   "creator": "Mareon",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/portable-toilet-lowpoly-8f385f6ed836496d96da7c506772be04",
+   "title": "Portable Toilet [LowPoly]"
+  }
+ ],
+ "def": {
+  "label": "Portable toilet, low poly",
+  "file": "fest-portaloo-lowpoly.glb",
+  "sets": [
+   "festival"
+  ],
+  "type": "structure",
+  "style": "sketchfab",
+  "mount": "floor",
+  "size": [
+   1.219,
+   2.3,
+   1.267
+  ],
+  "credit": "Mareon - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

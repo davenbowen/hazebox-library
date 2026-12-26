@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.brand-budweiser-can",
+ "key": "hazebox-library.brand-budweiser-can",
+ "order": 166,
+ "name": "Budweiser can",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "decor",
+  "festival",
+  "pub"
+ ],
+ "size": [
+  0.051,
+  0.122,
+  0.051
+ ],
+ "assets": [
+  {
+   "file": "brand-budweiser-can.glb",
+   "creator": "Jheremih3D",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/d6f4e5f840944a20a0203bb9d29bca59",
+   "title": "Budweiser can"
+  }
+ ],
+ "def": {
+  "label": "Budweiser can",
+  "file": "brand-budweiser-can.glb",
+  "sets": [
+   "pub",
+   "festival"
+  ],
+  "type": "decor",
+  "style": "sketchfab",
+  "mount": "table-top",
+  "size": [
+   0.051,
+   0.122,
+   0.051
+  ],
+  "credit": "Jheremih3D - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

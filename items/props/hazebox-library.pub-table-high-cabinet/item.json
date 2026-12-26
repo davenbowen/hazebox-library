@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.pub-table-high-cabinet",
+ "key": "hazebox-library.pub-table-high-cabinet",
+ "order": 15,
+ "name": "Tall side table / lamp stand",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "cabaret",
+  "cafe",
+  "table",
+  "wedding"
+ ],
+ "size": [
+  0.385,
+  0.761,
+  0.385
+ ],
+ "assets": [
+  {
+   "file": "pub-table-high-cabinet.glb",
+   "creator": "James Ray Cock",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/side_table_tall_01",
+   "title": "Side Table Tall 01"
+  }
+ ],
+ "def": {
+  "label": "Tall side table / lamp stand",
+  "file": "pub-table-high-cabinet.glb",
+  "sets": [
+   "cabaret",
+   "wedding",
+   "cafe"
+  ],
+  "type": "table",
+  "style": "classic",
+  "mount": "floor",
+  "size": [
+   0.385,
+   0.761,
+   0.385
+  ],
+  "credit": "James Ray Cock - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

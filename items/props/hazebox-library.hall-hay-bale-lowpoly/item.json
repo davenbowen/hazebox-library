@@ -1,0 +1,70 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.hall-hay-bale-lowpoly",
+ "key": "hazebox-library.hall-hay-bale-lowpoly",
+ "order": 103,
+ "name": "Hay bale, low poly",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "country-hall",
+  "festival",
+  "seating",
+  "wedding"
+ ],
+ "size": [
+  0.404,
+  0.404,
+  0.9
+ ],
+ "assets": [
+  {
+   "file": "hall-hay-bale-lowpoly.glb",
+   "creator": "𝔾𝔸Ï𝔸",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/hay-bale-4d3a767e8db5495ba26efa6441499cd7",
+   "title": "hay bale"
+  }
+ ],
+ "def": {
+  "label": "Hay bale, low poly",
+  "file": "hall-hay-bale-lowpoly.glb",
+  "sets": [
+   "country-hall",
+   "festival",
+   "wedding"
+  ],
+  "type": "seating",
+  "style": "sketchfab",
+  "mount": "floor",
+  "size": [
+   0.404,
+   0.404,
+   0.9
+  ],
+  "credit": "𝔾𝔸Ï𝔸 - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0",
+  "slots": [
+   {
+    "x": 0.03,
+    "z": -0.23,
+    "rotY": 90,
+    "kind": "seat",
+    "h": 0.404,
+    "sink": 0.01,
+    "either": true
+   },
+   {
+    "x": 0.03,
+    "z": 0.23,
+    "rotY": 90,
+    "kind": "seat",
+    "h": 0.404,
+    "sink": 0.01,
+    "either": true
+   }
+  ]
+ }
+}

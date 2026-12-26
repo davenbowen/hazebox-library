@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.by-pot-plant-elephant-ear",
+ "key": "hazebox-library.by-pot-plant-elephant-ear",
+ "order": 236,
+ "name": "Elephant-ear plant in a terracotta pot, 0.85 m",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "backyard",
+  "outdoor"
+ ],
+ "size": [
+  0.7,
+  0.84,
+  0.66
+ ],
+ "assets": [
+  {
+   "file": "by-pot-plant-elephant-ear.glb",
+   "creator": "Rico Cilliers",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/potted_plant_02",
+   "title": "Potted Plant 02"
+  }
+ ],
+ "def": {
+  "label": "Elephant-ear plant in a terracotta pot, 0.85 m",
+  "file": "by-pot-plant-elephant-ear.glb",
+  "sets": [
+   "backyard"
+  ],
+  "type": "outdoor",
+  "style": "garden",
+  "mount": "floor",
+  "size": [
+   0.7,
+   0.84,
+   0.66
+  ],
+  "credit": "Rico Cilliers - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

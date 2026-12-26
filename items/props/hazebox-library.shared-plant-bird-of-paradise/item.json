@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.shared-plant-bird-of-paradise",
+ "key": "hazebox-library.shared-plant-bird-of-paradise",
+ "order": 116,
+ "name": "Bird of paradise in pot, 1.8 m",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "corporate",
+  "decor",
+  "shared",
+  "wedding"
+ ],
+ "size": [
+  0.855,
+  1.8,
+  0.766
+ ],
+ "assets": [
+  {
+   "file": "shared-plant-bird-of-paradise.glb",
+   "creator": "ouadierifi",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/bird-of-paradise-plant-potted-indoor-plant-63355803f8ec4f4e84ebae2fb7d7265a",
+   "title": "bird of paradise plant ( Potted Indoor Plant )"
+  }
+ ],
+ "def": {
+  "label": "Bird of paradise in pot, 1.8 m",
+  "file": "shared-plant-bird-of-paradise.glb",
+  "sets": [
+   "shared",
+   "wedding",
+   "corporate"
+  ],
+  "type": "decor",
+  "style": "sketchfab",
+  "mount": "floor",
+  "size": [
+   0.855,
+   1.8,
+   0.766
+  ],
+  "credit": "ouadierifi - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

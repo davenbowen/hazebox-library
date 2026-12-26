@@ -1,0 +1,65 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.wed-chandelier-candle",
+ "key": "hazebox-library.wed-chandelier-candle",
+ "order": 32,
+ "name": "Chandelier, candle-style brass (ceiling)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "lighting-prop",
+  "theatre",
+  "wedding"
+ ],
+ "size": [
+  0.783,
+  1.041,
+  0.786
+ ],
+ "assets": [
+  {
+   "file": "wed-chandelier-candle.glb",
+   "creator": "Kirill Sannikov",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/Chandelier_03",
+   "title": "Chandelier 03"
+  }
+ ],
+ "def": {
+  "label": "Chandelier, candle-style brass (ceiling)",
+  "file": "wed-chandelier-candle.glb",
+  "sets": [
+   "wedding",
+   "theatre"
+  ],
+  "type": "lighting-prop",
+  "style": "classic",
+  "mount": "ceiling",
+  "size": [
+   0.783,
+   1.041,
+   0.786
+  ],
+  "credit": "Kirill Sannikov - Poly Haven (CC0)",
+  "licence": "CC0",
+  "light": {
+   "kind": "house",
+   "mats": [
+    "Chandelier_03_glass"
+   ],
+   "k": 2700,
+   "glow": 1.6,
+   "cd": 110,
+   "bulbs": [
+    [
+     0,
+     0.29,
+     0
+    ]
+   ],
+   "sprite": 0.55
+  }
+ }
+}

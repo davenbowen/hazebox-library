@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.shared-wine-bottles-4",
+ "key": "hazebox-library.shared-wine-bottles-4",
+ "order": 126,
+ "name": "Wine bottles x4 (table-top; glass tint lost, weak)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "bar",
+  "cabaret",
+  "cafe",
+  "corporate",
+  "wedding"
+ ],
+ "size": [
+  0.672,
+  0.33,
+  0.08
+ ],
+ "assets": [
+  {
+   "file": "shared-wine-bottles-4.glb",
+   "creator": "Poly Haven (CC0)",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/wine_bottles_01",
+   "title": "wine_bottles_01"
+  }
+ ],
+ "def": {
+  "label": "Wine bottles x4 (table-top; glass tint lost, weak)",
+  "file": "shared-wine-bottles-4.glb",
+  "sets": [
+   "wedding",
+   "corporate",
+   "cafe",
+   "cabaret"
+  ],
+  "type": "bar",
+  "style": "polyhaven",
+  "mount": "table-top",
+  "size": [
+   0.672,
+   0.33,
+   0.08
+  ],
+  "credit": "Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.lounge-swivel-chair",
+ "key": "hazebox-library.lounge-swivel-chair",
+ "order": 46,
+ "name": "Lounge chair, tan leather swivel",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "cabaret",
+  "cafe",
+  "nightclub",
+  "seating"
+ ],
+ "size": [
+  1.009,
+  1.168,
+  1.19
+ ],
+ "assets": [
+  {
+   "file": "lounge-swivel-chair.glb",
+   "creator": "Kuutti Siitonen",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/mid_century_lounge_chair",
+   "title": "Mid Century Lounge Chair"
+  }
+ ],
+ "def": {
+  "label": "Lounge chair, tan leather swivel",
+  "file": "lounge-swivel-chair.glb",
+  "sets": [
+   "cabaret",
+   "nightclub",
+   "cafe"
+  ],
+  "type": "seating",
+  "style": "modern",
+  "mount": "floor",
+  "size": [
+   1.009,
+   1.168,
+   1.19
+  ],
+  "credit": "Kuutti Siitonen - Poly Haven (CC0)",
+  "licence": "CC0",
+  "slots": [
+   {
+    "x": 0.0,
+    "z": -0.022,
+    "rotY": 0,
+    "kind": "seat",
+    "sink": 0.03,
+    "h": 0.441
+   }
+  ]
+ }
+}

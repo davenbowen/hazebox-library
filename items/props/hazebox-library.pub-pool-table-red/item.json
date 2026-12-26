@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.pub-pool-table-red",
+ "key": "hazebox-library.pub-pool-table-red",
+ "order": 80,
+ "name": "Pool table 7 ft, red cloth, with cue",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "game",
+  "pub",
+  "social-club"
+ ],
+ "size": [
+  2.2,
+  1.36,
+  1.22
+ ],
+ "assets": [
+  {
+   "file": "pub-pool-table-red.glb",
+   "creator": "Pieter Ferreira",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/pool-table-4dcb0e9d6802443fb4f8ea8ff79c2dc4",
+   "title": "Pool Table"
+  }
+ ],
+ "def": {
+  "label": "Pool table 7 ft, red cloth, with cue",
+  "file": "pub-pool-table-red.glb",
+  "sets": [
+   "pub",
+   "social-club"
+  ],
+  "type": "game",
+  "style": "sketchfab",
+  "mount": "floor",
+  "size": [
+   2.2,
+   1.36,
+   1.22
+  ],
+  "credit": "Pieter Ferreira - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

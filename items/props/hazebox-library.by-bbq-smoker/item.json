@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.by-bbq-smoker",
+ "key": "hazebox-library.by-bbq-smoker",
+ "order": 205,
+ "name": "Offset smoker BBQ",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "backyard",
+  "outdoor"
+ ],
+ "size": [
+  1.4,
+  1.35,
+  0.84
+ ],
+ "assets": [
+  {
+   "file": "by-bbq-smoker.glb",
+   "creator": "Artkalsin",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/barbecue-301bf7db1baf406899fabcc21eb9c541",
+   "title": "Barbecue"
+  }
+ ],
+ "def": {
+  "label": "Offset smoker BBQ",
+  "file": "by-bbq-smoker.glb",
+  "sets": [
+   "backyard"
+  ],
+  "type": "outdoor",
+  "style": "sketchfab",
+  "mount": "floor",
+  "size": [
+   1.4,
+   1.35,
+   0.84
+  ],
+  "credit": "Artkalsin - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

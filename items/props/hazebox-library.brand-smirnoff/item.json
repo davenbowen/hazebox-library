@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.brand-smirnoff",
+ "key": "hazebox-library.brand-smirnoff",
+ "order": 169,
+ "name": "Smirnoff bottle",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "decor",
+  "nightclub",
+  "pub"
+ ],
+ "size": [
+  0.078,
+  0.29,
+  0.079
+ ],
+ "assets": [
+  {
+   "file": "brand-smirnoff.glb",
+   "creator": "owenmoncada",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/27849c824d634a2cb0ccb39a9cb141db",
+   "title": "Smirnoff"
+  }
+ ],
+ "def": {
+  "label": "Smirnoff bottle",
+  "file": "brand-smirnoff.glb",
+  "sets": [
+   "pub",
+   "nightclub"
+  ],
+  "type": "decor",
+  "style": "sketchfab",
+  "mount": "table-top",
+  "size": [
+   0.078,
+   0.29,
+   0.079
+  ],
+  "credit": "owenmoncada - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.by-fire-pit-stone",
+ "key": "hazebox-library.by-fire-pit-stone",
+ "order": 246,
+ "name": "Fire pit, stone ring, burning",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "backyard",
+  "outdoor"
+ ],
+ "size": [
+  1.448,
+  0.388,
+  1.433
+ ],
+ "assets": [
+  {
+   "file": "by-fire-pit-stone.glb",
+   "creator": "Sebastian Platen",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/stone_fire_pit",
+   "title": "Stone Fire Pit"
+  }
+ ],
+ "def": {
+  "label": "Fire pit, stone ring, burning",
+  "file": "by-fire-pit-stone.glb",
+  "sets": [
+   "backyard"
+  ],
+  "type": "outdoor",
+  "style": "garden",
+  "mount": "floor",
+  "size": [
+   1.448,
+   0.388,
+   1.433
+  ],
+  "credit": "Sebastian Platen - Poly Haven (CC0)",
+  "licence": "CC0",
+  "light": {
+   "kind": "lamp",
+   "pri": 1,
+   "k": 1900,
+   "cd": 60,
+   "bulbs": [
+    [
+     0,
+     0.42,
+     0
+    ]
+   ],
+   "sprite": 0.9
+  }
+ }
+}

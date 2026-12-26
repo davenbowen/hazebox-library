@@ -1,0 +1,110 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.club-booth-set-red",
+ "key": "hazebox-library.club-booth-set-red",
+ "order": 90,
+ "name": "Booth set, red, two benches + table",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "cabaret",
+  "cafe",
+  "nightclub",
+  "pub",
+  "seating"
+ ],
+ "size": [
+  2.798,
+  1.0,
+  2.579
+ ],
+ "assets": [
+  {
+   "file": "club-booth-set-red.glb",
+   "creator": "Nigel Cam Mckenzie",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/restaurant-seating-booth-mozhubsprop-8b3db03bf23343d5bc83811d3d44153b",
+   "title": "Restaurant Seating Booth  #MozHubsProp"
+  }
+ ],
+ "def": {
+  "label": "Booth set, red, two benches + table",
+  "file": "club-booth-set-red.glb",
+  "sets": [
+   "nightclub",
+   "cafe",
+   "pub",
+   "cabaret"
+  ],
+  "type": "seating",
+  "style": "sketchfab",
+  "mount": "floor",
+  "size": [
+   2.798,
+   1.0,
+   2.579
+  ],
+  "credit": "Nigel Cam Mckenzie - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0",
+  "slots": [
+   {
+    "x": -0.75,
+    "z": -0.917,
+    "rotY": 0,
+    "kind": "seat",
+    "h": 0.467,
+    "sink": 0.03
+   },
+   {
+    "x": 0.0,
+    "z": -0.926,
+    "rotY": 0,
+    "kind": "seat",
+    "h": 0.468,
+    "sink": 0.03
+   },
+   {
+    "x": 0.75,
+    "z": -0.922,
+    "rotY": 0,
+    "kind": "seat",
+    "h": 0.467,
+    "sink": 0.03
+   },
+   {
+    "x": -1.032,
+    "z": -0.15,
+    "rotY": 90,
+    "kind": "seat",
+    "h": 0.457,
+    "sink": 0.03
+   },
+   {
+    "x": -1.03,
+    "z": 0.55,
+    "rotY": 90,
+    "kind": "seat",
+    "h": 0.448,
+    "sink": 0.03
+   },
+   {
+    "x": 1.033,
+    "z": -0.15,
+    "rotY": 270,
+    "kind": "seat",
+    "h": 0.467,
+    "sink": 0.03
+   },
+   {
+    "x": 1.033,
+    "z": 0.55,
+    "rotY": 270,
+    "kind": "seat",
+    "h": 0.463,
+    "sink": 0.03
+   }
+  ]
+ }
+}

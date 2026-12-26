@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.pub-bar-counter-carved",
+ "key": "hazebox-library.pub-bar-counter-carved",
+ "order": 79,
+ "name": "Bar counter, carved timber, curved L",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "bar",
+  "cabaret",
+  "pub",
+  "social-club"
+ ],
+ "size": [
+  2.356,
+  1.1,
+  3.123
+ ],
+ "assets": [
+  {
+   "file": "pub-bar-counter-carved.glb",
+   "creator": "Gnossiennes",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/bar-counter-78c700db0d9f4d7c800fb789dfa2e057",
+   "title": "bar counter"
+  }
+ ],
+ "def": {
+  "label": "Bar counter, carved timber, curved L",
+  "file": "pub-bar-counter-carved.glb",
+  "sets": [
+   "pub",
+   "cabaret",
+   "social-club"
+  ],
+  "type": "bar",
+  "style": "sketchfab",
+  "mount": "floor",
+  "size": [
+   2.356,
+   1.1,
+   3.123
+  ],
+  "credit": "Gnossiennes - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

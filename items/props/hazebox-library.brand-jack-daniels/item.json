@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.brand-jack-daniels",
+ "key": "hazebox-library.brand-jack-daniels",
+ "order": 167,
+ "name": "Jack Daniel's bottle",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "decor",
+  "nightclub",
+  "pub",
+  "social-club"
+ ],
+ "size": [
+  0.075,
+  0.24,
+  0.075
+ ],
+ "assets": [
+  {
+   "file": "brand-jack-daniels.glb",
+   "creator": "smakologg",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/c6767ab4ce0b4a5897f3f74b58175654",
+   "title": "Jack Daniels"
+  }
+ ],
+ "def": {
+  "label": "Jack Daniel's bottle",
+  "file": "brand-jack-daniels.glb",
+  "sets": [
+   "pub",
+   "nightclub",
+   "social-club"
+  ],
+  "type": "decor",
+  "style": "sketchfab",
+  "mount": "table-top",
+  "size": [
+   0.075,
+   0.24,
+   0.075
+  ],
+  "credit": "smakologg - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

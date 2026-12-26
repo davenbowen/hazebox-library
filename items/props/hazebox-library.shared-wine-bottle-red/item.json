@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.shared-wine-bottle-red",
+ "key": "hazebox-library.shared-wine-bottle-red",
+ "order": 140,
+ "name": "Red wine bottle",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "cabaret",
+  "cafe",
+  "corporate",
+  "decor",
+  "pub",
+  "wedding"
+ ],
+ "size": [
+  0.082,
+  0.31,
+  0.082
+ ],
+ "assets": [
+  {
+   "file": "shared-wine-bottle-red.glb",
+   "creator": "sotocodes",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/651e6b77329043ecb89cf5e75f5fe209",
+   "title": "Wine Bottle"
+  }
+ ],
+ "def": {
+  "label": "Red wine bottle",
+  "file": "shared-wine-bottle-red.glb",
+  "sets": [
+   "wedding",
+   "cafe",
+   "corporate",
+   "cabaret",
+   "pub"
+  ],
+  "type": "decor",
+  "style": "sketchfab",
+  "mount": "table-top",
+  "size": [
+   0.082,
+   0.31,
+   0.082
+  ],
+  "credit": "sotocodes - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

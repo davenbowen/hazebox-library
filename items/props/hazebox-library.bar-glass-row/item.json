@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.bar-glass-row",
+ "key": "hazebox-library.bar-glass-row",
+ "order": 129,
+ "name": "Glass collection, row (shelf dressing)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "bar",
+  "cabaret",
+  "cafe",
+  "nightclub",
+  "pub",
+  "wedding"
+ ],
+ "size": [
+  1.243,
+  0.2,
+  0.137
+ ],
+ "assets": [
+  {
+   "file": "bar-glass-row.glb",
+   "creator": "marcussamiran",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/0ff8fc5007dd4e9da675109fe7c443d6",
+   "title": "Glass Collection"
+  }
+ ],
+ "def": {
+  "label": "Glass collection, row (shelf dressing)",
+  "file": "bar-glass-row.glb",
+  "sets": [
+   "pub",
+   "cafe",
+   "wedding",
+   "cabaret",
+   "nightclub"
+  ],
+  "type": "bar",
+  "style": "sketchfab",
+  "mount": "table-top",
+  "size": [
+   1.243,
+   0.2,
+   0.137
+  ],
+  "credit": "marcussamiran - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

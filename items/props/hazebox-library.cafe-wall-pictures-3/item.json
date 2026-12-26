@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.cafe-wall-pictures-3",
+ "key": "hazebox-library.cafe-wall-pictures-3",
+ "order": 155,
+ "name": "Cafe wall pictures, three frames",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "cafe",
+  "decor",
+  "pub",
+  "wedding"
+ ],
+ "size": [
+  1.834,
+  0.79,
+  0.026
+ ],
+ "assets": [
+  {
+   "file": "cafe-wall-pictures-3.glb",
+   "creator": "ponchoguy",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/7016b8389cdc45658bb1399f476fad00",
+   "title": "Cafe Wall Pictures"
+  }
+ ],
+ "def": {
+  "label": "Cafe wall pictures, three frames",
+  "file": "cafe-wall-pictures-3.glb",
+  "sets": [
+   "cafe",
+   "pub",
+   "wedding"
+  ],
+  "type": "decor",
+  "style": "sketchfab",
+  "mount": "wall",
+  "size": [
+   1.834,
+   0.79,
+   0.026
+  ],
+  "credit": "ponchoguy - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

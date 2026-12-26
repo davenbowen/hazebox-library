@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.game-slot-machine-single",
+ "key": "hazebox-library.game-slot-machine-single",
+ "order": 88,
+ "name": "Slot machine, single (poker machine)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "game",
+  "pub",
+  "social-club"
+ ],
+ "size": [
+  0.817,
+  1.6,
+  0.677
+ ],
+ "assets": [
+  {
+   "file": "game-slot-machine-single.glb",
+   "creator": "morrrtu1o",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/slot-machine-d58181162e154af2ab73e8667db2e81d",
+   "title": "Slot_machine"
+  }
+ ],
+ "def": {
+  "label": "Slot machine, single (poker machine)",
+  "file": "game-slot-machine-single.glb",
+  "sets": [
+   "social-club",
+   "pub"
+  ],
+  "type": "game",
+  "style": "sketchfab",
+  "mount": "floor",
+  "size": [
+   0.817,
+   1.6,
+   0.677
+  ],
+  "credit": "morrrtu1o - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0",
+  "light": {
+   "kind": "glow",
+   "mapGlow": 0.4
+  }
+ }
+}

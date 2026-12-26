@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.brand-pepsi-fridge",
+ "key": "hazebox-library.brand-pepsi-fridge",
+ "order": 161,
+ "name": "Pepsi glass-door fridge",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "bar",
+  "cafe",
+  "festival",
+  "pub",
+  "social-club"
+ ],
+ "size": [
+  0.872,
+  1.9,
+  0.961
+ ],
+ "assets": [
+  {
+   "file": "brand-pepsi-fridge.glb",
+   "creator": "AJAY.K",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/f4e2137d8296440f9703b430c6ab4124",
+   "title": "Pepsi fridge"
+  }
+ ],
+ "def": {
+  "label": "Pepsi glass-door fridge",
+  "file": "brand-pepsi-fridge.glb",
+  "sets": [
+   "pub",
+   "cafe",
+   "festival",
+   "social-club"
+  ],
+  "type": "bar",
+  "style": "sketchfab",
+  "mount": "floor",
+  "size": [
+   0.872,
+   1.9,
+   0.961
+  ],
+  "credit": "AJAY.K - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

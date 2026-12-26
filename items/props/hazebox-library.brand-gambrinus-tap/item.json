@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.brand-gambrinus-tap",
+ "key": "hazebox-library.brand-gambrinus-tap",
+ "order": 173,
+ "name": "Gambrinus beer tap tower, twin",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "bar",
+  "festival",
+  "pub"
+ ],
+ "size": [
+  0.355,
+  0.5,
+  0.217
+ ],
+ "assets": [
+  {
+   "file": "brand-gambrinus-tap.glb",
+   "creator": "dominikfonta",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/4d3b51fd2e1a4172a91058b7cb59a51f",
+   "title": "Gambrinus beer tap"
+  }
+ ],
+ "def": {
+  "label": "Gambrinus beer tap tower, twin",
+  "file": "brand-gambrinus-tap.glb",
+  "sets": [
+   "pub",
+   "festival"
+  ],
+  "type": "bar",
+  "style": "sketchfab",
+  "mount": "table-top",
+  "size": [
+   0.355,
+   0.5,
+   0.217
+  ],
+  "credit": "dominikfonta - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

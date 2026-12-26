@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.lounge-radiogram-midcentury",
+ "key": "hazebox-library.lounge-radiogram-midcentury",
+ "order": 141,
+ "name": "Mid-century radiogram console",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "cabaret",
+  "cafe",
+  "decor",
+  "lounge"
+ ],
+ "size": [
+  1.533,
+  0.7,
+  0.478
+ ],
+ "assets": [
+  {
+   "file": "lounge-radiogram-midcentury.glb",
+   "creator": "MattDonlan",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/a9d5edadaf494489b33d4e98290d349b",
+   "title": "Zenith Console mid-century"
+  }
+ ],
+ "def": {
+  "label": "Mid-century radiogram console",
+  "file": "lounge-radiogram-midcentury.glb",
+  "sets": [
+   "cafe",
+   "cabaret",
+   "lounge"
+  ],
+  "type": "decor",
+  "style": "sketchfab",
+  "mount": "floor",
+  "size": [
+   1.533,
+   0.7,
+   0.478
+  ],
+  "credit": "MattDonlan - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

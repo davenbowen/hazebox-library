@@ -1,0 +1,66 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.wed-sofa-classic",
+ "key": "hazebox-library.wed-sofa-classic",
+ "order": 36,
+ "name": "Sofa, classic French cream",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "cabaret",
+  "seating",
+  "wedding"
+ ],
+ "size": [
+  1.571,
+  0.797,
+  0.66
+ ],
+ "assets": [
+  {
+   "file": "wed-sofa-classic.glb",
+   "creator": "Kirill Sannikov",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/Sofa_01",
+   "title": "Sofa 01"
+  }
+ ],
+ "def": {
+  "label": "Sofa, classic French cream",
+  "file": "wed-sofa-classic.glb",
+  "sets": [
+   "wedding",
+   "cabaret"
+  ],
+  "type": "seating",
+  "style": "classic",
+  "mount": "floor",
+  "size": [
+   1.571,
+   0.797,
+   0.66
+  ],
+  "credit": "Kirill Sannikov - Poly Haven (CC0)",
+  "licence": "CC0",
+  "slots": [
+   {
+    "x": -0.38,
+    "z": -0.102,
+    "rotY": 0,
+    "kind": "seat",
+    "sink": 0.03,
+    "h": 0.381
+   },
+   {
+    "x": 0.38,
+    "z": -0.103,
+    "rotY": 0,
+    "kind": "seat",
+    "sink": 0.03,
+    "h": 0.381
+   }
+  ]
+ }
+}

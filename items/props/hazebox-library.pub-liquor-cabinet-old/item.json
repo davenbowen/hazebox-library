@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.pub-liquor-cabinet-old",
+ "key": "hazebox-library.pub-liquor-cabinet-old",
+ "order": 121,
+ "name": "Old timber liquor cabinet, glass doors (no bottles; depth squashed to 0.63 m)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "bar",
+  "cabaret",
+  "nightclub",
+  "pub",
+  "social-club"
+ ],
+ "size": [
+  2.423,
+  2.1,
+  0.626
+ ],
+ "assets": [
+  {
+   "file": "pub-liquor-cabinet-old.glb",
+   "creator": "alexworkflows",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/c9c91f67104e460d9ce22afc0b3475ab",
+   "title": "Old Wood Liquor Cabinet"
+  }
+ ],
+ "def": {
+  "label": "Old timber liquor cabinet, glass doors (no bottles; depth squashed to 0.63 m)",
+  "file": "pub-liquor-cabinet-old.glb",
+  "sets": [
+   "pub",
+   "social-club",
+   "cabaret",
+   "nightclub"
+  ],
+  "type": "bar",
+  "style": "sketchfab",
+  "mount": "wall",
+  "size": [
+   2.423,
+   2.1,
+   0.626
+  ],
+  "credit": "alexworkflows - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

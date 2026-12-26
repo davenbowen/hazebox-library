@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.by-shrubs-tall",
+ "key": "hazebox-library.by-shrubs-tall",
+ "order": 251,
+ "name": "Shrubs, tall (row of 4, 1.7 m)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "backyard",
+  "outdoor"
+ ],
+ "size": [
+  6.06,
+  1.7,
+  2.29
+ ],
+ "assets": [
+  {
+   "file": "by-shrubs-tall.glb",
+   "creator": "Rico Cilliers",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/shrub_02",
+   "title": "Shrub 02"
+  }
+ ],
+ "def": {
+  "label": "Shrubs, tall (row of 4, 1.7 m)",
+  "file": "by-shrubs-tall.glb",
+  "sets": [
+   "backyard"
+  ],
+  "type": "outdoor",
+  "style": "garden",
+  "mount": "floor",
+  "size": [
+   6.06,
+   1.7,
+   2.29
+  ],
+  "credit": "Rico Cilliers - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

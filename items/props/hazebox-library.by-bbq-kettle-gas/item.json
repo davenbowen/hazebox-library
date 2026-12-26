@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.by-bbq-kettle-gas",
+ "key": "hazebox-library.by-bbq-kettle-gas",
+ "order": 207,
+ "name": "Kettle BBQ + gas grill",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "backyard",
+  "outdoor"
+ ],
+ "size": [
+  2.0,
+  1.15,
+  0.63
+ ],
+ "assets": [
+  {
+   "file": "by-bbq-kettle-gas.glb",
+   "creator": "Caboose3d",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/bbq-grills-99f8e23e8d38459eb75a82d5092251af",
+   "title": "BBQ Grills"
+  }
+ ],
+ "def": {
+  "label": "Kettle BBQ + gas grill",
+  "file": "by-bbq-kettle-gas.glb",
+  "sets": [
+   "backyard"
+  ],
+  "type": "outdoor",
+  "style": "sketchfab",
+  "mount": "floor",
+  "size": [
+   2.0,
+   1.15,
+   0.63
+  ],
+  "credit": "Caboose3d - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0",
+  "crew": [
+   {
+    "x": 0.5,
+    "z": 0.75,
+    "rotY": 180,
+    "posture": "stand",
+    "role": "bar"
+   }
+  ]
+ }
+}

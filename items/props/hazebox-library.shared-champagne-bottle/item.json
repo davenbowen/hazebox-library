@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.shared-champagne-bottle",
+ "key": "hazebox-library.shared-champagne-bottle",
+ "order": 139,
+ "name": "Champagne bottle",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "cabaret",
+  "corporate",
+  "decor",
+  "nightclub",
+  "wedding"
+ ],
+ "size": [
+  0.074,
+  0.3,
+  0.074
+ ],
+ "assets": [
+  {
+   "file": "shared-champagne-bottle.glb",
+   "creator": "Sirolalo",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/a3947c1c74484bc2940e60ffd2e84b9a",
+   "title": "Bottle of Champagne"
+  }
+ ],
+ "def": {
+  "label": "Champagne bottle",
+  "file": "shared-champagne-bottle.glb",
+  "sets": [
+   "wedding",
+   "corporate",
+   "cabaret",
+   "nightclub"
+  ],
+  "type": "decor",
+  "style": "sketchfab",
+  "mount": "table-top",
+  "size": [
+   0.074,
+   0.3,
+   0.074
+  ],
+  "credit": "Sirolalo - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.shared-wine-bottle-glass",
+ "key": "hazebox-library.shared-wine-bottle-glass",
+ "order": 130,
+ "name": "Red wine bottle + glass (table-top)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "cabaret",
+  "cafe",
+  "corporate",
+  "decor",
+  "wedding"
+ ],
+ "size": [
+  0.174,
+  0.31,
+  0.076
+ ],
+ "assets": [
+  {
+   "file": "shared-wine-bottle-glass.glb",
+   "creator": "JoeDev",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/13027525814d4c4ea07d4e12549cb9ef",
+   "title": "Wine Bottle and Glass"
+  }
+ ],
+ "def": {
+  "label": "Red wine bottle + glass (table-top)",
+  "file": "shared-wine-bottle-glass.glb",
+  "sets": [
+   "wedding",
+   "cafe",
+   "corporate",
+   "cabaret"
+  ],
+  "type": "decor",
+  "style": "sketchfab",
+  "mount": "table-top",
+  "size": [
+   0.174,
+   0.31,
+   0.076
+  ],
+  "credit": "JoeDev - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.shared-piano-upright-steinway",
+ "key": "hazebox-library.shared-piano-upright-steinway",
+ "order": 106,
+ "name": "Upright piano, Steinway style",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "cabaret",
+  "country-hall",
+  "decor",
+  "pub",
+  "social-club"
+ ],
+ "size": [
+  1.5,
+  1.332,
+  0.604
+ ],
+ "assets": [
+  {
+   "file": "shared-piano-upright-steinway.glb",
+   "creator": "boogie4631",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/steinway-upright-piano-b16b18ce804644cfa13f335487648ebc",
+   "title": "Steinway Upright Piano"
+  }
+ ],
+ "def": {
+  "label": "Upright piano, Steinway style",
+  "file": "shared-piano-upright-steinway.glb",
+  "sets": [
+   "pub",
+   "social-club",
+   "country-hall",
+   "cabaret"
+  ],
+  "type": "decor",
+  "style": "sketchfab",
+  "mount": "floor",
+  "size": [
+   1.5,
+   1.332,
+   0.604
+  ],
+  "credit": "boogie4631 - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

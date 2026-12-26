@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.brand-red-bull-can",
+ "key": "hazebox-library.brand-red-bull-can",
+ "order": 172,
+ "name": "Red Bull can",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "decor",
+  "festival",
+  "nightclub"
+ ],
+ "size": [
+  0.057,
+  0.168,
+  0.058
+ ],
+ "assets": [
+  {
+   "file": "brand-red-bull-can.glb",
+   "creator": "martin_dalm",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/2a29aa47ffd74b6395d07cd270db4735",
+   "title": "Red Bull can"
+  }
+ ],
+ "def": {
+  "label": "Red Bull can",
+  "file": "brand-red-bull-can.glb",
+  "sets": [
+   "nightclub",
+   "festival"
+  ],
+  "type": "decor",
+  "style": "sketchfab",
+  "mount": "table-top",
+  "size": [
+   0.057,
+   0.168,
+   0.058
+  ],
+  "credit": "martin_dalm - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

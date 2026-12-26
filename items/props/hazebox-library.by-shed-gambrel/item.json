@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.by-shed-gambrel",
+ "key": "hazebox-library.by-shed-gambrel",
+ "order": 216,
+ "name": "Garden shed, gambrel roof",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "backyard",
+  "structure"
+ ],
+ "size": [
+  2.33,
+  2.3,
+  3.52
+ ],
+ "assets": [
+  {
+   "file": "by-shed-gambrel.glb",
+   "creator": "jimbogies",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/backyard-utility-shed-70154ba65c7d4ba0b5f081fd0eb35f68",
+   "title": "Backyard Utility Shed"
+  }
+ ],
+ "def": {
+  "label": "Garden shed, gambrel roof",
+  "file": "by-shed-gambrel.glb",
+  "sets": [
+   "backyard"
+  ],
+  "type": "structure",
+  "style": "sketchfab",
+  "mount": "floor",
+  "size": [
+   2.33,
+   2.3,
+   3.52
+  ],
+  "credit": "jimbogies - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

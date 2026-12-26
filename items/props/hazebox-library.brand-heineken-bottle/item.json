@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.brand-heineken-bottle",
+ "key": "hazebox-library.brand-heineken-bottle",
+ "order": 163,
+ "name": "Heineken bottle",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "decor",
+  "festival",
+  "nightclub",
+  "pub",
+  "social-club"
+ ],
+ "size": [
+  0.07,
+  0.25,
+  0.07
+ ],
+ "assets": [
+  {
+   "file": "brand-heineken-bottle.glb",
+   "creator": "cygnos",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/7463f999a5674b22a10ac4f6e9ca35fe",
+   "title": "Heineken bottle"
+  }
+ ],
+ "def": {
+  "label": "Heineken bottle",
+  "file": "brand-heineken-bottle.glb",
+  "sets": [
+   "pub",
+   "nightclub",
+   "festival",
+   "social-club"
+  ],
+  "type": "decor",
+  "style": "sketchfab",
+  "mount": "table-top",
+  "size": [
+   0.07,
+   0.25,
+   0.07
+  ],
+  "credit": "cygnos - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

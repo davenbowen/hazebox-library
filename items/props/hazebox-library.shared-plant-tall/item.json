@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.shared-plant-tall",
+ "key": "hazebox-library.shared-plant-tall",
+ "order": 114,
+ "name": "Tall potted house plant, 1.7 m",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "cafe",
+  "corporate",
+  "decor",
+  "shared"
+ ],
+ "size": [
+  1.325,
+  1.7,
+  1.373
+ ],
+ "assets": [
+  {
+   "file": "shared-plant-tall.glb",
+   "creator": "DevonCarlson",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/tall-potted-house-plant-9d67ee5efd7e414ebf81a3dcc6bf7ada",
+   "title": "Tall Potted House Plant"
+  }
+ ],
+ "def": {
+  "label": "Tall potted house plant, 1.7 m",
+  "file": "shared-plant-tall.glb",
+  "sets": [
+   "shared",
+   "corporate",
+   "cafe"
+  ],
+  "type": "decor",
+  "style": "sketchfab",
+  "mount": "floor",
+  "size": [
+   1.325,
+   1.7,
+   1.373
+  ],
+  "credit": "DevonCarlson - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

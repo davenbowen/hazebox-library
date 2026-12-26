@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.brand-absolut",
+ "key": "hazebox-library.brand-absolut",
+ "order": 170,
+ "name": "Absolut Vodka 1 L",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "cabaret",
+  "decor",
+  "nightclub",
+  "pub"
+ ],
+ "size": [
+  0.096,
+  0.3,
+  0.096
+ ],
+ "assets": [
+  {
+   "file": "brand-absolut.glb",
+   "creator": "Saandy",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/e11913a2fcdb41d5badfa841d6448c90",
+   "title": "Absolut 1L"
+  }
+ ],
+ "def": {
+  "label": "Absolut Vodka 1 L",
+  "file": "brand-absolut.glb",
+  "sets": [
+   "pub",
+   "nightclub",
+   "cabaret"
+  ],
+  "type": "decor",
+  "style": "sketchfab",
+  "mount": "table-top",
+  "size": [
+   0.096,
+   0.3,
+   0.096
+  ],
+  "credit": "Saandy - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

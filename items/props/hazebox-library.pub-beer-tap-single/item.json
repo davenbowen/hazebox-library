@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.pub-beer-tap-single",
+ "key": "hazebox-library.pub-beer-tap-single",
+ "order": 123,
+ "name": "Beer tap tower, chrome (counter-top)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "bar",
+  "cabaret",
+  "nightclub",
+  "pub",
+  "social-club"
+ ],
+ "size": [
+  0.112,
+  0.39,
+  0.193
+ ],
+ "assets": [
+  {
+   "file": "pub-beer-tap-single.glb",
+   "creator": "plaggy",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/0786303b90ab413e9123481b528655cc",
+   "title": "CC0 - Beer Tap"
+  }
+ ],
+ "def": {
+  "label": "Beer tap tower, chrome (counter-top)",
+  "file": "pub-beer-tap-single.glb",
+  "sets": [
+   "pub",
+   "social-club",
+   "cabaret",
+   "nightclub"
+  ],
+  "type": "bar",
+  "style": "sketchfab",
+  "mount": "table-top",
+  "size": [
+   0.112,
+   0.39,
+   0.193
+  ],
+  "credit": "plaggy - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

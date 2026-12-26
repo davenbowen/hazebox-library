@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.brand-johnnie-walker",
+ "key": "hazebox-library.brand-johnnie-walker",
+ "order": 171,
+ "name": "Johnnie Walker Black (special bottle)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "cabaret",
+  "decor",
+  "nightclub",
+  "pub"
+ ],
+ "size": [
+  0.071,
+  0.29,
+  0.071
+ ],
+ "assets": [
+  {
+   "file": "brand-johnnie-walker.glb",
+   "creator": "grooshka82",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/08eb401b92b8419195ba14046771f77f",
+   "title": "Johnnie Walker Black"
+  }
+ ],
+ "def": {
+  "label": "Johnnie Walker Black (special bottle)",
+  "file": "brand-johnnie-walker.glb",
+  "sets": [
+   "pub",
+   "nightclub",
+   "cabaret"
+  ],
+  "type": "decor",
+  "style": "sketchfab",
+  "mount": "table-top",
+  "size": [
+   0.071,
+   0.29,
+   0.071
+  ],
+  "credit": "grooshka82 - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

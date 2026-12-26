@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.by-flowers-gazania",
+ "key": "hazebox-library.by-flowers-gazania",
+ "order": 238,
+ "name": "Gazania flowers, bed planting 1.5 m",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "backyard",
+  "outdoor"
+ ],
+ "size": [
+  1.48,
+  0.16,
+  0.7
+ ],
+ "assets": [
+  {
+   "file": "by-flowers-gazania.glb",
+   "creator": "James Ray Cock, Jenelle van Heerden",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/flower_gazania",
+   "title": "Flower Gazania"
+  }
+ ],
+ "def": {
+  "label": "Gazania flowers, bed planting 1.5 m",
+  "file": "by-flowers-gazania.glb",
+  "sets": [
+   "backyard"
+  ],
+  "type": "outdoor",
+  "style": "garden",
+  "mount": "floor",
+  "size": [
+   1.48,
+   0.16,
+   0.7
+  ],
+  "credit": "James Ray Cock, Jenelle van Heerden - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

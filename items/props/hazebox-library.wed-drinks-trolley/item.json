@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.wed-drinks-trolley",
+ "key": "hazebox-library.wed-drinks-trolley",
+ "order": 132,
+ "name": "Drinks trolley, brass, with bottles",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "bar",
+  "cabaret",
+  "corporate",
+  "wedding"
+ ],
+ "size": [
+  0.541,
+  0.85,
+  0.659
+ ],
+ "assets": [
+  {
+   "file": "wed-drinks-trolley.glb",
+   "creator": "mattruszala",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/ab8f2a2449a3431bbf0ac57dcb86b933",
+   "title": "Trolley Bar"
+  }
+ ],
+ "def": {
+  "label": "Drinks trolley, brass, with bottles",
+  "file": "wed-drinks-trolley.glb",
+  "sets": [
+   "wedding",
+   "cabaret",
+   "corporate"
+  ],
+  "type": "bar",
+  "style": "sketchfab",
+  "mount": "floor",
+  "size": [
+   0.541,
+   0.85,
+   0.659
+  ],
+  "credit": "mattruszala - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

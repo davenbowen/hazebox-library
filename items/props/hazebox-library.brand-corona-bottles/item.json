@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.brand-corona-bottles",
+ "key": "hazebox-library.brand-corona-bottles",
+ "order": 164,
+ "name": "Corona bottles x3",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "decor",
+  "festival",
+  "nightclub",
+  "pub"
+ ],
+ "size": [
+  0.234,
+  0.235,
+  0.059
+ ],
+ "assets": [
+  {
+   "file": "brand-corona-bottles.glb",
+   "creator": "liorlevi99",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/59be759d7bc146bcbb27b5f3e6fbb0f1",
+   "title": "Corona bottles x3"
+  }
+ ],
+ "def": {
+  "label": "Corona bottles x3",
+  "file": "brand-corona-bottles.glb",
+  "sets": [
+   "pub",
+   "nightclub",
+   "festival"
+  ],
+  "type": "decor",
+  "style": "sketchfab",
+  "mount": "table-top",
+  "size": [
+   0.234,
+   0.235,
+   0.059
+  ],
+  "credit": "liorlevi99 - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

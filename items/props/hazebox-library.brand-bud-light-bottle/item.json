@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.brand-bud-light-bottle",
+ "key": "hazebox-library.brand-bud-light-bottle",
+ "order": 165,
+ "name": "Bud Light bottle",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "decor",
+  "festival",
+  "nightclub",
+  "pub"
+ ],
+ "size": [
+  0.055,
+  0.23,
+  0.055
+ ],
+ "assets": [
+  {
+   "file": "brand-bud-light-bottle.glb",
+   "creator": "Yanez-Designs",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/6cef46fc5672443185c5f9b46d8d7fa4",
+   "title": "Bud Light bottle"
+  }
+ ],
+ "def": {
+  "label": "Bud Light bottle",
+  "file": "brand-bud-light-bottle.glb",
+  "sets": [
+   "pub",
+   "nightclub",
+   "festival"
+  ],
+  "type": "decor",
+  "style": "sketchfab",
+  "mount": "table-top",
+  "size": [
+   0.055,
+   0.23,
+   0.055
+  ],
+  "credit": "Yanez-Designs - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

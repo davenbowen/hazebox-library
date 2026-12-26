@@ -1,0 +1,68 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.cab-art-deco-bar",
+ "key": "hazebox-library.cab-art-deco-bar",
+ "order": 134,
+ "name": "Art-deco bar, counter + back arch",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "bar",
+  "cabaret",
+  "nightclub",
+  "theatre",
+  "wedding"
+ ],
+ "size": [
+  3.301,
+  2.6,
+  1.484
+ ],
+ "assets": [
+  {
+   "file": "cab-art-deco-bar.glb",
+   "creator": "rixx_vr",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/385733562f074903ba593ff29359fd4d",
+   "title": "Art Deco Bar"
+  }
+ ],
+ "def": {
+  "label": "Art-deco bar, counter + back arch",
+  "file": "cab-art-deco-bar.glb",
+  "sets": [
+   "cabaret",
+   "wedding",
+   "theatre",
+   "nightclub"
+  ],
+  "type": "bar",
+  "style": "sketchfab",
+  "mount": "floor",
+  "size": [
+   3.301,
+   2.6,
+   1.484
+  ],
+  "credit": "rixx_vr - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0",
+  "crew": [
+   {
+    "x": -0.6,
+    "z": -0.22,
+    "rotY": 0,
+    "posture": "stand",
+    "role": "bar"
+   },
+   {
+    "x": 0.7,
+    "z": -0.28,
+    "rotY": 180,
+    "posture": "stand",
+    "role": "bar"
+   }
+  ]
+ }
+}

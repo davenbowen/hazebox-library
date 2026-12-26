@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.wed-vase-white",
+ "key": "hazebox-library.wed-vase-white",
+ "order": 34,
+ "name": "White ceramic vase (table-top)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "cafe",
+  "corporate",
+  "decor",
+  "wedding"
+ ],
+ "size": [
+  0.203,
+  0.4,
+  0.204
+ ],
+ "assets": [
+  {
+   "file": "wed-vase-white.glb",
+   "creator": "James Ray Cock",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/ceramic_vase_01",
+   "title": "Ceramic Vase 01"
+  }
+ ],
+ "def": {
+  "label": "White ceramic vase (table-top)",
+  "file": "wed-vase-white.glb",
+  "sets": [
+   "wedding",
+   "cafe",
+   "corporate"
+  ],
+  "type": "decor",
+  "style": "formal",
+  "mount": "table-top",
+  "size": [
+   0.203,
+   0.4,
+   0.204
+  ],
+  "credit": "James Ray Cock - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.by-garden-sprinkler",
+ "key": "hazebox-library.by-garden-sprinkler",
+ "order": 249,
+ "name": "Garden sprinkler",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "backyard",
+  "outdoor"
+ ],
+ "size": [
+  0.351,
+  0.203,
+  0.249
+ ],
+ "assets": [
+  {
+   "file": "by-garden-sprinkler.glb",
+   "creator": "Amal Kumar",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/garden_sprinkler_01",
+   "title": "Garden Sprinkler 01"
+  }
+ ],
+ "def": {
+  "label": "Garden sprinkler",
+  "file": "by-garden-sprinkler.glb",
+  "sets": [
+   "backyard"
+  ],
+  "type": "outdoor",
+  "style": "garden",
+  "mount": "floor",
+  "size": [
+   0.351,
+   0.203,
+   0.249
+  ],
+  "credit": "Amal Kumar - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

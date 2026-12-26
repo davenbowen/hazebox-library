@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.by-fence-picket-white",
+ "key": "hazebox-library.by-fence-picket-white",
+ "order": 213,
+ "name": "White picket fence 5.6 m x 1 m",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "backyard",
+  "structure"
+ ],
+ "size": [
+  5.62,
+  1.0,
+  0.04
+ ],
+ "assets": [
+  {
+   "file": "by-fence-picket-white.glb",
+   "creator": "marishka1611",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/the-fence-is-white-low-poly-47a64f7da74041a2938f95d549b42f9a",
+   "title": "The fence is white (Low poly)"
+  }
+ ],
+ "def": {
+  "label": "White picket fence 5.6 m x 1 m",
+  "file": "by-fence-picket-white.glb",
+  "sets": [
+   "backyard"
+  ],
+  "type": "structure",
+  "style": "sketchfab",
+  "mount": "floor",
+  "size": [
+   5.62,
+   1.0,
+   0.04
+  ],
+  "credit": "marishka1611 - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

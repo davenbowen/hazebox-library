@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.cafe-espresso-machine",
+ "key": "hazebox-library.cafe-espresso-machine",
+ "order": 137,
+ "name": "Commercial espresso machine (counter-top)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "bar",
+  "cafe",
+  "corporate",
+  "wedding"
+ ],
+ "size": [
+  0.802,
+  0.55,
+  0.531
+ ],
+ "assets": [
+  {
+   "file": "cafe-espresso-machine.glb",
+   "creator": "mreslan",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/bab05bc7805d4b0dbc2cdcbb48441956",
+   "title": "Commercial Coffee Machine"
+  }
+ ],
+ "def": {
+  "label": "Commercial espresso machine (counter-top)",
+  "file": "cafe-espresso-machine.glb",
+  "sets": [
+   "cafe",
+   "corporate",
+   "wedding"
+  ],
+  "type": "bar",
+  "style": "sketchfab",
+  "mount": "table-top",
+  "size": [
+   0.802,
+   0.55,
+   0.531
+  ],
+  "credit": "mreslan - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

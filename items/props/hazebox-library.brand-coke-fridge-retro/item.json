@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.brand-coke-fridge-retro",
+ "key": "hazebox-library.brand-coke-fridge-retro",
+ "order": 158,
+ "name": "Coca-Cola fridge, retro",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "bar",
+  "cafe",
+  "festival",
+  "nightclub",
+  "pub"
+ ],
+ "size": [
+  0.903,
+  1.5,
+  0.625
+ ],
+ "assets": [
+  {
+   "file": "brand-coke-fridge-retro.glb",
+   "creator": "sanchibbo",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/03d5d9552c884d1795cc810f835bd2fe",
+   "title": "Retro Coca-Cola fridge"
+  }
+ ],
+ "def": {
+  "label": "Coca-Cola fridge, retro",
+  "file": "brand-coke-fridge-retro.glb",
+  "sets": [
+   "pub",
+   "cafe",
+   "festival",
+   "nightclub"
+  ],
+  "type": "bar",
+  "style": "sketchfab",
+  "mount": "floor",
+  "size": [
+   0.903,
+   1.5,
+   0.625
+  ],
+  "credit": "sanchibbo - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

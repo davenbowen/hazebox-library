@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.shared-piano-grand",
+ "key": "hazebox-library.shared-piano-grand",
+ "order": 107,
+ "name": "Grand piano (baby grand), black",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "cabaret",
+  "corporate",
+  "decor",
+  "theatre",
+  "wedding"
+ ],
+ "size": [
+  1.086,
+  1.164,
+  1.85
+ ],
+ "assets": [
+  {
+   "file": "shared-piano-grand.glb",
+   "creator": "farhad.Guli",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/grand-piano-371090c279ff4e77a59acdebc25b5892",
+   "title": "Grand Piano"
+  }
+ ],
+ "def": {
+  "label": "Grand piano (baby grand), black",
+  "file": "shared-piano-grand.glb",
+  "sets": [
+   "wedding",
+   "cabaret",
+   "corporate",
+   "theatre"
+  ],
+  "type": "decor",
+  "style": "sketchfab",
+  "mount": "floor",
+  "size": [
+   1.086,
+   1.164,
+   1.85
+  ],
+  "credit": "farhad.Guli - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

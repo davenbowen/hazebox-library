@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.pub-wine-rack-bottles",
+ "key": "hazebox-library.pub-wine-rack-bottles",
+ "order": 124,
+ "name": "Wine rack, black steel, with bottles",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "bar",
+  "cabaret",
+  "cafe",
+  "pub",
+  "wedding"
+ ],
+ "size": [
+  1.379,
+  1.24,
+  0.195
+ ],
+ "assets": [
+  {
+   "file": "pub-wine-rack-bottles.glb",
+   "creator": "Manix3D",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/99417f8816274a1494da6e02dd080b78",
+   "title": "3D Wine Rack - Shelf - Mid Poly"
+  }
+ ],
+ "def": {
+  "label": "Wine rack, black steel, with bottles",
+  "file": "pub-wine-rack-bottles.glb",
+  "sets": [
+   "pub",
+   "cafe",
+   "wedding",
+   "cabaret"
+  ],
+  "type": "bar",
+  "style": "sketchfab",
+  "mount": "floor",
+  "size": [
+   1.379,
+   1.24,
+   0.195
+  ],
+  "credit": "Manix3D - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

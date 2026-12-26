@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.wed-fairy-light-backdrop",
+ "key": "hazebox-library.wed-fairy-light-backdrop",
+ "order": 29,
+ "name": "Backdrop 3 m: sheer white drape + fairy lights",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "cafe",
+  "staging",
+  "wedding"
+ ],
+ "size": [
+  3.45,
+  2.62,
+  0.45
+ ],
+ "assets": [
+  {
+   "file": "wed-fairy-light-backdrop.glb",
+   "creator": "Hazebox Library",
+   "licence": "own"
+  }
+ ],
+ "def": {
+  "label": "Backdrop 3 m: sheer white drape + fairy lights",
+  "file": "wed-fairy-light-backdrop.glb",
+  "sets": [
+   "wedding",
+   "cafe"
+  ],
+  "type": "staging",
+  "style": "formal",
+  "mount": "floor",
+  "size": [
+   3.45,
+   2.62,
+   0.45
+  ],
+  "credit": "Hazebox (built in code)",
+  "licence": "own",
+  "light": {
+   "kind": "lamp",
+   "cd": 0,
+   "mats": [
+    "fairy_bulb"
+   ],
+   "k": 2500,
+   "glow": 2.5
+  }
+ }
+}

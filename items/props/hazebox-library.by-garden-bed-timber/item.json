@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.by-garden-bed-timber",
+ "key": "hazebox-library.by-garden-bed-timber",
+ "order": 219,
+ "name": "Raised garden bed, timber, 1.8 m",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "backyard",
+  "outdoor"
+ ],
+ "size": [
+  1.8,
+  0.62,
+  1.01
+ ],
+ "assets": [
+  {
+   "file": "by-garden-bed-timber.glb",
+   "creator": "Ugol (tebylet)",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/wooden-garden-bed-planter-box-5e87e6d2a8754dd296fd6951826c34b5",
+   "title": "Wooden Garden Bed / Planter Box"
+  }
+ ],
+ "def": {
+  "label": "Raised garden bed, timber, 1.8 m",
+  "file": "by-garden-bed-timber.glb",
+  "sets": [
+   "backyard"
+  ],
+  "type": "outdoor",
+  "style": "sketchfab",
+  "mount": "floor",
+  "size": [
+   1.8,
+   0.62,
+   1.01
+  ],
+  "credit": "Ugol (tebylet) - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

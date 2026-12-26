@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.by-house-gabled-lot",
+ "key": "hazebox-library.by-house-gabled-lot",
+ "order": 215,
+ "name": "Neighbour's house on its lot (gabled, timber deck)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "backyard",
+  "structure"
+ ],
+ "size": [
+  18.66,
+  7.04,
+  33.29
+ ],
+ "assets": [
+  {
+   "file": "by-house-gabled-lot.glb",
+   "creator": "Richard O",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/double-storey-gabled-house-with-timber-deck-5154198a81084b22bc27b7c919797c13",
+   "title": "Double Storey Gabled House with Timber Deck"
+  }
+ ],
+ "def": {
+  "label": "Neighbour's house on its lot (gabled, timber deck)",
+  "file": "by-house-gabled-lot.glb",
+  "sets": [
+   "backyard"
+  ],
+  "type": "structure",
+  "style": "sketchfab",
+  "mount": "floor",
+  "size": [
+   18.66,
+   7.04,
+   33.29
+  ],
+  "credit": "Richard O - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

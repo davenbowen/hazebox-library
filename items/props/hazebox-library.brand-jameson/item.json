@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.brand-jameson",
+ "key": "hazebox-library.brand-jameson",
+ "order": 168,
+ "name": "Jameson bottle",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "decor",
+  "nightclub",
+  "pub",
+  "social-club"
+ ],
+ "size": [
+  0.075,
+  0.29,
+  0.075
+ ],
+ "assets": [
+  {
+   "file": "brand-jameson.glb",
+   "creator": "Saandy",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/c7817e4f48ac4d1ba902038c965e44d6",
+   "title": "Jameson"
+  }
+ ],
+ "def": {
+  "label": "Jameson bottle",
+  "file": "brand-jameson.glb",
+  "sets": [
+   "pub",
+   "nightclub",
+   "social-club"
+  ],
+  "type": "decor",
+  "style": "sketchfab",
+  "mount": "table-top",
+  "size": [
+   0.075,
+   0.29,
+   0.075
+  ],
+  "credit": "Saandy - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

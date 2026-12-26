@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.by-ground-plants-tiny",
+ "key": "hazebox-library.by-ground-plants-tiny",
+ "order": 242,
+ "name": "Small shrubs, clump 0.6 m",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "backyard",
+  "outdoor"
+ ],
+ "size": [
+  0.58,
+  0.22,
+  0.15
+ ],
+ "assets": [
+  {
+   "file": "by-ground-plants-tiny.glb",
+   "creator": "Rico Cilliers",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/shrub_04",
+   "title": "Shrub 04"
+  }
+ ],
+ "def": {
+  "label": "Small shrubs, clump 0.6 m",
+  "file": "by-ground-plants-tiny.glb",
+  "sets": [
+   "backyard"
+  ],
+  "type": "outdoor",
+  "style": "garden",
+  "mount": "floor",
+  "size": [
+   0.58,
+   0.22,
+   0.15
+  ],
+  "credit": "Rico Cilliers - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

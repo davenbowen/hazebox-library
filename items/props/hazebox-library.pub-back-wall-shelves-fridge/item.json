@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.pub-back-wall-shelves-fridge",
+ "key": "hazebox-library.pub-back-wall-shelves-fridge",
+ "order": 125,
+ "name": "Back wall dressing: floating shelves, bottles, fridge, signs",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "bar",
+  "cabaret",
+  "nightclub",
+  "pub",
+  "social-club"
+ ],
+ "size": [
+  5.402,
+  3.3,
+  0.752
+ ],
+ "assets": [
+  {
+   "file": "pub-back-wall-shelves-fridge.glb",
+   "creator": "AlessioPassera",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/92cb2bfb49454c59bb86b0fde08875c2",
+   "title": "Bar (back wall only)"
+  }
+ ],
+ "def": {
+  "label": "Back wall dressing: floating shelves, bottles, fridge, signs",
+  "file": "pub-back-wall-shelves-fridge.glb",
+  "sets": [
+   "pub",
+   "social-club",
+   "cabaret",
+   "nightclub"
+  ],
+  "type": "bar",
+  "style": "sketchfab",
+  "mount": "wall",
+  "size": [
+   5.402,
+   3.3,
+   0.752
+  ],
+  "credit": "AlessioPassera - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

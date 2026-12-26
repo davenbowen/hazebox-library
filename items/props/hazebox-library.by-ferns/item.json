@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.by-ferns",
+ "key": "hazebox-library.by-ferns",
+ "order": 237,
+ "name": "Ferns, clump of 4 (garden bed)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "backyard",
+  "outdoor"
+ ],
+ "size": [
+  1.97,
+  0.43,
+  1.72
+ ],
+ "assets": [
+  {
+   "file": "by-ferns.glb",
+   "creator": "Rob Tuytel, Rico Cilliers",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/fern_02",
+   "title": "Fern 02"
+  }
+ ],
+ "def": {
+  "label": "Ferns, clump of 4 (garden bed)",
+  "file": "by-ferns.glb",
+  "sets": [
+   "backyard"
+  ],
+  "type": "outdoor",
+  "style": "garden",
+  "mount": "floor",
+  "size": [
+   1.97,
+   0.43,
+   1.72
+  ],
+  "credit": "Rob Tuytel, Rico Cilliers - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

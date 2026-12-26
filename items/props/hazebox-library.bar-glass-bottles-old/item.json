@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.bar-glass-bottles-old",
+ "key": "hazebox-library.bar-glass-bottles-old",
+ "order": 174,
+ "name": "Old glass bottles + demijohns, set",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "cafe",
+  "country-hall",
+  "decor",
+  "pub"
+ ],
+ "size": [
+  1.032,
+  0.45,
+  1.248
+ ],
+ "assets": [
+  {
+   "file": "bar-glass-bottles-old.glb",
+   "creator": "FrodoUndead",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/334377879cb4475d9a4720a2f7c4cf55",
+   "title": "Glass bottles = B3"
+  }
+ ],
+ "def": {
+  "label": "Old glass bottles + demijohns, set",
+  "file": "bar-glass-bottles-old.glb",
+  "sets": [
+   "pub",
+   "country-hall",
+   "cafe"
+  ],
+  "type": "decor",
+  "style": "sketchfab",
+  "mount": "floor",
+  "size": [
+   1.032,
+   0.45,
+   1.248
+  ],
+  "credit": "FrodoUndead - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

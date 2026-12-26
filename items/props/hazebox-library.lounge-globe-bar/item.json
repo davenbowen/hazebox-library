@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.lounge-globe-bar",
+ "key": "hazebox-library.lounge-globe-bar",
+ "order": 138,
+ "name": "Globe drinks cabinet",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "bar",
+  "cabaret",
+  "corporate",
+  "wedding"
+ ],
+ "size": [
+  0.596,
+  1.0,
+  0.568
+ ],
+ "assets": [
+  {
+   "file": "lounge-globe-bar.glb",
+   "creator": "dianaavlis2002",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/7645d3c2be9340a98bca134ad49abc31",
+   "title": "Globe Wine Bar"
+  }
+ ],
+ "def": {
+  "label": "Globe drinks cabinet",
+  "file": "lounge-globe-bar.glb",
+  "sets": [
+   "cabaret",
+   "wedding",
+   "corporate"
+  ],
+  "type": "bar",
+  "style": "sketchfab",
+  "mount": "floor",
+  "size": [
+   0.596,
+   1.0,
+   0.568
+  ],
+  "credit": "dianaavlis2002 - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

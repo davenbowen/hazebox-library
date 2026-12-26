@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.shared-plant-pothos",
+ "key": "hazebox-library.shared-plant-pothos",
+ "order": 117,
+ "name": "Pothos in pot, 0.6 m (floor or shelf)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "cafe",
+  "decor",
+  "pub",
+  "shared"
+ ],
+ "size": [
+  0.627,
+  0.6,
+  0.738
+ ],
+ "assets": [
+  {
+   "file": "shared-plant-pothos.glb",
+   "creator": "AllQuad",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/free-pothos-potted-plant-money-plant-e9832f38484f4f85b3f9081b51fa3799",
+   "title": "[FREE] Pothos Potted Plant - Money Plant"
+  }
+ ],
+ "def": {
+  "label": "Pothos in pot, 0.6 m (floor or shelf)",
+  "file": "shared-plant-pothos.glb",
+  "sets": [
+   "shared",
+   "cafe",
+   "pub"
+  ],
+  "type": "decor",
+  "style": "sketchfab",
+  "mount": "floor",
+  "size": [
+   0.627,
+   0.6,
+   0.738
+  ],
+  "credit": "AllQuad - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

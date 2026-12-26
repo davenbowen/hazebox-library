@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.by-house-modern",
+ "key": "hazebox-library.by-house-modern",
+ "order": 214,
+ "name": "Unit house, two storeys, flat roof, balcony",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "backyard",
+  "structure"
+ ],
+ "size": [
+  6.0,
+  7.0,
+  6.03
+ ],
+ "assets": [
+  {
+   "file": "by-house-modern.glb",
+   "creator": "Asia Matusik",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/modern-house-c783725a50e446cca9dfae6136c9a88c",
+   "title": "Modern house"
+  }
+ ],
+ "def": {
+  "label": "Unit house, two storeys, flat roof, balcony",
+  "file": "by-house-modern.glb",
+  "sets": [
+   "backyard"
+  ],
+  "type": "structure",
+  "style": "sketchfab",
+  "mount": "floor",
+  "size": [
+   6.0,
+   7.0,
+   6.03
+  ],
+  "credit": "Asia Matusik - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

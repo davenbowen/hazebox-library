@@ -1,0 +1,60 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.wed-armchair-classic",
+ "key": "hazebox-library.wed-armchair-classic",
+ "order": 35,
+ "name": "Armchair, classic French grey",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "cabaret",
+  "seating",
+  "theatre",
+  "wedding"
+ ],
+ "size": [
+  0.85,
+  1.065,
+  0.765
+ ],
+ "assets": [
+  {
+   "file": "wed-armchair-classic.glb",
+   "creator": "Kirill Sannikov",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/ArmChair_01",
+   "title": "Arm Chair 01"
+  }
+ ],
+ "def": {
+  "label": "Armchair, classic French grey",
+  "file": "wed-armchair-classic.glb",
+  "sets": [
+   "wedding",
+   "cabaret",
+   "theatre"
+  ],
+  "type": "seating",
+  "style": "classic",
+  "mount": "floor",
+  "size": [
+   0.85,
+   1.065,
+   0.765
+  ],
+  "credit": "Kirill Sannikov - Poly Haven (CC0)",
+  "licence": "CC0",
+  "slots": [
+   {
+    "x": 0.0,
+    "z": -0.12,
+    "rotY": 0,
+    "kind": "seat",
+    "sink": 0.03,
+    "h": 0.484
+   }
+  ]
+ }
+}

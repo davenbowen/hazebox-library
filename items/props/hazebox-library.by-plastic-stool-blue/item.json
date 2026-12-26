@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.by-plastic-stool-blue",
+ "key": "hazebox-library.by-plastic-stool-blue",
+ "order": 224,
+ "name": "Plastic stool, blue",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "backyard",
+  "seating"
+ ],
+ "size": [
+  0.31,
+  0.46,
+  0.32
+ ],
+ "assets": [
+  {
+   "file": "by-plastic-stool-blue.glb",
+   "creator": "CHEESE ARG 3D",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/dirty-plastic-chairs-tables-for-unity-0a6eafb63018479b98d29456dc3f6fc8",
+   "title": "Dirty Plastic Chairs & Tables (For Unity)"
+  }
+ ],
+ "def": {
+  "label": "Plastic stool, blue",
+  "file": "by-plastic-stool-blue.glb",
+  "sets": [
+   "backyard"
+  ],
+  "type": "seating",
+  "style": "sketchfab",
+  "mount": "floor",
+  "size": [
+   0.31,
+   0.46,
+   0.32
+  ],
+  "credit": "CHEESE ARG 3D - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0",
+  "slots": [
+   {
+    "x": 0,
+    "z": 0.0,
+    "rotY": 0,
+    "kind": "seat",
+    "sink": 0,
+    "h": 0.46
+   }
+  ]
+ }
+}

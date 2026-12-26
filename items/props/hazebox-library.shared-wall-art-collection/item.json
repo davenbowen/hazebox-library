@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.shared-wall-art-collection",
+ "key": "hazebox-library.shared-wall-art-collection",
+ "order": 154,
+ "name": "Paintings + posters, wall collection",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "cafe",
+  "country-hall",
+  "decor",
+  "pub",
+  "social-club"
+ ],
+ "size": [
+  4.0,
+  1.649,
+  0.53
+ ],
+ "assets": [
+  {
+   "file": "shared-wall-art-collection.glb",
+   "creator": "Melonpolygons",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/2bc72a05095c485ab7bc09a6b7b78d93",
+   "title": "Paintings and Posters"
+  }
+ ],
+ "def": {
+  "label": "Paintings + posters, wall collection",
+  "file": "shared-wall-art-collection.glb",
+  "sets": [
+   "pub",
+   "cafe",
+   "social-club",
+   "country-hall"
+  ],
+  "type": "decor",
+  "style": "sketchfab",
+  "mount": "wall",
+  "size": [
+   4.0,
+   1.649,
+   0.53
+  ],
+  "credit": "Melonpolygons - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

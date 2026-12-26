@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.pub-bottle-row-spirits",
+ "key": "hazebox-library.pub-bottle-row-spirits",
+ "order": 122,
+ "name": "Spirits bottles, row of 19 (shelf/bench dressing)",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "bar",
+  "cabaret",
+  "nightclub",
+  "pub",
+  "social-club"
+ ],
+ "size": [
+  2.264,
+  0.33,
+  0.117
+ ],
+ "assets": [
+  {
+   "file": "pub-bottle-row-spirits.glb",
+   "creator": "jjj0605",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/6fecf16e12cd42b7870a1ee83397e56b",
+   "title": "Whiskey & Liquor Bottles Pack"
+  }
+ ],
+ "def": {
+  "label": "Spirits bottles, row of 19 (shelf/bench dressing)",
+  "file": "pub-bottle-row-spirits.glb",
+  "sets": [
+   "pub",
+   "social-club",
+   "cabaret",
+   "nightclub"
+  ],
+  "type": "bar",
+  "style": "sketchfab",
+  "mount": "table-top",
+  "size": [
+   2.264,
+   0.33,
+   0.117
+  ],
+  "credit": "jjj0605 - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

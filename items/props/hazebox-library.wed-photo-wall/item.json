@@ -1,0 +1,53 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.wed-photo-wall",
+ "key": "hazebox-library.wed-photo-wall",
+ "order": 200,
+ "name": "Photo wall: flower wall with a lit 'Mr & Mrs' sign",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "decor",
+  "wedding"
+ ],
+ "size": [
+  2.5,
+  2.49,
+  0.5
+ ],
+ "assets": [
+  {
+   "file": "wed-photo-wall.glb",
+   "creator": "Hazebox Library",
+   "licence": "own"
+  }
+ ],
+ "def": {
+  "label": "Photo wall: flower wall with a lit 'Mr & Mrs' sign",
+  "file": "wed-photo-wall.glb",
+  "sets": [
+   "wedding"
+  ],
+  "type": "decor",
+  "style": "code-built",
+  "mount": "floor",
+  "size": [
+   2.5,
+   2.49,
+   0.5
+  ],
+  "credit": "built in code for Hazebox (no third-party assets)",
+  "licence": "CC0",
+  "light": {
+   "kind": "lamp",
+   "cd": 0,
+   "mats": [
+    "sign_glow"
+   ],
+   "k": 3000,
+   "glow": 2
+  }
+ }
+}

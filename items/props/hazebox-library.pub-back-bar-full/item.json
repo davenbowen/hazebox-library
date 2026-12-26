@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.pub-back-bar-full",
+ "key": "hazebox-library.pub-back-bar-full",
+ "order": 119,
+ "name": "Back bar, full: bottle shelves on timber base cabinet",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "bar",
+  "cabaret",
+  "nightclub",
+  "pub",
+  "social-club"
+ ],
+ "size": [
+  2.46,
+  2.817,
+  0.6
+ ],
+ "assets": [
+  {
+   "file": "pub-back-bar-full.glb",
+   "creator": "windupbird and jjj0605",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/acdb303e9849401f95a973469e0310c3",
+   "title": "Bar with bottles"
+  }
+ ],
+ "def": {
+  "label": "Back bar, full: bottle shelves on timber base cabinet",
+  "file": "pub-back-bar-full.glb",
+  "sets": [
+   "pub",
+   "social-club",
+   "cabaret",
+   "nightclub"
+  ],
+  "type": "bar",
+  "style": "sketchfab",
+  "mount": "wall",
+  "size": [
+   2.46,
+   2.817,
+   0.6
+  ],
+  "credit": null,
+  "licence": "CC-BY-4.0"
+ }
+}

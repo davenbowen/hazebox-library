@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.by-flower-bed-mound",
+ "key": "hazebox-library.by-flower-bed-mound",
+ "order": 220,
+ "name": "Flower bed, round",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "backyard",
+  "outdoor"
+ ],
+ "size": [
+  1.8,
+  0.57,
+  1.8
+ ],
+ "assets": [
+  {
+   "file": "by-flower-bed-mound.glb",
+   "creator": "rosiejarvis",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/low-poly-flower-bed-d400a85b208d40caa572cd5329ab8fbb",
+   "title": "Low Poly Flower Bed"
+  }
+ ],
+ "def": {
+  "label": "Flower bed, round",
+  "file": "by-flower-bed-mound.glb",
+  "sets": [
+   "backyard"
+  ],
+  "type": "outdoor",
+  "style": "sketchfab",
+  "mount": "floor",
+  "size": [
+   1.8,
+   0.57,
+   1.8
+  ],
+  "credit": "rosiejarvis - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}

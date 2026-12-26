@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.club-claw-machine",
+ "key": "hazebox-library.club-claw-machine",
+ "order": 148,
+ "name": "Claw machine",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "festival",
+  "game",
+  "nightclub",
+  "pub",
+  "social-club"
+ ],
+ "size": [
+  0.845,
+  1.9,
+  1.041
+ ],
+ "assets": [
+  {
+   "file": "club-claw-machine.glb",
+   "creator": "reinhold",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/1bb221027d914639907eb6ea7f1551af",
+   "title": "Claw Machine"
+  }
+ ],
+ "def": {
+  "label": "Claw machine",
+  "file": "club-claw-machine.glb",
+  "sets": [
+   "pub",
+   "social-club",
+   "nightclub",
+   "festival"
+  ],
+  "type": "game",
+  "style": "sketchfab",
+  "mount": "floor",
+  "size": [
+   0.845,
+   1.9,
+   1.041
+  ],
+  "credit": "reinhold - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0",
+  "light": {
+   "kind": "glow",
+   "mapGlow": 0.3
+  }
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.pub-bar-counter-stools",
+ "key": "hazebox-library.pub-bar-counter-stools",
+ "order": 78,
+ "name": "Pub bar counter 4.3 m with stools",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "bar",
+  "country-hall",
+  "pub",
+  "social-club"
+ ],
+ "size": [
+  4.23,
+  1.08,
+  1.934
+ ],
+ "assets": [
+  {
+   "file": "pub-bar-counter-stools.glb",
+   "creator": "chris_models",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/pub-counter-e3fe5390541649a0bb4dee299e3b07e7",
+   "title": "Pub counter"
+  }
+ ],
+ "def": {
+  "label": "Pub bar counter 4.3 m with stools",
+  "file": "pub-bar-counter-stools.glb",
+  "sets": [
+   "pub",
+   "social-club",
+   "country-hall"
+  ],
+  "type": "bar",
+  "style": "sketchfab",
+  "mount": "floor",
+  "size": [
+   4.23,
+   1.08,
+   1.934
+  ],
+  "credit": "chris_models - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0",
+  "slots": [
+   {
+    "x": 0.442,
+    "z": 0.635,
+    "rotY": 180,
+    "kind": "perch",
+    "sink": 0.01,
+    "h": 0.805
+   },
+   {
+    "x": 1.145,
+    "z": 0.64,
+    "rotY": 180,
+    "kind": "perch",
+    "sink": 0.01,
+    "h": 0.805
+   },
+   {
+    "x": 1.737,
+    "z": 0.641,
+    "rotY": 180,
+    "kind": "perch",
+    "sink": 0.01,
+    "h": 0.806
+   },
+   {
+    "x": -1.506,
+    "z": 0.697,
+    "rotY": 180,
+    "kind": "perch",
+    "sink": 0.01,
+    "h": 0.78
+   },
+   {
+    "x": -0.945,
+    "z": 0.697,
+    "rotY": 180,
+    "kind": "perch",
+    "sink": 0.01,
+    "h": 0.78
+   }
+  ],
+  "crew": [
+   {
+    "x": -0.9,
+    "z": -1.15,
+    "rotY": 0,
+    "posture": "lean",
+    "lean": {
+     "d": 0.35,
+     "h": 0.894
+    },
+    "role": "bar"
+   },
+   {
+    "x": 0.9,
+    "z": -1.15,
+    "rotY": 0,
+    "posture": "stand",
+    "role": "bar"
+   }
+  ]
+ }
+}

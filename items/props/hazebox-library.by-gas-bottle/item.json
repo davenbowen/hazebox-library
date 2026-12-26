@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.by-gas-bottle",
+ "key": "hazebox-library.by-gas-bottle",
+ "order": 244,
+ "name": "LPG gas bottle, 9 kg",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "backyard",
+  "outdoor"
+ ],
+ "size": [
+  0.337,
+  0.554,
+  0.337
+ ],
+ "assets": [
+  {
+   "file": "by-gas-bottle.glb",
+   "creator": "Slinc",
+   "licence": "CC0",
+   "sourceUrl": "https://polyhaven.com/a/propane_tank",
+   "title": "Propane Tank"
+  }
+ ],
+ "def": {
+  "label": "LPG gas bottle, 9 kg",
+  "file": "by-gas-bottle.glb",
+  "sets": [
+   "backyard"
+  ],
+  "type": "outdoor",
+  "style": "garden",
+  "mount": "floor",
+  "size": [
+   0.337,
+   0.554,
+   0.337
+  ],
+  "credit": "Slinc - Poly Haven (CC0)",
+  "licence": "CC0"
+ }
+}

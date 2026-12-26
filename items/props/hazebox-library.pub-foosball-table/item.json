@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "type": "gear",
+ "role": "prop",
+ "id": "hazebox-library.pub-foosball-table",
+ "key": "hazebox-library.pub-foosball-table",
+ "order": 147,
+ "name": "Foosball table",
+ "version": 1,
+ "author": "Hazebox Library",
+ "tags": [
+  "game",
+  "nightclub",
+  "pub",
+  "social-club"
+ ],
+ "size": [
+  1.464,
+  0.91,
+  1.652
+ ],
+ "assets": [
+  {
+   "file": "pub-foosball-table.glb",
+   "creator": "owestgate",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://sketchfab.com/3d-models/1303a318d4584639acef729b9fd296fc",
+   "title": "Foosball Table"
+  }
+ ],
+ "def": {
+  "label": "Foosball table",
+  "file": "pub-foosball-table.glb",
+  "sets": [
+   "pub",
+   "social-club",
+   "nightclub"
+  ],
+  "type": "game",
+  "style": "sketchfab",
+  "mount": "floor",
+  "size": [
+   1.464,
+   0.91,
+   1.652
+  ],
+  "credit": "owestgate - Sketchfab (CC BY 4.0)",
+  "licence": "CC-BY-4.0"
+ }
+}
