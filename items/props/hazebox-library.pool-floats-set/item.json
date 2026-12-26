@@ -6,7 +6,7 @@
  "key": "hazebox-library.pool-floats-set",
  "order": 93,
  "name": "Pool floats, set",
- "version": 1,
+ "version": 2,
  "author": "Hazebox Library",
  "tags": [
   "pool float",
@@ -20,7 +20,7 @@
  "assets": [
   {
    "file": "pool-floats-set.glb",
-   "creator": "Fezz",
+   "creator": "Fezz, from models by fullforceural (cheetah), assetfactory (unicorn, rainbow bed), stealth86 (duck) and Ainss100 (flamingo)",
    "licence": "CC BY 4.0",
    "sourceUrl": "https://sketchfab.com/3d-models/2c40fd8dc6b344509149ec968f4341d9",
    "title": "Floaty Pack"
@@ -41,7 +41,7 @@
    0.485,
    1.048
   ],
-  "credit": "Fezz - Sketchfab (CC BY 4.0)",
+  "credit": "Fezz, from models by fullforceural (cheetah), assetfactory (unicorn, rainbow bed), stealth86 (duck) and Ainss100 (flamingo) - Sketchfab (CC BY 4.0)",
   "licence": "CC-BY-4.0"
  }
 }
