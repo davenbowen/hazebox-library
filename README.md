@@ -1,7 +1,6 @@
 # Hazebox library
 
-Shared items for Hazebox, the 3D previsualiser for MaestroDMX
-rigs: venue props, stage gear, fixture types and venues, made and shared by Hazebox users.
+Shared items for Hazebox, an independent visualizer and companion app for MaestroDMX: venue props, stage gear, fixture types and venues, made and shared by Hazebox users.
 
 You don't need to visit this repository to use it. Hazebox's **Library** tab browses, previews and installs
 items, and its **Share** button sends your own items here as a pull request.
